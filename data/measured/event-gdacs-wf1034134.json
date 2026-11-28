@@ -1,0 +1,54 @@
+{
+ "id": "event-gdacs-wf1034134",
+ "name": "Forest fires in Ethiopia, South Sudan",
+ "lat": 8.6649,
+ "lon": 33.6753,
+ "radiusKm": 25,
+ "track": "122-D-084-SHSH",
+ "setup": {
+  "lat": 8.6649,
+  "lon": 33.6753,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1795564800000.0,
+ "pols": [
+  "HH"
+ ],
+ "series": [
+  {
+   "time": 1793549714000,
+   "hh": -8.3,
+   "hv": null,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_034_122_D_084_2005_SHSH_A_20261101T161514_20261101T161548_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795623315000,
+   "hh": -8.43,
+   "hv": null,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_036_122_D_084_2005_SHSH_A_20261125T161515_20261125T161550_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1793549714000,
+  "after": 1795623315000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034134_change.png",
+  "bounds": {
+   "west": 33.62077904726211,
+   "east": 33.72982095273789,
+   "south": 8.611001329500539,
+   "north": 8.71879867049946
+  },
+  "weakerPct": 4.1,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-11-25: between 2026-11-01 and 2026-11-25, HH backscatter here changed by -0.1 dB (mean within 500 m). Across the mapped area, 4% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 2 passes on track 122-D-084-SHSH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-11-25, and 'before' the last pass before it.",
+ "generated": "2026-11-28T22:12:28Z"
+}

@@ -2601,6 +2601,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034046",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795305600000.0,
+   "date": "2026-11-22",
+   "firstPassAfter": "2026-11-25",
+   "outside": 0.241,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-25",
+   "time": 1795599811000,
+   "outside": 0.241,
+   "expected": 0.61
+  },
+  "last": {
+   "rmse": 0.5,
+   "mae": 0.39,
+   "within90": 0.83,
+   "r2": 0.941,
+   "spearman": 0.975,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.78,
+   "mae": 0.55,
+   "within90": 1.28,
+   "r2": 0.858,
+   "spearman": 0.933,
+   "skill": -1.407
+  },
+  "peers": {
+   "rmse": 0.44,
+   "mae": 0.3,
+   "within90": 0.71,
+   "r2": 0.955,
+   "spearman": 0.98,
+   "skill": 0.246
+  }
+ },
+ {
   "id": "event-gdacs-wf1034048",
   "name": "Forest fires in Australia",
   "cells": 576,
