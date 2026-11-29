@@ -324,6 +324,15 @@
   "file": "event-gdacs-fl1104304.json"
  },
  {
+  "id": "event-gdacs-fl1104305",
+  "name": "Flood in Argentina",
+  "lat": -30.7054,
+  "lon": -69.1988,
+  "radiusKm": 25,
+  "event": 1795651200000.0,
+  "file": "event-gdacs-fl1104305.json"
+ },
+ {
   "id": "event-gdacs-vo1000151",
   "name": "Eruption  Taal",
   "lat": 14.0106,
@@ -891,6 +900,15 @@
   "file": "event-gdacs-wf1034136.json"
  },
  {
+  "id": "event-gdacs-wf1034140",
+  "name": "Forest fires in Australia",
+  "lat": -18.9304,
+  "lon": 122.0443,
+  "radiusKm": 25,
+  "event": 1795737600000.0,
+  "file": "event-gdacs-wf1034140.json"
+ },
+ {
   "id": "event-gdacs-wf1034141",
   "name": "Forest fires in Chad",
   "lat": 11.9382,
@@ -898,6 +916,33 @@
   "radiusKm": 25,
   "event": 1795651200000.0,
   "file": "event-gdacs-wf1034141.json"
+ },
+ {
+  "id": "event-gdacs-wf1034144",
+  "name": "Forest fires in Central African Republic, Chad",
+  "lat": 9.288,
+  "lon": 21.0052,
+  "radiusKm": 25,
+  "event": 1795651200000.0,
+  "file": "event-gdacs-wf1034144.json"
+ },
+ {
+  "id": "event-gdacs-wf1034153",
+  "name": "Forest fires in Central African Republic, Chad",
+  "lat": 9.2965,
+  "lon": 21.0117,
+  "radiusKm": 25,
+  "event": 1795651200000.0,
+  "file": "event-gdacs-wf1034153.json"
+ },
+ {
+  "id": "event-gdacs-wf1034154",
+  "name": "Forest fires in Central African Republic",
+  "lat": 9.0853,
+  "lon": 21.4861,
+  "radiusKm": 25,
+  "event": 1795564800000.0,
+  "file": "event-gdacs-wf1034154.json"
  },
  {
   "id": "event-usgs-us6000u19w",

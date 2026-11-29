@@ -1,0 +1,31 @@
+{
+ "id": "event-gdacs-fl1104305",
+ "name": "Flood in Argentina",
+ "track": "147-A-162-DHDH",
+ "cellM": 500.0,
+ "cells": 0,
+ "passes": 4,
+ "from": "2026-10-22",
+ "to": "2026-11-27",
+ "water": 0.778,
+ "event": {
+  "time": 1795651200000.0,
+  "date": "2026-11-26",
+  "firstPassAfter": null,
+  "stood": null,
+  "openWater": true
+ },
+ "most": null,
+ "picture": null,
+ "byDate": [],
+ "summary": "78% of the window around this point reads as open water (the cross-polarised echo is under -24 dB there). On water the echo follows the wind from pass to pass, so nothing can be said about change here.",
+ "method": "",
+ "limits": "",
+ "generated": "2026-11-29T22:19:10Z",
+ "bounds": {
+  "west": -69.26148714856089,
+  "east": -69.13611285143912,
+  "south": -30.75929867049946,
+  "north": -30.65150132950054
+ }
+}
