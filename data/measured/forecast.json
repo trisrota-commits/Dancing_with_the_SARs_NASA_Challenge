@@ -3,7 +3,7 @@
   "id": "aletsch",
   "name": "Aletsch Glacier (Konkordiaplatz)",
   "cells": 1020,
-  "passes": 12,
+  "passes": 13,
   "best": "last",
   "event": null,
   "peerSurprise": {
@@ -13,52 +13,52 @@
    "expected": 1.2
   },
   "last": {
-   "rmse": 0.86,
-   "mae": 0.56,
-   "within90": 1.2,
-   "r2": 0.938,
-   "spearman": 0.968,
+   "rmse": 0.83,
+   "mae": 0.55,
+   "within90": 1.18,
+   "r2": 0.941,
+   "spearman": 0.97,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.48,
-   "mae": 0.92,
-   "within90": 1.99,
-   "r2": 0.814,
-   "spearman": 0.916,
-   "skill": -1.98
+   "rmse": 1.43,
+   "mae": 0.89,
+   "within90": 1.93,
+   "r2": 0.825,
+   "spearman": 0.92,
+   "skill": -1.959
   },
   "peers": {
-   "rmse": 0.82,
-   "mae": 0.53,
-   "within90": 1.14,
-   "r2": 0.943,
-   "spearman": 0.971,
-   "skill": 0.089
+   "rmse": 0.79,
+   "mae": 0.52,
+   "within90": 1.11,
+   "r2": 0.946,
+   "spearman": 0.973,
+   "skill": 0.088
   },
   "mean": {
-   "rmse": 1.06,
-   "mae": 0.78,
-   "within90": 1.7,
-   "r2": 0.905,
-   "spearman": 0.946,
-   "skill": -0.524
+   "rmse": 1.11,
+   "mae": 0.82,
+   "within90": 1.8,
+   "r2": 0.896,
+   "spearman": 0.937,
+   "skill": -0.769
   },
   "trend": {
-   "rmse": 0.97,
-   "mae": 0.64,
-   "within90": 1.39,
-   "r2": 0.92,
-   "spearman": 0.961,
-   "skill": -0.283
+   "rmse": 0.94,
+   "mae": 0.62,
+   "within90": 1.36,
+   "r2": 0.925,
+   "spearman": 0.963,
+   "skill": -0.276
   },
   "learnt": {
-   "rmse": 0.86,
-   "mae": 0.63,
-   "within90": 1.33,
-   "r2": 0.936,
-   "spearman": 0.966,
-   "skill": -0.018
+   "rmse": 0.84,
+   "mae": 0.61,
+   "within90": 1.3,
+   "r2": 0.939,
+   "spearman": 0.967,
+   "skill": -0.025
   }
  },
  {
@@ -2609,39 +2609,39 @@
   "event": {
    "time": 1795305600000.0,
    "date": "2026-11-22",
-   "firstPassAfter": "2026-11-25",
-   "outside": 0.241,
+   "firstPassAfter": "2026-11-26",
+   "outside": 0.146,
    "newVersion": null
   },
   "peerSurprise": {
-   "date": "2026-11-25",
-   "time": 1795599811000,
-   "outside": 0.241,
-   "expected": 0.61
+   "date": "2026-11-26",
+   "time": 1795728064000,
+   "outside": 0.146,
+   "expected": 0.5
   },
   "last": {
-   "rmse": 0.5,
-   "mae": 0.39,
-   "within90": 0.83,
-   "r2": 0.941,
-   "spearman": 0.975,
+   "rmse": 0.38,
+   "mae": 0.28,
+   "within90": 0.62,
+   "r2": 0.965,
+   "spearman": 0.983,
    "skill": 0.0
   },
   "line": {
-   "rmse": 0.78,
-   "mae": 0.55,
-   "within90": 1.28,
-   "r2": 0.858,
-   "spearman": 0.933,
-   "skill": -1.407
+   "rmse": 0.65,
+   "mae": 0.48,
+   "within90": 1.08,
+   "r2": 0.897,
+   "spearman": 0.947,
+   "skill": -1.956
   },
   "peers": {
-   "rmse": 0.44,
-   "mae": 0.3,
-   "within90": 0.71,
-   "r2": 0.955,
-   "spearman": 0.98,
-   "skill": 0.246
+   "rmse": 0.32,
+   "mae": 0.24,
+   "within90": 0.53,
+   "r2": 0.975,
+   "spearman": 0.987,
+   "skill": 0.282
   }
  },
  {
@@ -3695,7 +3695,7 @@
   "id": "sacramento",
   "name": "Sacramento Valley rice",
   "cells": 1024,
-  "passes": 30,
+  "passes": 31,
   "best": "last",
   "event": null,
   "peerSurprise": {
@@ -3705,114 +3705,114 @@
    "expected": 1.98
   },
   "last": {
-   "rmse": 1.64,
-   "mae": 1.07,
-   "within90": 2.55,
-   "r2": 0.773,
-   "spearman": 0.89,
+   "rmse": 1.63,
+   "mae": 1.06,
+   "within90": 2.53,
+   "r2": 0.777,
+   "spearman": 0.892,
    "skill": 0.0
   },
   "line": {
-   "rmse": 2.26,
-   "mae": 1.51,
+   "rmse": 2.27,
+   "mae": 1.52,
    "within90": 3.63,
    "r2": 0.566,
-   "spearman": 0.845,
-   "skill": -0.914
+   "spearman": 0.844,
+   "skill": -0.948
   },
   "peers": {
    "rmse": 1.45,
-   "mae": 0.89,
-   "within90": 2.16,
-   "r2": 0.822,
-   "spearman": 0.918,
-   "skill": 0.216
+   "mae": 0.88,
+   "within90": 2.15,
+   "r2": 0.824,
+   "spearman": 0.919,
+   "skill": 0.209
   },
   "mean": {
-   "rmse": 2.32,
-   "mae": 1.65,
+   "rmse": 2.31,
+   "mae": 1.64,
    "within90": 3.79,
-   "r2": 0.544,
-   "spearman": 0.766,
-   "skill": -1.012
+   "r2": 0.55,
+   "spearman": 0.768,
+   "skill": -1.019
   },
   "trend": {
-   "rmse": 2.1,
-   "mae": 1.41,
-   "within90": 3.36,
-   "r2": 0.628,
-   "spearman": 0.854,
-   "skill": -0.641
+   "rmse": 2.08,
+   "mae": 1.39,
+   "within90": 3.33,
+   "r2": 0.636,
+   "spearman": 0.856,
+   "skill": -0.635
   },
   "learnt": {
-   "rmse": 1.72,
-   "mae": 1.15,
-   "within90": 2.67,
-   "r2": 0.749,
-   "spearman": 0.872,
-   "skill": -0.108
+   "rmse": 1.71,
+   "mae": 1.14,
+   "within90": 2.65,
+   "r2": 0.753,
+   "spearman": 0.875,
+   "skill": -0.109
   }
  },
  {
   "id": "west-bengal",
   "name": "Rice fields of Bardhaman",
   "cells": 1024,
-  "passes": 13,
+  "passes": 12,
   "best": "learnt",
   "event": null,
   "peerSurprise": {
-   "date": "2026-10-06",
-   "time": 1791329857000,
-   "outside": 0.146,
-   "expected": 2.07
+   "date": "2026-11-16",
+   "time": 1794871758000,
+   "outside": 0.061,
+   "expected": 1.73
   },
   "last": {
-   "rmse": 1.86,
-   "mae": 1.45,
-   "within90": 3.08,
-   "r2": 0.722,
-   "spearman": 0.875,
+   "rmse": 1.48,
+   "mae": 1.09,
+   "within90": 2.55,
+   "r2": 0.661,
+   "spearman": 0.798,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.9,
-   "mae": 1.43,
-   "within90": 3.09,
-   "r2": 0.709,
-   "spearman": 0.903,
-   "skill": -0.046
+   "rmse": 1.6,
+   "mae": 1.2,
+   "within90": 2.6,
+   "r2": 0.606,
+   "spearman": 0.838,
+   "skill": -0.163
   },
   "peers": {
-   "rmse": 1.25,
-   "mae": 0.92,
-   "within90": 1.89,
-   "r2": 0.875,
-   "spearman": 0.932,
-   "skill": 0.549
+   "rmse": 1.02,
+   "mae": 0.74,
+   "within90": 1.62,
+   "r2": 0.839,
+   "spearman": 0.9,
+   "skill": 0.525
   },
   "mean": {
-   "rmse": 4.32,
-   "mae": 3.45,
-   "within90": 7.34,
-   "r2": -0.492,
-   "spearman": 0.462,
-   "skill": -4.373
+   "rmse": 2.28,
+   "mae": 1.79,
+   "within90": 3.89,
+   "r2": 0.2,
+   "spearman": 0.306,
+   "skill": -1.364
   },
   "trend": {
-   "rmse": 2.59,
-   "mae": 2.04,
-   "within90": 4.11,
-   "r2": 0.461,
-   "spearman": 0.9,
-   "skill": -0.941
+   "rmse": 3.46,
+   "mae": 2.25,
+   "within90": 6.1,
+   "r2": -0.845,
+   "spearman": 0.793,
+   "skill": -4.449
   },
   "learnt": {
-   "rmse": 1.66,
-   "mae": 1.25,
-   "within90": 2.68,
-   "r2": 0.78,
-   "spearman": 0.903,
-   "skill": 0.209
+   "rmse": 1.29,
+   "mae": 0.99,
+   "within90": 2.13,
+   "r2": 0.745,
+   "spearman": 0.842,
+   "skill": 0.246
   }
  }
 ]

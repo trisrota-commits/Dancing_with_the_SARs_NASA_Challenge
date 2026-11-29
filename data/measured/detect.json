@@ -3,7 +3,7 @@
   "id": "aletsch",
   "name": "Aletsch Glacier (Konkordiaplatz)",
   "cells": 1020,
-  "passes": 12,
+  "passes": 13,
   "event": null,
   "most": {
    "date": "2026-10-22",
@@ -1907,28 +1907,28 @@
  {
   "id": "event-gdacs-wf1034046",
   "name": "Forest fires in Australia",
-  "cells": 570,
+  "cells": 575,
   "passes": 5,
   "event": {
    "time": 1795305600000.0,
    "date": "2026-11-22",
-   "firstPassAfter": "2026-11-25",
-   "stood": 0.0,
-   "recent": 0.0246,
-   "long": 0.0,
+   "firstPassAfter": "2026-11-26",
+   "stood": 0.0261,
+   "recent": 0.0957,
+   "long": 0.0261,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-13",
-   "time": 1794563011000,
-   "stood": 0.7684,
-   "recent": 0.8579,
-   "long": 0.8123
+   "date": "2026-11-26",
+   "time": 1795728064000,
+   "stood": 0.0261,
+   "recent": 0.0957,
+   "long": 0.0261
   },
-  "water": 0.01
+  "water": 0.002
  },
  {
   "id": "event-gdacs-wf1034048",
@@ -2336,6 +2336,84 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034121",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1795392000000.0,
+   "date": "2026-11-23",
+   "firstPassAfter": "2026-11-23",
+   "stood": 0.0,
+   "recent": 0.0191,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-23",
+   "time": 1795404907000,
+   "stood": 0.0,
+   "recent": 0.0191,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034122",
+  "name": "Forest fires in Sudan, South Sudan",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1795305600000.0,
+   "date": "2026-11-22",
+   "firstPassAfter": "2026-11-23",
+   "stood": 0.0087,
+   "recent": 0.0556,
+   "long": 0.0087,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-23",
+   "time": 1795404907000,
+   "stood": 0.0087,
+   "recent": 0.0556,
+   "long": 0.0087
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034127",
+  "name": "Forest fires in Brazil",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1795305600000.0,
+   "date": "2026-11-22",
+   "firstPassAfter": "2026-11-24",
+   "stood": 0.0694,
+   "recent": 0.0694,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-11-24",
+   "time": 1795557592000,
+   "stood": 0.0694,
+   "recent": 0.0694,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034131",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -2409,6 +2487,58 @@
    "time": 1795623315000,
    "stood": 0.0347,
    "recent": 0.0347,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034136",
+  "name": "Forest fires in Benin, Niger, Burkina Faso",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1795305600000.0,
+   "date": "2026-11-22",
+   "firstPassAfter": "2026-11-22",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-22",
+   "time": 1795371537000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034141",
+  "name": "Forest fires in Chad",
+  "cells": 378,
+  "passes": 2,
+  "event": {
+   "time": 1795651200000.0,
+   "date": "2026-11-26",
+   "firstPassAfter": "2026-11-26",
+   "stood": 0.0741,
+   "recent": 0.0741,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-11-26",
+   "time": 1795713144000,
+   "stood": 0.0741,
+   "recent": 0.0741,
    "long": null
   },
   "water": 0.0
@@ -2814,7 +2944,7 @@
   "id": "sacramento",
   "name": "Sacramento Valley rice",
   "cells": 1020,
-  "passes": 30,
+  "passes": 31,
   "event": null,
   "most": {
    "date": "2026-03-31",
@@ -2828,16 +2958,16 @@
  {
   "id": "west-bengal",
   "name": "Rice fields of Bardhaman",
-  "cells": 1018,
-  "passes": 13,
+  "cells": 1024,
+  "passes": 12,
   "event": null,
   "most": {
-   "date": "2026-10-06",
-   "time": 1791329857000,
-   "stood": 0.0727,
-   "recent": 0.6444,
-   "long": 0.0737
+   "date": "2026-08-24",
+   "time": 1787614158000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
   },
-  "water": 0.006
+  "water": 0.0
  }
 ]
