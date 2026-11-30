@@ -789,28 +789,28 @@
  {
   "id": "event-gdacs-fl1104295",
   "name": "Flood in Ireland",
-  "cells": 503,
-  "passes": 4,
+  "cells": 576,
+  "passes": 5,
   "event": {
    "time": 1795305600000.0,
    "date": "2026-11-22",
-   "firstPassAfter": "2026-11-23",
-   "stood": 0.006,
-   "recent": 0.0298,
-   "long": 0.006,
+   "firstPassAfter": "2026-11-28",
+   "stood": 0.0,
+   "recent": 0.0017,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-23",
-   "time": 1795411642000,
-   "stood": 0.006,
-   "recent": 0.0298,
-   "long": 0.006
+   "date": "2026-11-16",
+   "time": 1794806345000,
+   "stood": 0.0,
+   "recent": 0.0139,
+   "long": 0.0
   },
-  "water": 0.127
+  "water": 0.0
  },
  {
   "id": "event-gdacs-fl1104297",
@@ -2172,25 +2172,25 @@
   "id": "event-gdacs-wf1034099",
   "name": "Forest fires in South Sudan",
   "cells": 576,
-  "passes": 2,
+  "passes": 5,
   "event": {
    "time": 1795392000000.0,
    "date": "2026-11-23",
-   "firstPassAfter": "2026-11-25",
+   "firstPassAfter": "2026-11-28",
    "stood": 0.0,
-   "recent": 0.0,
-   "long": null,
+   "recent": 0.0278,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "both"
   },
   "most": {
-   "date": "2026-11-25",
-   "time": 1795623349000,
+   "date": "2026-11-16",
+   "time": 1794799574000,
    "stood": 0.0,
-   "recent": 0.0,
-   "long": null
+   "recent": 0.1458,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -2302,25 +2302,25 @@
   "id": "event-gdacs-wf1034118",
   "name": "Forest fires in South Sudan",
   "cells": 576,
-  "passes": 2,
+  "passes": 5,
   "event": {
    "time": 1795564800000.0,
    "date": "2026-11-25",
-   "firstPassAfter": "2026-11-25",
-   "stood": 0.026,
-   "recent": 0.026,
-   "long": null,
+   "firstPassAfter": "2026-11-28",
+   "stood": 0.0,
+   "recent": 0.0399,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "both"
   },
   "most": {
-   "date": "2026-11-25",
-   "time": 1795623315000,
-   "stood": 0.026,
-   "recent": 0.026,
-   "long": null
+   "date": "2026-11-16",
+   "time": 1794799607000,
+   "stood": 0.0,
+   "recent": 0.033,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -2658,6 +2658,32 @@
    "time": 1795752505000,
    "stood": 0.0,
    "recent": 0.066,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034162",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1795737600000.0,
+   "date": "2026-11-27",
+   "firstPassAfter": "2026-11-27",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-27",
+   "time": 1795773577000,
+   "stood": 0.0,
+   "recent": 0.0,
    "long": 0.0
   },
   "water": 0.0

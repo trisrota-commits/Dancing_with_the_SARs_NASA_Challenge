@@ -1297,6 +1297,50 @@
   }
  },
  {
+  "id": "event-gdacs-fl1104295",
+  "name": "Flood in Ireland",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795305600000.0,
+   "date": "2026-11-22",
+   "firstPassAfter": "2026-11-28",
+   "outside": 0.122,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-28",
+   "time": 1795843146000,
+   "outside": 0.122,
+   "expected": 0.5
+  },
+  "last": {
+   "rmse": 0.62,
+   "mae": 0.4,
+   "within90": 0.78,
+   "r2": 0.977,
+   "spearman": 0.976,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.94,
+   "mae": 0.56,
+   "within90": 1.05,
+   "r2": 0.948,
+   "spearman": 0.969,
+   "skill": -1.29
+  },
+  "peers": {
+   "rmse": 0.49,
+   "mae": 0.24,
+   "within90": 0.53,
+   "r2": 0.986,
+   "spearman": 0.991,
+   "skill": 0.367
+  }
+ },
+ {
   "id": "event-gdacs-fl1104298",
   "name": "Flood in Portugal",
   "cells": 576,
@@ -2821,6 +2865,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034099",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795392000000.0,
+   "date": "2026-11-23",
+   "firstPassAfter": "2026-11-28",
+   "outside": 0.0,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-28",
+   "time": 1795836374000,
+   "outside": 0.0,
+   "expected": 1.45
+  },
+  "last": {
+   "rmse": 1.22,
+   "mae": 0.96,
+   "within90": 2.08,
+   "r2": 0.193,
+   "spearman": 0.79,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.61,
+   "mae": 1.36,
+   "within90": 2.61,
+   "r2": -0.401,
+   "spearman": 0.609,
+   "skill": -0.736
+  },
+  "peers": {
+   "rmse": 0.74,
+   "mae": 0.57,
+   "within90": 1.28,
+   "r2": 0.706,
+   "spearman": 0.885,
+   "skill": 0.635
+  }
+ },
+ {
   "id": "event-gdacs-wf1034100",
   "name": "Forest fires in Central African Republic",
   "cells": 576,
@@ -2862,6 +2950,50 @@
    "r2": 0.975,
    "spearman": 0.989,
    "skill": 0.615
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034118",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795564800000.0,
+   "date": "2026-11-25",
+   "firstPassAfter": "2026-11-28",
+   "outside": 0.003,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-28",
+   "time": 1795836408000,
+   "outside": 0.003,
+   "expected": 0.68
+  },
+  "last": {
+   "rmse": 0.62,
+   "mae": 0.42,
+   "within90": 1.14,
+   "r2": 0.589,
+   "spearman": 0.904,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.64,
+   "mae": 0.47,
+   "within90": 1.1,
+   "r2": 0.56,
+   "spearman": 0.884,
+   "skill": -0.07
+  },
+  "peers": {
+   "rmse": 0.34,
+   "mae": 0.24,
+   "within90": 0.6,
+   "r2": 0.874,
+   "spearman": 0.938,
+   "skill": 0.694
   }
  },
  {
