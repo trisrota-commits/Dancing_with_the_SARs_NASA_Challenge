@@ -1,0 +1,69 @@
+{
+ "id": "event-eonet-eonet-26793",
+ "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+ "lat": 42.8928,
+ "lon": -88.5082,
+ "radiusKm": 25,
+ "track": "148-A-023-QPDH",
+ "setup": {
+  "lat": 42.8928,
+  "lon": -88.5082,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1795478400000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1791629847000,
+   "hh": -6.23,
+   "hv": -14.49,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_032_148_A_023_2005_QPDH_A_20261010T105727_20261010T105802_P05023_N_F_J_001.h5"
+  },
+  {
+   "time": 1792666647000,
+   "hh": -6.49,
+   "hv": -14.94,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_033_148_A_023_2005_QPDH_A_20261022T105727_20261022T105802_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1793703447000,
+   "hh": -6.3,
+   "hv": -14.45,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_034_148_A_023_2005_QPDH_A_20261103T105727_20261103T105802_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795777048000,
+   "hh": -6.47,
+   "hv": -14.68,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_036_148_A_023_2005_QPDH_A_20261127T105728_20261127T105803_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1793703447000,
+  "after": 1795777048000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-26793_change.png",
+  "bounds": {
+   "west": -88.5817689033228,
+   "east": -88.43463109667721,
+   "south": 42.83890132950054,
+   "north": 42.946698670499465
+  },
+  "weakerPct": 1.8,
+  "strongerPct": 0.3,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-11-24: between 2026-11-03 and 2026-11-27, HH backscatter here changed by -0.2 dB and HV by -0.2 dB (mean within 500 m). Across the mapped area, 2% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 4 passes on track 148-A-023-QPDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-11-24, and 'before' the last pass before it.",
+ "generated": "2026-12-01T06:02:02Z"
+}

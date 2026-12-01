@@ -535,6 +535,58 @@
   "water": 0.0
  },
  {
+  "id": "event-eonet-eonet-26791",
+  "name": "Wildfire Dugger, Cleburne, Alabama",
+  "cells": 576,
+  "passes": 3,
+  "event": {
+   "time": 1795564800000.0,
+   "date": "2026-11-25",
+   "firstPassAfter": "2026-11-27",
+   "stood": 0.0747,
+   "recent": 0.0747,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "two"
+  },
+  "most": {
+   "date": "2026-11-27",
+   "time": 1795776913000,
+   "stood": 0.0747,
+   "recent": 0.0747,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-eonet-eonet-26793",
+  "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1795478400000.0,
+   "date": "2026-11-24",
+   "firstPassAfter": "2026-11-27",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-27",
+   "time": 1795777048000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "cells": 0,
@@ -2250,25 +2302,25 @@
   "id": "event-gdacs-wf1034110",
   "name": "Forest fires in Australia",
   "cells": 576,
-  "passes": 4,
+  "passes": 5,
   "event": {
    "time": 1795392000000.0,
    "date": "2026-11-23",
-   "firstPassAfter": "2026-11-24",
-   "stood": 0.0,
-   "recent": 0.0069,
-   "long": 0.0,
+   "firstPassAfter": "2026-11-29",
+   "stood": 0.9219,
+   "recent": 0.9497,
+   "long": 0.9236,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-24",
-   "time": 1795509848000,
-   "stood": 0.0,
-   "recent": 0.0069,
-   "long": 0.0
+   "date": "2026-11-29",
+   "time": 1795941350000,
+   "stood": 0.9219,
+   "recent": 0.9497,
+   "long": 0.9236
   },
   "water": 0.0
  },
@@ -2663,6 +2715,58 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034157",
+  "name": "Forest fires in Australia",
+  "cells": 472,
+  "passes": 4,
+  "event": {
+   "time": 1795824000000.0,
+   "date": "2026-11-28",
+   "firstPassAfter": "2026-11-28",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-28",
+   "time": 1795901863000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.181
+ },
+ {
+  "id": "event-gdacs-wf1034161",
+  "name": "Forest fires in Australia",
+  "cells": 517,
+  "passes": 4,
+  "event": {
+   "time": 1795824000000.0,
+   "date": "2026-11-28",
+   "firstPassAfter": "2026-11-28",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-28",
+   "time": 1795901829000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.102
+ },
+ {
   "id": "event-gdacs-wf1034162",
   "name": "Forest fires in Australia",
   "cells": 576,
@@ -3017,11 +3121,11 @@
   "passes": 13,
   "event": null,
   "most": {
-   "date": "2026-09-22",
-   "time": 1790060151000,
-   "stood": 0.0356,
-   "recent": 0.0842,
-   "long": 0.0577
+   "date": "2026-11-28",
+   "time": 1795909922000,
+   "stood": 0.0725,
+   "recent": 0.1128,
+   "long": 0.0951
   },
   "water": 0.0
  },
@@ -3044,7 +3148,7 @@
   "id": "okavango",
   "name": "Okavango Delta",
   "cells": 3600,
-  "passes": 12,
+  "passes": 13,
   "event": null,
   "most": {
    "date": "2026-10-12",

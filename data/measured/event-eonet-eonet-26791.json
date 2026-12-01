@@ -1,0 +1,62 @@
+{
+ "id": "event-eonet-eonet-26791",
+ "name": "Wildfire Dugger, Cleburne, Alabama",
+ "lat": 33.8771,
+ "lon": -85.5677,
+ "radiusKm": 25,
+ "track": "148-A-019-DHDH",
+ "setup": {
+  "lat": 33.8771,
+  "lon": -85.5677,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1795564800000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1792666512000,
+   "hh": -5.84,
+   "hv": -10.42,
+   "pixels": 7850,
+   "file": "NISAR_L2_PR_GCOV_033_148_A_019_4005_DHDH_A_20261022T105512_20261022T105547_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1793703312000,
+   "hh": -5.92,
+   "hv": -10.4,
+   "pixels": 7850,
+   "file": "NISAR_L2_PR_GCOV_034_148_A_019_4005_DHDH_A_20261103T105512_20261103T105547_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795776913000,
+   "hh": -4.72,
+   "hv": -9.22,
+   "pixels": 7850,
+   "file": "NISAR_L2_PR_GCOV_036_148_A_019_4005_DHDH_A_20261127T105513_20261127T105548_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1793703312000,
+  "after": 1795776913000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-26791_change.png",
+  "bounds": {
+   "west": -85.6326197654914,
+   "east": -85.5027802345086,
+   "south": 33.823201329500534,
+   "north": 33.93099867049946
+  },
+  "weakerPct": 0.1,
+  "strongerPct": 1.7,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-11-25: between 2026-11-03 and 2026-11-27, HH backscatter here changed by +1.2 dB and HV by +1.2 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 2% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 3 passes on track 148-A-019-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-11-25, and 'before' the last pass before it.",
+ "generated": "2026-12-01T06:01:23Z"
+}

@@ -198,6 +198,24 @@
   "file": "event-eonet-eonet-26665.json"
  },
  {
+  "id": "event-eonet-eonet-26791",
+  "name": "Wildfire Dugger, Cleburne, Alabama",
+  "lat": 33.8771,
+  "lon": -85.5677,
+  "radiusKm": 25,
+  "event": 1795564800000.0,
+  "file": "event-eonet-eonet-26791.json"
+ },
+ {
+  "id": "event-eonet-eonet-26793",
+  "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+  "lat": 42.8928,
+  "lon": -88.5082,
+  "radiusKm": 25,
+  "event": 1795478400000.0,
+  "file": "event-eonet-eonet-26793.json"
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "lat": -15.4332,
@@ -943,6 +961,24 @@
   "radiusKm": 25,
   "event": 1795564800000.0,
   "file": "event-gdacs-wf1034154.json"
+ },
+ {
+  "id": "event-gdacs-wf1034157",
+  "name": "Forest fires in Australia",
+  "lat": -19.6288,
+  "lon": 123.3429,
+  "radiusKm": 25,
+  "event": 1795824000000.0,
+  "file": "event-gdacs-wf1034157.json"
+ },
+ {
+  "id": "event-gdacs-wf1034161",
+  "name": "Forest fires in Australia",
+  "lat": -20.9892,
+  "lon": 123.559,
+  "radiusKm": 25,
+  "event": 1795824000000.0,
+  "file": "event-gdacs-wf1034161.json"
  },
  {
   "id": "event-gdacs-wf1034162",

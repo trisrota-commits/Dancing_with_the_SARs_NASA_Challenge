@@ -2953,6 +2953,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034110",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795392000000.0,
+   "date": "2026-11-23",
+   "firstPassAfter": "2026-11-29",
+   "outside": 0.922,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-29",
+   "time": 1795941350000,
+   "outside": 0.922,
+   "expected": 0.13
+  },
+  "last": {
+   "rmse": 2.47,
+   "mae": 1.41,
+   "within90": 5.01,
+   "r2": -0.37,
+   "spearman": 0.373,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.58,
+   "mae": 1.64,
+   "within90": 5.15,
+   "r2": -0.496,
+   "spearman": 0.407,
+   "skill": -0.092
+  },
+  "peers": {
+   "rmse": 0.85,
+   "mae": 0.44,
+   "within90": 1.47,
+   "r2": 0.836,
+   "spearman": 0.961,
+   "skill": 0.88
+  }
+ },
+ {
   "id": "event-gdacs-wf1034118",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -3609,58 +3653,58 @@
   "best": "last",
   "event": null,
   "peerSurprise": {
-   "date": "2026-09-22",
-   "time": 1790060151000,
-   "outside": 0.186,
-   "expected": 1.44
+   "date": "2026-09-29",
+   "time": 1790725921000,
+   "outside": 0.416,
+   "expected": 1.2
   },
   "last": {
-   "rmse": 0.93,
-   "mae": 0.66,
-   "within90": 1.46,
-   "r2": 0.917,
-   "spearman": 0.952,
+   "rmse": 0.99,
+   "mae": 0.63,
+   "within90": 1.36,
+   "r2": 0.916,
+   "spearman": 0.96,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.38,
-   "mae": 0.97,
-   "within90": 2.22,
-   "r2": 0.816,
-   "spearman": 0.915,
-   "skill": -1.21
+   "rmse": 1.29,
+   "mae": 0.89,
+   "within90": 1.85,
+   "r2": 0.856,
+   "spearman": 0.936,
+   "skill": -0.704
   },
   "peers": {
-   "rmse": 0.85,
-   "mae": 0.57,
-   "within90": 1.35,
-   "r2": 0.931,
-   "spearman": 0.96,
-   "skill": 0.171
+   "rmse": 0.95,
+   "mae": 0.55,
+   "within90": 1.3,
+   "r2": 0.922,
+   "spearman": 0.965,
+   "skill": 0.079
   },
   "mean": {
-   "rmse": 1.51,
-   "mae": 1.19,
-   "within90": 2.47,
-   "r2": 0.781,
-   "spearman": 0.91,
-   "skill": -1.63
+   "rmse": 1.61,
+   "mae": 1.2,
+   "within90": 2.53,
+   "r2": 0.778,
+   "spearman": 0.924,
+   "skill": -1.633
   },
   "trend": {
-   "rmse": 1.2,
-   "mae": 0.86,
-   "within90": 1.89,
-   "r2": 0.861,
-   "spearman": 0.931,
-   "skill": -0.668
+   "rmse": 1.16,
+   "mae": 0.79,
+   "within90": 1.72,
+   "r2": 0.885,
+   "spearman": 0.949,
+   "skill": -0.363
   },
   "learnt": {
-   "rmse": 1.07,
-   "mae": 0.8,
-   "within90": 1.66,
-   "r2": 0.89,
-   "spearman": 0.939,
-   "skill": -0.315
+   "rmse": 1.04,
+   "mae": 0.7,
+   "within90": 1.44,
+   "r2": 0.908,
+   "spearman": 0.957,
+   "skill": -0.092
   }
  },
  {
@@ -3729,7 +3773,7 @@
   "id": "okavango",
   "name": "Okavango Delta",
   "cells": 3600,
-  "passes": 12,
+  "passes": 13,
   "best": "last",
   "event": null,
   "peerSurprise": {
@@ -3739,52 +3783,52 @@
    "expected": 0.66
   },
   "last": {
-   "rmse": 0.56,
-   "mae": 0.4,
-   "within90": 0.94,
-   "r2": 0.921,
-   "spearman": 0.966,
+   "rmse": 0.57,
+   "mae": 0.41,
+   "within90": 0.96,
+   "r2": 0.916,
+   "spearman": 0.963,
    "skill": 0.0
   },
   "line": {
-   "rmse": 0.62,
-   "mae": 0.46,
-   "within90": 0.99,
-   "r2": 0.904,
-   "spearman": 0.953,
-   "skill": -0.221
+   "rmse": 0.67,
+   "mae": 0.49,
+   "within90": 1.08,
+   "r2": 0.885,
+   "spearman": 0.948,
+   "skill": -0.367
   },
   "peers": {
-   "rmse": 0.48,
-   "mae": 0.34,
-   "within90": 0.78,
-   "r2": 0.942,
-   "spearman": 0.974,
-   "skill": 0.263
+   "rmse": 0.5,
+   "mae": 0.35,
+   "within90": 0.81,
+   "r2": 0.937,
+   "spearman": 0.972,
+   "skill": 0.247
   },
   "mean": {
-   "rmse": 1.48,
-   "mae": 1.1,
-   "within90": 2.5,
-   "r2": 0.456,
-   "spearman": 0.864,
-   "skill": -5.915
+   "rmse": 1.45,
+   "mae": 1.08,
+   "within90": 2.44,
+   "r2": 0.464,
+   "spearman": 0.858,
+   "skill": -5.397
   },
   "trend": {
-   "rmse": 0.6,
-   "mae": 0.43,
-   "within90": 0.96,
-   "r2": 0.912,
-   "spearman": 0.96,
-   "skill": -0.123
+   "rmse": 0.67,
+   "mae": 0.47,
+   "within90": 1.07,
+   "r2": 0.886,
+   "spearman": 0.949,
+   "skill": -0.362
   },
   "learnt": {
-   "rmse": 0.59,
-   "mae": 0.44,
-   "within90": 0.97,
-   "r2": 0.913,
-   "spearman": 0.961,
-   "skill": -0.111
+   "rmse": 0.62,
+   "mae": 0.46,
+   "within90": 1.02,
+   "r2": 0.903,
+   "spearman": 0.954,
+   "skill": -0.161
   }
  },
  {
@@ -3990,17 +4034,17 @@
    "rmse": 1.48,
    "mae": 1.09,
    "within90": 2.55,
-   "r2": 0.661,
+   "r2": 0.662,
    "spearman": 0.798,
    "skill": 0.0
   },
   "line": {
    "rmse": 1.6,
-   "mae": 1.2,
+   "mae": 1.21,
    "within90": 2.6,
-   "r2": 0.606,
-   "spearman": 0.838,
-   "skill": -0.163
+   "r2": 0.605,
+   "spearman": 0.837,
+   "skill": -0.166
   },
   "peers": {
    "rmse": 1.02,
@@ -4014,9 +4058,9 @@
    "rmse": 2.28,
    "mae": 1.79,
    "within90": 3.89,
-   "r2": 0.2,
+   "r2": 0.199,
    "spearman": 0.306,
-   "skill": -1.364
+   "skill": -1.365
   },
   "trend": {
    "rmse": 3.46,
@@ -4024,15 +4068,15 @@
    "within90": 6.1,
    "r2": -0.845,
    "spearman": 0.793,
-   "skill": -4.449
+   "skill": -4.45
   },
   "learnt": {
    "rmse": 1.29,
    "mae": 0.99,
    "within90": 2.13,
-   "r2": 0.745,
+   "r2": 0.744,
    "spearman": 0.842,
-   "skill": 0.246
+   "skill": 0.243
   }
  }
 ]
