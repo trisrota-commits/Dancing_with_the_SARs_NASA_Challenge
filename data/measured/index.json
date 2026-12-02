@@ -1080,6 +1080,15 @@
   "file": "event-usgs-us6000ucfm.json"
  },
  {
+  "id": "event-usgs-us6000uee5",
+  "name": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+  "lat": 51.7693,
+  "lon": 177.1494,
+  "radiusKm": 25,
+  "event": 1795996800000.0,
+  "file": "event-usgs-us6000uee5.json"
+ },
+ {
   "id": "event-usgs-us7000tu4f",
   "name": "M 6.2 - 43 km ESE of Port-Olry, Vanuatu",
   "lat": -15.1891,

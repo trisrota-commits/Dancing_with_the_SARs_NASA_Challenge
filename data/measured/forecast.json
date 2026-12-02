@@ -898,6 +898,50 @@
   }
  },
  {
+  "id": "event-eonet-eonet-26793",
+  "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795478400000.0,
+   "date": "2026-11-24",
+   "firstPassAfter": "2026-11-30",
+   "outside": 0.062,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-30",
+   "time": 1796000307000,
+   "outside": 0.062,
+   "expected": 1.76
+  },
+  "last": {
+   "rmse": 1.26,
+   "mae": 0.65,
+   "within90": 1.45,
+   "r2": 0.751,
+   "spearman": 0.934,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.3,
+   "mae": 1.19,
+   "within90": 2.74,
+   "r2": 0.17,
+   "spearman": 0.803,
+   "skill": -2.339
+  },
+  "peers": {
+   "rmse": 1.24,
+   "mae": 0.61,
+   "within90": 1.58,
+   "r2": 0.758,
+   "spearman": 0.945,
+   "skill": 0.026
+  }
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "cells": 576,
@@ -1382,6 +1426,50 @@
    "r2": 0.956,
    "spearman": 0.97,
    "skill": 0.88
+  }
+ },
+ {
+  "id": "event-gdacs-fl1104304",
+  "name": "Flood in Slovenia",
+  "cells": 425,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795564800000.0,
+   "date": "2026-11-25",
+   "firstPassAfter": "2026-11-29",
+   "outside": 0.065,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-29",
+   "time": 1795976267000,
+   "outside": 0.065,
+   "expected": 0.43
+  },
+  "last": {
+   "rmse": 0.58,
+   "mae": 0.47,
+   "within90": 0.82,
+   "r2": 0.976,
+   "spearman": 0.655,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.07,
+   "mae": 0.91,
+   "within90": 1.42,
+   "r2": 0.918,
+   "spearman": 0.599,
+   "skill": -2.43
+  },
+  "peers": {
+   "rmse": 0.32,
+   "mae": 0.19,
+   "within90": 0.41,
+   "r2": 0.993,
+   "spearman": 0.955,
+   "skill": 0.692
   }
  },
  {
@@ -2777,6 +2865,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034064",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795219200000.0,
+   "date": "2026-11-21",
+   "firstPassAfter": "2026-11-29",
+   "outside": 0.184,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-29",
+   "time": 1795941383000,
+   "outside": 0.184,
+   "expected": 1.41
+  },
+  "last": {
+   "rmse": 1.75,
+   "mae": 1.33,
+   "within90": 2.98,
+   "r2": -0.256,
+   "spearman": 0.281,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.69,
+   "mae": 2.18,
+   "within90": 4.74,
+   "r2": -1.984,
+   "spearman": 0.048,
+   "skill": -1.377
+  },
+  "peers": {
+   "rmse": 0.94,
+   "mae": 0.74,
+   "within90": 1.5,
+   "r2": 0.639,
+   "spearman": 0.827,
+   "skill": 0.713
+  }
+ },
+ {
   "id": "event-gdacs-wf1034066",
   "name": "Forest fires in Australia",
   "cells": 576,
@@ -2862,6 +2994,50 @@
    "r2": 0.968,
    "spearman": 0.982,
    "skill": 0.753
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034096",
+  "name": "Forest fires in Mali",
+  "cells": 380,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795478400000.0,
+   "date": "2026-11-24",
+   "firstPassAfter": "2026-11-30",
+   "outside": 0.097,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-30",
+   "time": 1796016334000,
+   "outside": 0.097,
+   "expected": 0.17
+  },
+  "last": {
+   "rmse": 0.12,
+   "mae": 0.09,
+   "within90": 0.19,
+   "r2": 0.996,
+   "spearman": 0.998,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.26,
+   "mae": 0.21,
+   "within90": 0.45,
+   "r2": 0.982,
+   "spearman": 0.992,
+   "skill": -4.264
+  },
+  "peers": {
+   "rmse": 0.11,
+   "mae": 0.08,
+   "within90": 0.17,
+   "r2": 0.997,
+   "spearman": 0.998,
+   "skill": 0.153
   }
  },
  {
@@ -2997,6 +3173,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034117",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795564800000.0,
+   "date": "2026-11-25",
+   "firstPassAfter": "2026-11-30",
+   "outside": 0.05,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-30",
+   "time": 1796010174000,
+   "outside": 0.05,
+   "expected": 0.41
+  },
+  "last": {
+   "rmse": 0.59,
+   "mae": 0.48,
+   "within90": 0.97,
+   "r2": 0.486,
+   "spearman": 0.726,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.36,
+   "mae": 1.23,
+   "within90": 2.01,
+   "r2": -1.749,
+   "spearman": 0.257,
+   "skill": -4.351
+  },
+  "peers": {
+   "rmse": 0.24,
+   "mae": 0.19,
+   "within90": 0.39,
+   "r2": 0.918,
+   "spearman": 0.959,
+   "skill": 0.84
+  }
+ },
+ {
   "id": "event-gdacs-wf1034118",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -3082,6 +3302,50 @@
    "r2": 0.93,
    "spearman": 0.961,
    "skill": 0.698
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034127",
+  "name": "Forest fires in Brazil",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795305600000.0,
+   "date": "2026-11-22",
+   "firstPassAfter": "2026-11-29",
+   "outside": 0.33,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-29",
+   "time": 1795944083000,
+   "outside": 0.33,
+   "expected": 0.19
+  },
+  "last": {
+   "rmse": 0.21,
+   "mae": 0.13,
+   "within90": 0.28,
+   "r2": 0.979,
+   "spearman": 0.974,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.32,
+   "mae": 0.24,
+   "within90": 0.49,
+   "r2": 0.954,
+   "spearman": 0.923,
+   "skill": -1.255
+  },
+  "peers": {
+   "rmse": 0.2,
+   "mae": 0.13,
+   "within90": 0.26,
+   "r2": 0.981,
+   "spearman": 0.973,
+   "skill": 0.097
   }
  },
  {

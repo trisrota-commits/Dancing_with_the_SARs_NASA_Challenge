@@ -1,0 +1,69 @@
+{
+ "id": "event-usgs-us6000uee5",
+ "name": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+ "lat": 51.7693,
+ "lon": 177.1494,
+ "radiusKm": 25,
+ "track": "016-D-062-DHDH",
+ "setup": {
+  "lat": 51.7693,
+  "lon": 177.1494,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1795996800000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1792913716000,
+   "hh": -18.7,
+   "hv": -24.02,
+   "pixels": 1953,
+   "file": "NISAR_L2_PR_GCOV_034_016_D_062_2005_DHDH_A_20261025T073516_20261025T073529_P05036_N_P_J_001.h5"
+  },
+  {
+   "time": 1793950517000,
+   "hh": -16.02,
+   "hv": -23.27,
+   "pixels": 1953,
+   "file": "NISAR_L2_PR_GCOV_035_016_D_062_2005_DHDH_A_20261106T073517_20261106T073530_P05036_N_P_J_001.h5"
+  },
+  {
+   "time": 1794987317000,
+   "hh": -18.5,
+   "hv": -24.02,
+   "pixels": 1953,
+   "file": "NISAR_L2_PR_GCOV_036_016_D_062_2005_DHDH_A_20261118T073517_20261118T073530_P05036_N_P_J_001.h5"
+  },
+  {
+   "time": 1796024118000,
+   "hh": -15.78,
+   "hv": -22.42,
+   "pixels": 1953,
+   "file": "NISAR_L2_PR_GCOV_037_016_D_062_2005_DHDH_A_20261130T073518_20261130T073531_P05036_N_P_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1794987317000,
+  "after": 1796024118000,
+  "pol": "HH",
+  "image": "event-usgs-us6000uee5_change.png",
+  "bounds": {
+   "west": 177.06230221161766,
+   "east": 177.23649778838237,
+   "south": 51.71540132950054,
+   "north": 51.823198670499465
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 37.2,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-11-30: between 2026-11-18 and 2026-11-30, HH backscatter here changed by +2.7 dB and HV by +1.6 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 37% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 4 passes on track 016-D-062-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-11-30, and 'before' the last pass before it.",
+ "generated": "2026-12-02T13:11:30Z"
+}

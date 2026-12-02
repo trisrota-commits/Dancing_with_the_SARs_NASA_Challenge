@@ -538,25 +538,25 @@
   "id": "event-eonet-eonet-26791",
   "name": "Wildfire Dugger, Cleburne, Alabama",
   "cells": 576,
-  "passes": 3,
+  "passes": 4,
   "event": {
    "time": 1795564800000.0,
    "date": "2026-11-25",
-   "firstPassAfter": "2026-11-27",
-   "stood": 0.0747,
-   "recent": 0.0747,
-   "long": null,
+   "firstPassAfter": "2026-11-26",
+   "stood": 0.0,
+   "recent": 0.0139,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
-   "grade": "two"
+   "grade": "both"
   },
   "most": {
-   "date": "2026-11-27",
-   "time": 1795776913000,
-   "stood": 0.0747,
-   "recent": 0.0747,
-   "long": null
+   "date": "2026-11-26",
+   "time": 1795652878000,
+   "stood": 0.0,
+   "recent": 0.0139,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -564,11 +564,11 @@
   "id": "event-eonet-eonet-26793",
   "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
   "cells": 576,
-  "passes": 4,
+  "passes": 5,
   "event": {
    "time": 1795478400000.0,
    "date": "2026-11-24",
-   "firstPassAfter": "2026-11-27",
+   "firstPassAfter": "2026-11-30",
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -578,8 +578,8 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-27",
-   "time": 1795777048000,
+   "date": "2026-11-18",
+   "time": 1794963506000,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
@@ -919,12 +919,12 @@
  {
   "id": "event-gdacs-fl1104304",
   "name": "Flood in Slovenia",
-  "cells": 576,
-  "passes": 4,
+  "cells": 425,
+  "passes": 5,
   "event": {
    "time": 1795564800000.0,
    "date": "2026-11-25",
-   "firstPassAfter": "2026-11-25",
+   "firstPassAfter": "2026-11-29",
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -934,10 +934,10 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-25",
-   "time": 1795579346000,
+   "date": "2026-11-17",
+   "time": 1794939466000,
    "stood": 0.0,
-   "recent": 0.0,
+   "recent": 0.1682,
    "long": 0.0
   },
   "water": 0.0
@@ -2053,11 +2053,11 @@
   "id": "event-gdacs-wf1034064",
   "name": "Forest fires in Australia",
   "cells": 576,
-  "passes": 4,
+  "passes": 5,
   "event": {
    "time": 1795219200000.0,
    "date": "2026-11-21",
-   "firstPassAfter": "2026-11-22",
+   "firstPassAfter": "2026-11-29",
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -2067,11 +2067,11 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-22",
-   "time": 1795336116000,
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0
+   "date": "2026-11-17",
+   "time": 1794904582000,
+   "stood": 0.0469,
+   "recent": 0.0781,
+   "long": 0.0469
   },
   "water": 0.0
  },
@@ -2156,17 +2156,28 @@
  {
   "id": "event-gdacs-wf1034096",
   "name": "Forest fires in Mali",
-  "cells": 0,
-  "passes": 4,
+  "cells": 365,
+  "passes": 5,
   "event": {
    "time": 1795478400000.0,
    "date": "2026-11-24",
-   "firstPassAfter": null,
-   "stood": null,
-   "openWater": true
+   "firstPassAfter": "2026-11-30",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
   },
-  "most": null,
-  "water": 0.769
+  "most": {
+   "date": "2026-11-18",
+   "time": 1794979534000,
+   "stood": 0.0,
+   "recent": 0.0082,
+   "long": 0.0
+  },
+  "water": 0.039
  },
  {
   "id": "event-gdacs-wf1034097",
@@ -2328,25 +2339,25 @@
   "id": "event-gdacs-wf1034117",
   "name": "Forest fires in South Sudan",
   "cells": 576,
-  "passes": 4,
+  "passes": 5,
   "event": {
    "time": 1795564800000.0,
    "date": "2026-11-25",
-   "firstPassAfter": "2026-11-25",
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0,
+   "firstPassAfter": "2026-11-30",
+   "stood": 0.0069,
+   "recent": 0.0399,
+   "long": 0.0069,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-25",
-   "time": 1795578673000,
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0
+   "date": "2026-11-30",
+   "time": 1796010174000,
+   "stood": 0.0069,
+   "recent": 0.0399,
+   "long": 0.0069
   },
   "water": 0.0
  },
@@ -2458,25 +2469,25 @@
   "id": "event-gdacs-wf1034127",
   "name": "Forest fires in Brazil",
   "cells": 576,
-  "passes": 2,
+  "passes": 5,
   "event": {
    "time": 1795305600000.0,
    "date": "2026-11-22",
-   "firstPassAfter": "2026-11-24",
-   "stood": 0.0694,
-   "recent": 0.0694,
-   "long": null,
+   "firstPassAfter": "2026-11-29",
+   "stood": 0.0764,
+   "recent": 0.0851,
+   "long": 0.1528,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "both"
   },
   "most": {
-   "date": "2026-11-24",
-   "time": 1795557592000,
-   "stood": 0.0694,
-   "recent": 0.0694,
-   "long": null
+   "date": "2026-11-29",
+   "time": 1795944083000,
+   "stood": 0.0764,
+   "recent": 0.0851,
+   "long": 0.1528
   },
   "water": 0.0
  },
@@ -3027,6 +3038,32 @@
    "long": 0.0
   },
   "water": 0.01
+ },
+ {
+  "id": "event-usgs-us6000uee5",
+  "name": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+  "cells": 270,
+  "passes": 4,
+  "event": {
+   "time": 1795996800000.0,
+   "date": "2026-11-30",
+   "firstPassAfter": "2026-11-30",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-30",
+   "time": 1796024118000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.524
  },
  {
   "id": "event-usgs-us7000tu4f",
