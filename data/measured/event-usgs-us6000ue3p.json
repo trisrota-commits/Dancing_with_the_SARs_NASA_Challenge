@@ -1,0 +1,76 @@
+{
+ "id": "event-usgs-us6000ue3p",
+ "name": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+ "lat": 53.7048,
+ "lon": 157.9928,
+ "radiusKm": 25,
+ "track": "037-A-029-DHDH",
+ "setup": {
+  "lat": 53.7048,
+  "lon": 157.9928,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1795824000000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1792001622000,
+   "hh": -2.31,
+   "hv": -6.23,
+   "pixels": 7854,
+   "file": "NISAR_L2_PR_GCOV_033_037_A_029_4005_DHDH_A_20261014T181342_20261014T181349_P05023_N_P_J_001.h5"
+  },
+  {
+   "time": 1793038422000,
+   "hh": -5.63,
+   "hv": -10.33,
+   "pixels": 7854,
+   "file": "NISAR_L2_PR_GCOV_034_037_A_029_4005_DHDH_A_20261026T181342_20261026T181349_P05036_N_P_J_001.h5"
+  },
+  {
+   "time": 1794075223000,
+   "hh": -6.95,
+   "hv": -8.06,
+   "pixels": 7854,
+   "file": "NISAR_L2_PR_GCOV_035_037_A_029_4005_DHDH_A_20261107T181343_20261107T181350_P05036_N_P_J_001.h5"
+  },
+  {
+   "time": 1795112023000,
+   "hh": -8.9,
+   "hv": -12.17,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_036_037_A_029_2005_DHDH_M_20261119T181343_20261119T181414_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796148824000,
+   "hh": -8.19,
+   "hv": -10.12,
+   "pixels": 7854,
+   "file": "NISAR_L2_PR_GCOV_037_037_A_029_4005_DHDH_A_20261201T181344_20261201T181351_P05036_N_P_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795112023000,
+  "after": 1796148824000,
+  "pol": "HH",
+  "image": "event-usgs-us6000ue3p_change.png",
+  "bounds": {
+   "west": 157.9017465905516,
+   "east": 158.08385340944838,
+   "south": 53.650901329500535,
+   "north": 53.75869867049946
+  },
+  "weakerPct": 1.1,
+  "strongerPct": 1.4,
+  "spansEvent": true
+ },
+ "firstDrop": 1793038422000,
+ "summary": "Across the event of 2026-11-28: between 2026-11-19 and 2026-12-01, HH backscatter here changed by +0.7 dB and HV by +2.1 dB (mean within 500 m). Across the mapped area, 1% got at least 3 dB weaker and 1% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 037-A-029-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-11-28, and 'before' the last pass before it.",
+ "generated": "2026-12-03T17:28:43Z"
+}

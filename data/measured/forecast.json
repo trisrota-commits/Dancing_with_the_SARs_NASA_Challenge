@@ -898,6 +898,50 @@
   }
  },
  {
+  "id": "event-eonet-eonet-26792",
+  "name": "Wildfire Bagley, Lafayette, Mississippi",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795478400000.0,
+   "date": "2026-11-24",
+   "firstPassAfter": "2026-11-29",
+   "outside": 0.17,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-11-29",
+   "time": 1795950713000,
+   "outside": 0.17,
+   "expected": 0.82
+  },
+  "last": {
+   "rmse": 1.0,
+   "mae": 0.87,
+   "within90": 1.52,
+   "r2": 0.453,
+   "spearman": 0.444,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.69,
+   "mae": 1.51,
+   "within90": 2.54,
+   "r2": -0.559,
+   "spearman": 0.118,
+   "skill": -1.851
+  },
+  "peers": {
+   "rmse": 0.53,
+   "mae": 0.38,
+   "within90": 0.91,
+   "r2": 0.843,
+   "spearman": 0.861,
+   "skill": 0.713
+  }
+ },
+ {
   "id": "event-eonet-eonet-26793",
   "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
   "cells": 576,
@@ -3713,6 +3757,50 @@
   }
  },
  {
+  "id": "event-usgs-us6000ue3p",
+  "name": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795824000000.0,
+   "date": "2026-11-28",
+   "firstPassAfter": "2026-12-01",
+   "outside": 0.005,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-01",
+   "time": 1796148824000,
+   "outside": 0.005,
+   "expected": 1.17
+  },
+  "last": {
+   "rmse": 1.18,
+   "mae": 0.99,
+   "within90": 1.82,
+   "r2": 0.508,
+   "spearman": 0.768,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.93,
+   "mae": 1.67,
+   "within90": 2.96,
+   "r2": -0.318,
+   "spearman": 0.58,
+   "skill": -1.68
+  },
+  "peers": {
+   "rmse": 0.62,
+   "mae": 0.44,
+   "within90": 1.0,
+   "r2": 0.864,
+   "spearman": 0.919,
+   "skill": 0.723
+  }
+ },
+ {
   "id": "event-usgs-us7000tu4f",
   "name": "M 6.2 - 43 km ESE of Port-Olry, Vanuatu",
   "cells": 415,
@@ -4099,7 +4187,7 @@
   "id": "perito-moreno",
   "name": "Perito Moreno Glacier",
   "cells": 1014,
-  "passes": 12,
+  "passes": 13,
   "best": "learnt",
   "event": null,
   "peerSurprise": {
@@ -4109,52 +4197,52 @@
    "expected": 0.92
   },
   "last": {
-   "rmse": 0.91,
-   "mae": 0.59,
-   "within90": 1.39,
-   "r2": 0.94,
-   "spearman": 0.953,
+   "rmse": 0.88,
+   "mae": 0.58,
+   "within90": 1.35,
+   "r2": 0.943,
+   "spearman": 0.956,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.36,
-   "mae": 0.88,
-   "within90": 2.09,
-   "r2": 0.863,
-   "spearman": 0.922,
-   "skill": -1.254
+   "rmse": 1.35,
+   "mae": 0.87,
+   "within90": 2.07,
+   "r2": 0.865,
+   "spearman": 0.923,
+   "skill": -1.34
   },
   "peers": {
-   "rmse": 0.88,
-   "mae": 0.57,
-   "within90": 1.34,
-   "r2": 0.943,
-   "spearman": 0.957,
-   "skill": 0.059
+   "rmse": 0.86,
+   "mae": 0.55,
+   "within90": 1.31,
+   "r2": 0.946,
+   "spearman": 0.96,
+   "skill": 0.06
   },
   "mean": {
-   "rmse": 1.27,
+   "rmse": 1.28,
    "mae": 0.89,
-   "within90": 1.84,
-   "r2": 0.883,
-   "spearman": 0.891,
-   "skill": -0.947
+   "within90": 1.89,
+   "r2": 0.88,
+   "spearman": 0.889,
+   "skill": -1.114
   },
   "trend": {
-   "rmse": 1.09,
-   "mae": 0.78,
-   "within90": 1.72,
-   "r2": 0.913,
-   "spearman": 0.938,
-   "skill": -0.439
+   "rmse": 1.07,
+   "mae": 0.76,
+   "within90": 1.68,
+   "r2": 0.916,
+   "spearman": 0.939,
+   "skill": -0.46
   },
   "learnt": {
-   "rmse": 0.87,
-   "mae": 0.6,
-   "within90": 1.34,
-   "r2": 0.944,
-   "spearman": 0.958,
-   "skill": 0.078
+   "rmse": 0.85,
+   "mae": 0.59,
+   "within90": 1.3,
+   "r2": 0.946,
+   "spearman": 0.96,
+   "skill": 0.068
   }
  },
  {

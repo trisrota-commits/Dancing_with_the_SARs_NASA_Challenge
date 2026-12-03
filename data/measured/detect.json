@@ -561,6 +561,32 @@
   "water": 0.0
  },
  {
+  "id": "event-eonet-eonet-26792",
+  "name": "Wildfire Bagley, Lafayette, Mississippi",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1795478400000.0,
+   "date": "2026-11-24",
+   "firstPassAfter": "2026-11-29",
+   "stood": 0.0035,
+   "recent": 0.0035,
+   "long": 0.0087,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-29",
+   "time": 1795950713000,
+   "stood": 0.0035,
+   "recent": 0.0035,
+   "long": 0.0087
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-eonet-eonet-26793",
   "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
   "cells": 576,
@@ -2804,6 +2830,136 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034182",
+  "name": "Forest fires in Australia",
+  "cells": 496,
+  "passes": 4,
+  "event": {
+   "time": 1795910400000.0,
+   "date": "2026-11-29",
+   "firstPassAfter": "2026-11-29",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-29",
+   "time": 1795985766000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.139
+ },
+ {
+  "id": "event-gdacs-wf1034199",
+  "name": "Forest fires in Australia",
+  "cells": 266,
+  "passes": 4,
+  "event": {
+   "time": 1795910400000.0,
+   "date": "2026-11-29",
+   "firstPassAfter": "2026-12-01",
+   "stood": 0.0,
+   "recent": 0.0226,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-01",
+   "time": 1796115249000,
+   "stood": 0.0,
+   "recent": 0.0226,
+   "long": 0.0
+  },
+  "water": 0.234
+ },
+ {
+  "id": "event-gdacs-wf1034207",
+  "name": "Forest fires in Australia",
+  "cells": 237,
+  "passes": 4,
+  "event": {
+   "time": 1795824000000.0,
+   "date": "2026-11-28",
+   "firstPassAfter": "2026-11-29",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-29",
+   "time": 1795985666000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.589
+ },
+ {
+  "id": "event-gdacs-wf1034208",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1795824000000.0,
+   "date": "2026-11-28",
+   "firstPassAfter": "2026-11-28",
+   "stood": 0.0712,
+   "recent": 0.1406,
+   "long": 0.0712,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-28",
+   "time": 1795857446000,
+   "stood": 0.0712,
+   "recent": 0.1406,
+   "long": 0.0712
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034216",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1795910400000.0,
+   "date": "2026-11-29",
+   "firstPassAfter": "2026-11-29",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-29",
+   "time": 1795985800000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-usgs-us6000u19w",
   "name": "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
   "cells": 360,
@@ -3040,6 +3196,32 @@
   "water": 0.01
  },
  {
+  "id": "event-usgs-us6000ue3p",
+  "name": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1795824000000.0,
+   "date": "2026-11-28",
+   "firstPassAfter": "2026-12-01",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-19",
+   "time": 1795112023000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-usgs-us6000uee5",
   "name": "M 7.4 - 295 km ESE of Attu Station, Alaska",
   "cells": 270,
@@ -3200,7 +3382,7 @@
   "id": "perito-moreno",
   "name": "Perito Moreno Glacier",
   "cells": 1014,
-  "passes": 12,
+  "passes": 13,
   "event": null,
   "most": {
    "date": "2026-10-14",
