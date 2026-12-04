@@ -906,39 +906,39 @@
   "event": {
    "time": 1795478400000.0,
    "date": "2026-11-24",
-   "firstPassAfter": "2026-11-29",
-   "outside": 0.17,
+   "firstPassAfter": "2026-11-28",
+   "outside": 0.099,
    "newVersion": null
   },
   "peerSurprise": {
-   "date": "2026-11-29",
-   "time": 1795950713000,
-   "outside": 0.17,
-   "expected": 0.82
+   "date": "2026-11-28",
+   "time": 1795826643000,
+   "outside": 0.099,
+   "expected": 0.68
   },
   "last": {
-   "rmse": 1.0,
-   "mae": 0.87,
-   "within90": 1.52,
-   "r2": 0.453,
-   "spearman": 0.444,
+   "rmse": 0.64,
+   "mae": 0.48,
+   "within90": 1.03,
+   "r2": 0.776,
+   "spearman": 0.706,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.69,
-   "mae": 1.51,
-   "within90": 2.54,
-   "r2": -0.559,
-   "spearman": 0.118,
-   "skill": -1.851
+   "rmse": 1.09,
+   "mae": 0.87,
+   "within90": 1.73,
+   "r2": 0.352,
+   "spearman": 0.512,
+   "skill": -1.896
   },
   "peers": {
-   "rmse": 0.53,
-   "mae": 0.38,
-   "within90": 0.91,
-   "r2": 0.843,
-   "spearman": 0.861,
-   "skill": 0.713
+   "rmse": 0.42,
+   "mae": 0.3,
+   "within90": 0.68,
+   "r2": 0.905,
+   "spearman": 0.878,
+   "skill": 0.575
   }
  },
  {

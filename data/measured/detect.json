@@ -568,21 +568,21 @@
   "event": {
    "time": 1795478400000.0,
    "date": "2026-11-24",
-   "firstPassAfter": "2026-11-29",
-   "stood": 0.0035,
-   "recent": 0.0035,
-   "long": 0.0087,
+   "firstPassAfter": "2026-11-28",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0052,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-29",
-   "time": 1795950713000,
-   "stood": 0.0035,
-   "recent": 0.0035,
-   "long": 0.0087
+   "date": "2026-11-16",
+   "time": 1794789842000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -982,6 +982,32 @@
   },
   "most": null,
   "water": 0.778
+ },
+ {
+  "id": "event-gdacs-fl1104311",
+  "name": "Flood in Paraguay",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1795737600000.0,
+   "date": "2026-11-27",
+   "firstPassAfter": "2026-11-29",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-29",
+   "time": 1795989462000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
  },
  {
   "id": "event-gdacs-vo1000151",
@@ -2953,6 +2979,32 @@
   "most": {
    "date": "2026-11-29",
    "time": 1795985800000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034231",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1795910400000.0,
+   "date": "2026-11-29",
+   "firstPassAfter": "2026-12-01",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-01",
+   "time": 1796159634000,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
