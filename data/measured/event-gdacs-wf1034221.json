@@ -1,0 +1,61 @@
+{
+ "id": "event-gdacs-wf1034221",
+ "name": "Forest fires in C\u00f4te d'Ivoire",
+ "lat": 9.1905,
+ "lon": -3.8643,
+ "radiusKm": 25,
+ "track": "037-D-084-SHSH",
+ "setup": {
+  "lat": 9.1905,
+  "lon": -3.8643,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1795824000000.0,
+ "pols": [
+  "HH"
+ ],
+ "series": [
+  {
+   "time": 1792003503000,
+   "hh": -7.42,
+   "hv": null,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_033_037_D_084_2005_SHSH_M_20261014T184503_20261014T184538_P05023_N_F_J_001.h5"
+  },
+  {
+   "time": 1794077104000,
+   "hh": -9.67,
+   "hv": null,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_035_037_D_084_2005_SHSH_M_20261107T184504_20261107T184539_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796150705000,
+   "hh": -10.55,
+   "hv": null,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_037_037_D_084_2005_SHSH_M_20261201T184505_20261201T184540_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1794077104000,
+  "after": 1796150705000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034221_change.png",
+  "bounds": {
+   "west": -3.918899578346442,
+   "east": -3.809700421653558,
+   "south": 9.13660132950054,
+   "north": 9.24439867049946
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": 1796150705000,
+ "summary": "Across the event of 2026-11-28: between 2026-11-07 and 2026-12-01, HH backscatter here changed by -0.9 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 3 passes on track 037-D-084-SHSH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-11-28, and 'before' the last pass before it.",
+ "generated": "2026-12-04T22:39:50Z"
+}

@@ -1053,6 +1053,15 @@
   "file": "event-gdacs-wf1034216.json"
  },
  {
+  "id": "event-gdacs-wf1034221",
+  "name": "Forest fires in C\u00f4te d'Ivoire",
+  "lat": 9.1905,
+  "lon": -3.8643,
+  "radiusKm": 25,
+  "event": 1795824000000.0,
+  "file": "event-gdacs-wf1034221.json"
+ },
+ {
   "id": "event-gdacs-wf1034231",
   "name": "Forest fires in Australia",
   "lat": -15.3606,
