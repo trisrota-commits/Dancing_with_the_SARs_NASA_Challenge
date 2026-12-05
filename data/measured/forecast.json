@@ -1517,6 +1517,50 @@
   }
  },
  {
+  "id": "event-gdacs-fl1104311",
+  "name": "Flood in Paraguay",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795737600000.0,
+   "date": "2026-11-27",
+   "firstPassAfter": "2026-12-03",
+   "outside": 0.161,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-03",
+   "time": 1796291312000,
+   "outside": 0.161,
+   "expected": 0.96
+  },
+  "last": {
+   "rmse": 1.33,
+   "mae": 0.69,
+   "within90": 1.49,
+   "r2": 0.886,
+   "spearman": 0.949,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.21,
+   "mae": 1.36,
+   "within90": 2.5,
+   "r2": 0.688,
+   "spearman": 0.895,
+   "skill": -1.745
+  },
+  "peers": {
+   "rmse": 1.24,
+   "mae": 0.53,
+   "within90": 1.12,
+   "r2": 0.901,
+   "spearman": 0.959,
+   "skill": 0.132
+  }
+ },
+ {
   "id": "event-gdacs-vo1000151",
   "name": "Eruption  Taal",
   "cells": 402,
@@ -3393,6 +3437,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034232",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795910400000.0,
+   "date": "2026-11-29",
+   "firstPassAfter": "2026-12-03",
+   "outside": 0.0,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-03",
+   "time": 1796333398000,
+   "outside": 0.0,
+   "expected": 1.3
+  },
+  "last": {
+   "rmse": 1.67,
+   "mae": 1.31,
+   "within90": 2.65,
+   "r2": -0.449,
+   "spearman": 0.173,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 3.02,
+   "mae": 2.73,
+   "within90": 4.38,
+   "r2": -3.74,
+   "spearman": 0.072,
+   "skill": -2.272
+  },
+  "peers": {
+   "rmse": 0.62,
+   "mae": 0.4,
+   "within90": 0.97,
+   "r2": 0.799,
+   "spearman": 0.914,
+   "skill": 0.861
+  }
+ },
+ {
   "id": "event-usgs-us6000u19w",
   "name": "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
   "cells": 576,
@@ -3798,6 +3886,50 @@
    "r2": 0.864,
    "spearman": 0.919,
    "skill": 0.723
+  }
+ },
+ {
+  "id": "event-usgs-us6000uee5",
+  "name": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795996800000.0,
+   "date": "2026-11-30",
+   "firstPassAfter": "2026-12-03",
+   "outside": 0.436,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-03",
+   "time": 1796316594000,
+   "outside": 0.436,
+   "expected": 0.57
+  },
+  "last": {
+   "rmse": 1.68,
+   "mae": 1.48,
+   "within90": 2.57,
+   "r2": -0.855,
+   "spearman": 0.148,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.81,
+   "mae": 2.56,
+   "within90": 4.16,
+   "r2": -4.171,
+   "spearman": 0.148,
+   "skill": -1.787
+  },
+  "peers": {
+   "rmse": 0.47,
+   "mae": 0.36,
+   "within90": 0.79,
+   "r2": 0.855,
+   "spearman": 0.685,
+   "skill": 0.922
   }
  },
  {

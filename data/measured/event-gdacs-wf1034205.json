@@ -1,0 +1,54 @@
+{
+ "id": "event-gdacs-wf1034205",
+ "name": "Forest fires in Chad",
+ "lat": 10.456,
+ "lon": 17.9199,
+ "radiusKm": 25,
+ "track": "065-D-083-SHSH",
+ "setup": {
+  "lat": 10.456,
+  "lon": 17.9199,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1796083200000.0,
+ "pols": [
+  "HH"
+ ],
+ "series": [
+  {
+   "time": 1794244876000,
+   "hh": -14.02,
+   "hv": null,
+   "pixels": 1959,
+   "file": "NISAR_L2_PR_GCOV_035_065_D_083_2005_SHSH_A_20261109T172116_20261109T172151_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796318478000,
+   "hh": -13.78,
+   "hv": null,
+   "pixels": 1959,
+   "file": "NISAR_L2_PR_GCOV_037_065_D_083_2005_SHSH_A_20261203T172118_20261203T172152_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1794244876000,
+  "after": 1796318478000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034205_change.png",
+  "bounds": {
+   "west": 17.865091205597807,
+   "east": 17.97470879440219,
+   "south": 10.402101329500539,
+   "north": 10.50989867049946
+  },
+  "weakerPct": 0.1,
+  "strongerPct": 3.3,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-01: between 2026-11-09 and 2026-12-03, HH backscatter here changed by +0.2 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 3% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 2 passes on track 065-D-083-SHSH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-01, and 'before' the last pass before it.",
+ "generated": "2026-12-05T22:27:15Z"
+}
