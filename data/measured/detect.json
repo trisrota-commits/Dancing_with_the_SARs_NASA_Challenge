@@ -613,6 +613,32 @@
   "water": 0.0
  },
  {
+  "id": "event-eonet-eonet-26867",
+  "name": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+  "cells": 569,
+  "passes": 4,
+  "event": {
+   "time": 1796083200000.0,
+   "date": "2026-12-01",
+   "firstPassAfter": "2026-12-03",
+   "stood": 0.0,
+   "recent": 0.0053,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-03",
+   "time": 1796298206000,
+   "stood": 0.0,
+   "recent": 0.0053,
+   "long": 0.0
+  },
+  "water": 0.012
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "cells": 0,
@@ -2986,6 +3012,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034218",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796169600000.0,
+   "date": "2026-12-02",
+   "firstPassAfter": "2026-12-03",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-03",
+   "time": 1796289048000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034221",
   "name": "Forest fires in C\u00f4te d'Ivoire",
   "cells": 576,
@@ -3012,6 +3064,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034229",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796083200000.0,
+   "date": "2026-12-01",
+   "firstPassAfter": "2026-12-03",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-03",
+   "time": 1796288947000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034231",
   "name": "Forest fires in Australia",
   "cells": 576,
@@ -3034,6 +3112,32 @@
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034243",
+  "name": "Forest fires in Central African Republic, South Sudan, Sudan",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1795910400000.0,
+   "date": "2026-11-29",
+   "firstPassAfter": "2026-11-29",
+   "stood": 0.0069,
+   "recent": 0.0069,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-11-29",
+   "time": 1795970914000,
+   "stood": 0.0069,
+   "recent": 0.0069,
+   "long": null
   },
   "water": 0.0
  },
@@ -3324,6 +3428,32 @@
    "long": 0.0
   },
   "water": 0.524
+ },
+ {
+  "id": "event-usgs-us6000uei4",
+  "name": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1795996800000.0,
+   "date": "2026-11-30",
+   "firstPassAfter": "2026-12-03",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-21",
+   "time": 1795261207000,
+   "stood": 0.0,
+   "recent": 0.0069,
+   "long": 0.0
+  },
+  "water": 0.0
  },
  {
   "id": "event-usgs-us7000tu4f",
