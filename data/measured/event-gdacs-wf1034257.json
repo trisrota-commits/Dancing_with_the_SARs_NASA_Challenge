@@ -1,0 +1,61 @@
+{
+ "id": "event-gdacs-wf1034257",
+ "name": "Forest fires in South Sudan",
+ "lat": 7.623,
+ "lon": 25.7032,
+ "radiusKm": 25,
+ "track": "079-D-085-SHSH",
+ "setup": {
+  "lat": 7.623,
+  "lon": 25.7032,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1796083200000.0,
+ "pols": [
+  "HH"
+ ],
+ "series": [
+  {
+   "time": 1792255245000,
+   "hh": -4.78,
+   "hv": null,
+   "pixels": 1964,
+   "file": "NISAR_L2_PR_GCOV_033_079_D_085_2005_SHSH_A_20261017T164045_20261017T164120_P05023_N_F_J_001.h5"
+  },
+  {
+   "time": 1794328846000,
+   "hh": -6.77,
+   "hv": null,
+   "pixels": 1964,
+   "file": "NISAR_L2_PR_GCOV_035_079_D_085_2005_SHSH_A_20261110T164046_20261110T164121_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796402448000,
+   "hh": -6.86,
+   "hv": null,
+   "pixels": 1964,
+   "file": "NISAR_L2_PR_GCOV_037_079_D_085_2005_SHSH_A_20261204T164048_20261204T164122_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1794328846000,
+  "after": 1796402448000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034257_change.png",
+  "bounds": {
+   "west": 25.64882074573204,
+   "east": 25.75757925426796,
+   "south": 7.56910132950054,
+   "north": 7.676898670499461
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-01: between 2026-11-10 and 2026-12-04, HH backscatter here changed by -0.1 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 3 passes on track 079-D-085-SHSH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-01, and 'before' the last pass before it.",
+ "generated": "2026-12-06T22:31:04Z"
+}

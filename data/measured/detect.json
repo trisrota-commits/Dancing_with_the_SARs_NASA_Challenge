@@ -2988,12 +2988,12 @@
  {
   "id": "event-gdacs-wf1034207",
   "name": "Forest fires in Australia",
-  "cells": 237,
-  "passes": 4,
+  "cells": 573,
+  "passes": 5,
   "event": {
    "time": 1795824000000.0,
    "date": "2026-11-28",
-   "firstPassAfter": "2026-11-29",
+   "firstPassAfter": "2026-12-04",
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -3003,13 +3003,13 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-29",
-   "time": 1795985666000,
+   "date": "2026-11-22",
+   "time": 1795380365000,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
   },
-  "water": 0.589
+  "water": 0.005
  },
  {
   "id": "event-gdacs-wf1034208",
@@ -3197,11 +3197,11 @@
   "id": "event-gdacs-wf1034229",
   "name": "Forest fires in Australia",
   "cells": 576,
-  "passes": 4,
+  "passes": 5,
   "event": {
    "time": 1796083200000.0,
    "date": "2026-12-01",
-   "firstPassAfter": "2026-12-03",
+   "firstPassAfter": "2026-12-04",
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -3211,11 +3211,11 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-03",
-   "time": 1796288947000,
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0
+   "date": "2026-11-22",
+   "time": 1795380533000,
+   "stood": 0.0868,
+   "recent": 0.0868,
+   "long": 0.349
   },
   "water": 0.0
  },
@@ -3372,6 +3372,136 @@
    "stood": 0.0,
    "recent": 0.0069,
    "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034252",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1796169600000.0,
+   "date": "2026-12-02",
+   "firstPassAfter": "2026-12-04",
+   "stood": 0.0017,
+   "recent": 0.0017,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-04",
+   "time": 1796402448000,
+   "stood": 0.0017,
+   "recent": 0.0017,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034253",
+  "name": "Forest fires in South Sudan, Central African Republic",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1796169600000.0,
+   "date": "2026-12-02",
+   "firstPassAfter": "2026-12-04",
+   "stood": 0.0816,
+   "recent": 0.0816,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-04",
+   "time": 1796402448000,
+   "stood": 0.0816,
+   "recent": 0.0816,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034257",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 3,
+  "event": {
+   "time": 1796083200000.0,
+   "date": "2026-12-01",
+   "firstPassAfter": "2026-12-04",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "two"
+  },
+  "most": {
+   "date": "2026-12-04",
+   "time": 1796402448000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034267",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796169600000.0,
+   "date": "2026-12-02",
+   "firstPassAfter": "2026-12-04",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-04",
+   "time": 1796417334000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034271",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1796342400000.0,
+   "date": "2026-12-04",
+   "firstPassAfter": "2026-12-04",
+   "stood": 0.0729,
+   "recent": 0.0729,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-04",
+   "time": 1796402448000,
+   "stood": 0.0729,
+   "recent": 0.0729,
+   "long": null
   },
   "water": 0.0
  },
@@ -3783,14 +3913,14 @@
   "id": "mekong",
   "name": "Mekong Delta",
   "cells": 1024,
-  "passes": 13,
+  "passes": 14,
   "event": null,
   "most": {
-   "date": "2026-07-23",
-   "time": 1784805802000,
-   "stood": 0.0,
-   "recent": 0.0029,
-   "long": 0.0
+   "date": "2026-08-18",
+   "time": 1787092560000,
+   "stood": 0.0078,
+   "recent": 0.0264,
+   "long": 0.0107
   },
   "water": 0.0
  },
