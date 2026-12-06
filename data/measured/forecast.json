@@ -3437,6 +3437,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034141",
+  "name": "Forest fires in Chad",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795651200000.0,
+   "date": "2026-11-26",
+   "firstPassAfter": "2026-12-04",
+   "outside": 0.073,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-04",
+   "time": 1796357872000,
+   "outside": 0.073,
+   "expected": 0.22
+  },
+  "last": {
+   "rmse": 0.16,
+   "mae": 0.11,
+   "within90": 0.22,
+   "r2": 0.997,
+   "spearman": 0.999,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.36,
+   "mae": 0.27,
+   "within90": 0.63,
+   "r2": 0.983,
+   "spearman": 0.992,
+   "skill": -4.158
+  },
+  "peers": {
+   "rmse": 0.16,
+   "mae": 0.1,
+   "within90": 0.21,
+   "r2": 0.997,
+   "spearman": 0.999,
+   "skill": 0.032
+  }
+ },
+ {
   "id": "event-gdacs-wf1034232",
   "name": "Forest fires in Australia",
   "cells": 576,
@@ -4549,62 +4593,62 @@
   "id": "west-bengal",
   "name": "Rice fields of Bardhaman",
   "cells": 1024,
-  "passes": 12,
+  "passes": 14,
   "best": "learnt",
   "event": null,
   "peerSurprise": {
-   "date": "2026-11-16",
-   "time": 1794871758000,
-   "outside": 0.061,
-   "expected": 1.73
+   "date": "2026-10-06",
+   "time": 1791329857000,
+   "outside": 0.146,
+   "expected": 2.07
   },
   "last": {
-   "rmse": 1.48,
-   "mae": 1.09,
-   "within90": 2.55,
-   "r2": 0.662,
-   "spearman": 0.798,
+   "rmse": 1.88,
+   "mae": 1.49,
+   "within90": 3.07,
+   "r2": 0.697,
+   "spearman": 0.84,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.6,
-   "mae": 1.21,
-   "within90": 2.6,
-   "r2": 0.605,
-   "spearman": 0.837,
-   "skill": -0.166
+   "rmse": 1.94,
+   "mae": 1.49,
+   "within90": 3.12,
+   "r2": 0.678,
+   "spearman": 0.876,
+   "skill": -0.064
   },
   "peers": {
-   "rmse": 1.02,
-   "mae": 0.74,
-   "within90": 1.62,
-   "r2": 0.839,
-   "spearman": 0.9,
-   "skill": 0.525
+   "rmse": 1.22,
+   "mae": 0.91,
+   "within90": 1.86,
+   "r2": 0.873,
+   "spearman": 0.935,
+   "skill": 0.58
   },
   "mean": {
-   "rmse": 2.28,
-   "mae": 1.79,
-   "within90": 3.89,
-   "r2": 0.199,
-   "spearman": 0.306,
-   "skill": -1.365
+   "rmse": 4.12,
+   "mae": 3.21,
+   "within90": 7.15,
+   "r2": -0.448,
+   "spearman": 0.403,
+   "skill": -3.781
   },
   "trend": {
-   "rmse": 3.46,
-   "mae": 2.25,
-   "within90": 6.1,
-   "r2": -0.845,
-   "spearman": 0.793,
-   "skill": -4.45
+   "rmse": 2.49,
+   "mae": 1.93,
+   "within90": 3.99,
+   "r2": 0.471,
+   "spearman": 0.896,
+   "skill": -0.747
   },
   "learnt": {
-   "rmse": 1.29,
-   "mae": 0.99,
-   "within90": 2.13,
-   "r2": 0.744,
-   "spearman": 0.842,
-   "skill": 0.243
+   "rmse": 1.65,
+   "mae": 1.28,
+   "within90": 2.6,
+   "r2": 0.767,
+   "spearman": 0.886,
+   "skill": 0.23
   }
  }
 ]
