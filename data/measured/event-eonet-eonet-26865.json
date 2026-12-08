@@ -1,0 +1,69 @@
+{
+ "id": "event-eonet-eonet-26865",
+ "name": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+ "lat": 42.9362,
+ "lon": -118.7108,
+ "radiusKm": 25,
+ "track": "042-D-067-DHDH",
+ "setup": {
+  "lat": 42.9362,
+  "lon": -118.7108,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1796083200000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793069697000,
+   "hh": -10.32,
+   "hv": -18.75,
+   "pixels": 7860,
+   "file": "NISAR_L2_PR_GCOV_034_042_D_067_4005_DHDH_A_20261027T025457_20261027T025527_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794106498000,
+   "hh": -11.06,
+   "hv": -19.31,
+   "pixels": 7860,
+   "file": "NISAR_L2_PR_GCOV_035_042_D_067_4005_DHDH_A_20261108T025458_20261108T025533_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795143298000,
+   "hh": -9.01,
+   "hv": -17.02,
+   "pixels": 7860,
+   "file": "NISAR_L2_PR_GCOV_036_042_D_067_4005_DHDH_A_20261120T025458_20261120T025528_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796180099000,
+   "hh": -10.1,
+   "hv": -18.48,
+   "pixels": 7860,
+   "file": "NISAR_L2_PR_GCOV_037_042_D_067_4005_DHDH_A_20261202T025459_20261202T025534_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795143298000,
+  "after": 1796180099000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-26865_change.png",
+  "bounds": {
+   "west": -118.78442073207559,
+   "east": -118.63717926792442,
+   "south": 42.882301329500535,
+   "north": 42.990098670499464
+  },
+  "weakerPct": 2.5,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-01: between 2026-11-20 and 2026-12-02, HH backscatter here changed by -1.1 dB and HV by -1.5 dB (mean within 500 m). Across the mapped area, 2% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 4 passes on track 042-D-067-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-01, and 'before' the last pass before it.",
+ "generated": "2026-12-08T04:33:36Z"
+}

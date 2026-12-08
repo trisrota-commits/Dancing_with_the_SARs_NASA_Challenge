@@ -1,0 +1,76 @@
+{
+ "id": "event-gdacs-wf1034254",
+ "name": "Forest fires in Chad, Nigeria, Cameroon",
+ "lat": 13.2637,
+ "lon": 14.0802,
+ "radiusKm": 25,
+ "track": "101-A-008-DHDH",
+ "setup": {
+  "lat": 13.2637,
+  "lon": 14.0802,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1796169600000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1792384469000,
+   "hh": -5.6,
+   "hv": -11.88,
+   "pixels": 7854,
+   "file": "NISAR_L2_PR_GCOV_033_101_A_008_4005_DHDH_A_20261019T043429_20261019T043503_P05023_N_F_J_001.h5"
+  },
+  {
+   "time": 1793421269000,
+   "hh": -6.33,
+   "hv": -12.51,
+   "pixels": 7854,
+   "file": "NISAR_L2_PR_GCOV_034_101_A_008_4005_DHDH_A_20261031T043429_20261031T043504_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794458070000,
+   "hh": -6.26,
+   "hv": -12.6,
+   "pixels": 7854,
+   "file": "NISAR_L2_PR_GCOV_035_101_A_008_4005_DHDH_A_20261112T043430_20261112T043504_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795494870000,
+   "hh": -6.25,
+   "hv": -12.04,
+   "pixels": 7854,
+   "file": "NISAR_L2_PR_GCOV_036_101_A_008_4005_DHDH_A_20261124T043430_20261124T043505_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796531671000,
+   "hh": -5.82,
+   "hv": -11.2,
+   "pixels": 7854,
+   "file": "NISAR_L2_PR_GCOV_037_101_A_008_4005_DHDH_A_20261206T043431_20261206T043505_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795494870000,
+  "after": 1796531671000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034254_change.png",
+  "bounds": {
+   "west": 14.024824146860263,
+   "east": 14.135575853139736,
+   "south": 13.20980132950054,
+   "north": 13.31759867049946
+  },
+  "weakerPct": 1.6,
+  "strongerPct": 0.6,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-02: between 2026-11-24 and 2026-12-06, HH backscatter here changed by +0.4 dB and HV by +0.8 dB (mean within 500 m). Across the mapped area, 2% got at least 3 dB weaker and 1% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 101-A-008-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-02, and 'before' the last pass before it.",
+ "generated": "2026-12-08T04:32:43Z"
+}

@@ -3613,6 +3613,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034254",
+  "name": "Forest fires in Chad, Nigeria, Cameroon",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796169600000.0,
+   "date": "2026-12-02",
+   "firstPassAfter": "2026-12-06",
+   "outside": 0.2,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-06",
+   "time": 1796531671000,
+   "outside": 0.2,
+   "expected": 0.43
+  },
+  "last": {
+   "rmse": 0.79,
+   "mae": 0.31,
+   "within90": 0.59,
+   "r2": 0.955,
+   "spearman": 0.965,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.23,
+   "mae": 0.61,
+   "within90": 1.06,
+   "r2": 0.89,
+   "spearman": 0.909,
+   "skill": -1.424
+  },
+  "peers": {
+   "rmse": 0.8,
+   "mae": 0.29,
+   "within90": 0.6,
+   "r2": 0.954,
+   "spearman": 0.965,
+   "skill": -0.011
+  }
+ },
+ {
   "id": "event-usgs-us6000u19w",
   "name": "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
   "cells": 576,
