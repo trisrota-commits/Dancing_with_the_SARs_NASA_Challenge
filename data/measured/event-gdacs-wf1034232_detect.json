@@ -1,18 +1,18 @@
 {
  "id": "event-gdacs-wf1034232",
  "name": "Forest fires in Australia",
- "track": "067-A-169-DHDH",
+ "track": "046-D-097-DHDH",
  "cellM": 500.0,
  "cells": 576,
  "passes": 5,
- "from": "2026-10-16",
- "to": "2026-12-03",
+ "from": "2026-10-15",
+ "to": "2026-12-02",
  "falseAlarm": 0.01,
  "water": 0.0,
  "event": {
   "time": 1795910400000.0,
   "date": "2026-11-29",
-  "firstPassAfter": "2026-12-03",
+  "firstPassAfter": "2026-12-02",
   "stood": 0.0,
   "recent": 0.0,
   "long": 0.0,
@@ -22,17 +22,17 @@
   "grade": "both"
  },
  "most": {
-  "date": "2026-11-21",
-  "time": 1795296597000,
+  "date": "2026-11-20",
+  "time": 1795168277000,
   "stood": 0.0,
   "recent": 0.0,
   "long": 0.0
  },
  "picture": {
-  "date": "2026-12-03",
-  "time": 1796333398000,
-  "baselineFrom": "2026-10-16",
-  "baselineTo": "2026-11-21",
+  "date": "2026-12-02",
+  "time": 1796205078000,
+  "baselineFrom": "2026-10-15",
+  "baselineTo": "2026-11-20",
   "n": 24
  },
  "kindsOfChange": {
@@ -50,13 +50,13 @@
  },
  "byDate": [
   {
-   "time": 1795296597000,
-   "date": "2026-11-21",
+   "time": 1795168277000,
+   "date": "2026-11-20",
    "baseline": 2,
    "history": 3,
    "grade": "both",
    "channels": 2,
-   "threshold": 4.82,
+   "threshold": 9.12,
    "over": 0.0,
    "stood": 0.0,
    "recent": 0.0,
@@ -66,14 +66,14 @@
    "afterEvent": false
   },
   {
-   "time": 1796333398000,
-   "date": "2026-12-03",
+   "time": 1796205078000,
+   "date": "2026-12-02",
    "baseline": 2,
    "history": 4,
    "grade": "both",
    "channels": 2,
-   "threshold": 5.36,
-   "over": 0.0,
+   "threshold": 8.11,
+   "over": 0.0017,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -82,10 +82,10 @@
    "afterEvent": true
   }
  ],
- "summary": "On NISAR's first pass after the event of 2026-11-29 (2026-12-03), 0.0 % of the cells stood out: they read differently both from the two passes just before and from their own history over 4 passes.",
+ "summary": "On NISAR's first pass after the event of 2026-11-29 (2026-12-02), 0.0 % of the cells stood out: they read differently both from the two passes just before and from their own history over 4 passes.",
  "method": "NISAR L2 GCOV backscatter in cells of 500 m. From each pass the middle of all cells is taken away, so that what moved the whole area alike drops out. A cell stands out if two checks agree. One: its step from the mean of the 2 latest passes before (at an event: before the event) is beyond the spread such steps had over the area. Two: it lies beyond its own usual value and spread over the whole baseline (at most 10 passes). Both in HH and, where recorded, HV. Each threshold is the score that 1% of the cells exceeded when the baseline passes were judged against each other, and a cell counts only if at least 2 of its eight neighbours are over it too. Open water (cells whose cross-polarised echo is usually under -24 dB) is left out.",
  "limits": "It says that the ground changed and where, not why. A baseline of a few passes knows nothing of the season: a crop growing or ground freezing stands out as well. Over open water the echo follows the wind from pass to pass. Cells next to each other share speckle and weather, so a cluster is weaker evidence than its size suggests.",
- "generated": "2026-12-08T04:34:26Z",
+ "generated": "2026-12-09T01:35:38Z",
  "bounds": {
   "west": 125.72628559732577,
   "east": 125.83871440267423,

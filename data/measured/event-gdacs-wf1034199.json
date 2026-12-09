@@ -4,7 +4,7 @@
  "lat": -22.0575,
  "lon": 140.0877,
  "radiusKm": 25,
- "track": "031-D-099-DHDH",
+ "track": "052-A-167-DHDH",
  "setup": {
   "lat": -22.0575,
   "lon": 140.0877,
@@ -19,37 +19,44 @@
  ],
  "series": [
   {
-   "time": 1793004847000,
-   "hh": -19.48,
-   "hv": -25.18,
+   "time": 1792096232000,
+   "hh": -12.32,
+   "hv": -19.51,
    "pixels": 1963,
-   "file": "NISAR_L2_PR_GCOV_034_031_D_099_2005_DHDH_A_20261026T085407_20261026T085442_P05036_N_F_J_001.h5"
+   "file": "NISAR_L2_PR_GCOV_033_052_A_167_2005_DHDH_A_20261015T203032_20261015T203107_P05023_N_F_J_001.h5"
   },
   {
-   "time": 1794041648000,
-   "hh": -19.32,
-   "hv": -24.49,
+   "time": 1793133033000,
+   "hh": -12.78,
+   "hv": -19.9,
    "pixels": 1963,
-   "file": "NISAR_L2_PR_GCOV_035_031_D_099_2005_DHDH_A_20261107T085408_20261107T085442_P05036_N_F_J_001.h5"
+   "file": "NISAR_L2_PR_GCOV_034_052_A_167_2005_DHDH_A_20261027T203033_20261027T203107_P05036_N_F_J_001.h5"
   },
   {
-   "time": 1795078448000,
-   "hh": -18.71,
-   "hv": -24.76,
+   "time": 1794169833000,
+   "hh": -12.62,
+   "hv": -19.47,
    "pixels": 1963,
-   "file": "NISAR_L2_PR_GCOV_036_031_D_099_2005_DHDH_A_20261119T085408_20261119T085443_P05036_N_F_J_001.h5"
+   "file": "NISAR_L2_PR_GCOV_035_052_A_167_2005_DHDH_A_20261108T203033_20261108T203108_P05036_N_F_J_001.h5"
   },
   {
-   "time": 1796115249000,
-   "hh": -19.69,
-   "hv": -25.13,
+   "time": 1795206634000,
+   "hh": -12.38,
+   "hv": -19.84,
    "pixels": 1963,
-   "file": "NISAR_L2_PR_GCOV_037_031_D_099_2005_DHDH_A_20261201T085409_20261201T085444_P05036_N_F_J_001.h5"
+   "file": "NISAR_L2_PR_GCOV_036_052_A_167_2005_DHDH_A_20261120T203034_20261120T203108_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796243434000,
+   "hh": -12.84,
+   "hv": -19.75,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_037_052_A_167_2005_DHDH_A_20261202T203034_20261202T203109_P05036_N_F_J_001.h5"
   }
  ],
  "change": {
-  "before": 1795078448000,
-  "after": 1796115249000,
+  "before": 1795206634000,
+  "after": 1796243434000,
   "pol": "HH",
   "image": "event-gdacs-wf1034199_change.png",
   "bounds": {
@@ -58,12 +65,12 @@
    "south": -22.11139867049946,
    "north": -22.00360132950054
   },
-  "weakerPct": 17.3,
-  "strongerPct": 0.5,
+  "weakerPct": 1.5,
+  "strongerPct": 0.0,
   "spansEvent": true
  },
  "firstDrop": null,
- "summary": "Across the event of 2026-11-29: between 2026-11-19 and 2026-12-01, HH backscatter here changed by -1.0 dB and HV by -0.4 dB (mean within 500 m). Across the mapped area, 17% got at least 3 dB weaker and 0% at least 3 dB stronger.",
- "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 4 passes on track 031-D-099-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-11-29, and 'before' the last pass before it.",
- "generated": "2026-12-08T04:34:04Z"
+ "summary": "Across the event of 2026-11-29: between 2026-11-20 and 2026-12-02, HH backscatter here changed by -0.5 dB and HV by +0.1 dB (mean within 500 m). Across the mapped area, 2% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 052-A-167-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-11-29, and 'before' the last pass before it.",
+ "generated": "2026-12-09T01:33:44Z"
 }

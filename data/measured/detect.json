@@ -615,14 +615,14 @@
  {
   "id": "event-eonet-eonet-26865",
   "name": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
-  "cells": 556,
-  "passes": 4,
+  "cells": 497,
+  "passes": 5,
   "event": {
    "time": 1796083200000.0,
    "date": "2026-12-01",
-   "firstPassAfter": "2026-12-02",
+   "firstPassAfter": "2026-12-06",
    "stood": 0.0,
-   "recent": 0.0,
+   "recent": 0.008,
    "long": 0.0,
    "stillNext": null,
    "newVersion": null,
@@ -630,13 +630,13 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-02",
-   "time": 1796180099000,
+   "date": "2026-11-24",
+   "time": 1795525340000,
    "stood": 0.0,
-   "recent": 0.0,
+   "recent": 0.493,
    "long": 0.0
   },
-  "water": 0.035
+  "water": 0.137
  },
  {
   "id": "event-eonet-eonet-26866",
@@ -2884,28 +2884,28 @@
  {
   "id": "event-gdacs-wf1034161",
   "name": "Forest fires in Australia",
-  "cells": 517,
-  "passes": 4,
+  "cells": 327,
+  "passes": 5,
   "event": {
    "time": 1795824000000.0,
    "date": "2026-11-28",
-   "firstPassAfter": "2026-11-28",
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0,
+   "firstPassAfter": "2026-12-02",
+   "stood": 0.0245,
+   "recent": 0.0642,
+   "long": 0.0245,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-28",
-   "time": 1795901829000,
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0
+   "date": "2026-12-02",
+   "time": 1796205145000,
+   "stood": 0.0245,
+   "recent": 0.0642,
+   "long": 0.0245
   },
-  "water": 0.102
+  "water": 0.432
  },
  {
   "id": "event-gdacs-wf1034162",
@@ -2962,28 +2962,28 @@
  {
   "id": "event-gdacs-wf1034199",
   "name": "Forest fires in Australia",
-  "cells": 266,
-  "passes": 4,
+  "cells": 532,
+  "passes": 5,
   "event": {
    "time": 1795910400000.0,
    "date": "2026-11-29",
-   "firstPassAfter": "2026-12-01",
-   "stood": 0.0,
-   "recent": 0.0226,
-   "long": 0.0,
+   "firstPassAfter": "2026-12-02",
+   "stood": 0.0301,
+   "recent": 0.0583,
+   "long": 0.0301,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-01",
-   "time": 1796115249000,
-   "stood": 0.0,
-   "recent": 0.0226,
-   "long": 0.0
+   "date": "2026-12-02",
+   "time": 1796243434000,
+   "stood": 0.0301,
+   "recent": 0.0583,
+   "long": 0.0301
   },
-  "water": 0.234
+  "water": 0.076
  },
  {
   "id": "event-gdacs-wf1034205",
@@ -3071,7 +3071,7 @@
   "event": {
    "time": 1796169600000.0,
    "date": "2026-12-02",
-   "firstPassAfter": "2026-12-03",
+   "firstPassAfter": "2026-12-02",
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -3081,8 +3081,8 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-03",
-   "time": 1796333398000,
+   "date": "2026-12-02",
+   "time": 1796205078000,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
@@ -3279,7 +3279,7 @@
   "event": {
    "time": 1795910400000.0,
    "date": "2026-11-29",
-   "firstPassAfter": "2026-12-03",
+   "firstPassAfter": "2026-12-02",
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -3289,8 +3289,8 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-21",
-   "time": 1795296597000,
+   "date": "2026-11-20",
+   "time": 1795168277000,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
@@ -3300,12 +3300,12 @@
  {
   "id": "event-gdacs-wf1034234",
   "name": "Forest fires in Australia",
-  "cells": 573,
+  "cells": 576,
   "passes": 4,
   "event": {
    "time": 1796083200000.0,
    "date": "2026-12-01",
-   "firstPassAfter": "2026-12-03",
+   "firstPassAfter": "2026-12-02",
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -3315,65 +3315,65 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-03",
-   "time": 1796333398000,
+   "date": "2026-12-02",
+   "time": 1796205078000,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
   },
-  "water": 0.005
+  "water": 0.0
  },
  {
   "id": "event-gdacs-wf1034243",
   "name": "Forest fires in Central African Republic, South Sudan, Sudan",
   "cells": 576,
-  "passes": 2,
+  "passes": 5,
   "event": {
    "time": 1795910400000.0,
    "date": "2026-11-29",
-   "firstPassAfter": "2026-11-29",
-   "stood": 0.0069,
-   "recent": 0.0069,
-   "long": null,
+   "firstPassAfter": "2026-12-02",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "both"
   },
   "most": {
-   "date": "2026-11-29",
-   "time": 1795970914000,
-   "stood": 0.0069,
-   "recent": 0.0069,
-   "long": null
+   "date": "2026-11-20",
+   "time": 1795147206000,
+   "stood": 0.0,
+   "recent": 0.0226,
+   "long": 0.0
   },
   "water": 0.0
  },
  {
   "id": "event-gdacs-wf1034248",
   "name": "Forest fires in Australia",
-  "cells": 575,
+  "cells": 576,
   "passes": 4,
   "event": {
    "time": 1796169600000.0,
    "date": "2026-12-02",
-   "firstPassAfter": "2026-12-03",
+   "firstPassAfter": "2026-12-02",
    "stood": 0.0,
-   "recent": 0.0122,
-   "long": 0.0,
+   "recent": 0.0139,
+   "long": 0.0035,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-03",
-   "time": 1796333398000,
+   "date": "2026-12-02",
+   "time": 1796205078000,
    "stood": 0.0,
-   "recent": 0.0122,
-   "long": 0.0
+   "recent": 0.0139,
+   "long": 0.0035
   },
-  "water": 0.002
+  "water": 0.0
  },
  {
   "id": "event-gdacs-wf1034250",
@@ -3608,6 +3608,58 @@
    "long": 0.9525
   },
   "water": 0.012
+ },
+ {
+  "id": "event-gdacs-wf1034292",
+  "name": "Forest fires in Central African Republic, Sudan",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1796342400000.0,
+   "date": "2026-12-04",
+   "firstPassAfter": "2026-12-06",
+   "stood": 0.0087,
+   "recent": 0.0087,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-06",
+   "time": 1796576213000,
+   "stood": 0.0087,
+   "recent": 0.0087,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034303",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796428800000.0,
+   "date": "2026-12-05",
+   "firstPassAfter": "2026-12-06",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-06",
+   "time": 1796546750000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
  },
  {
   "id": "event-usgs-us6000u19w",
@@ -4020,11 +4072,11 @@
   "passes": 14,
   "event": null,
   "most": {
-   "date": "2026-08-18",
-   "time": 1787092560000,
-   "stood": 0.0078,
-   "recent": 0.0264,
-   "long": 0.0107
+   "date": "2026-07-23",
+   "time": 1784805802000,
+   "stood": 0.0,
+   "recent": 0.0029,
+   "long": 0.0
   },
   "water": 0.0
  },

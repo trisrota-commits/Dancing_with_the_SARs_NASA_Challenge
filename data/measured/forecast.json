@@ -986,6 +986,50 @@
   }
  },
  {
+  "id": "event-eonet-eonet-26865",
+  "name": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796083200000.0,
+   "date": "2026-12-01",
+   "firstPassAfter": "2026-12-06",
+   "outside": 0.059,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-06",
+   "time": 1796562141000,
+   "outside": 0.059,
+   "expected": 0.87
+  },
+  "last": {
+   "rmse": 0.77,
+   "mae": 0.6,
+   "within90": 1.33,
+   "r2": 0.934,
+   "spearman": 0.95,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.57,
+   "mae": 1.38,
+   "within90": 2.36,
+   "r2": 0.724,
+   "spearman": 0.834,
+   "skill": -3.183
+  },
+  "peers": {
+   "rmse": 0.48,
+   "mae": 0.37,
+   "within90": 0.82,
+   "r2": 0.974,
+   "spearman": 0.981,
+   "skill": 0.607
+  }
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "cells": 576,
@@ -3481,6 +3525,94 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034161",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795824000000.0,
+   "date": "2026-11-28",
+   "firstPassAfter": "2026-12-02",
+   "outside": 0.474,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-02",
+   "time": 1796205145000,
+   "outside": 0.474,
+   "expected": 0.22
+  },
+  "last": {
+   "rmse": 0.35,
+   "mae": 0.26,
+   "within90": 0.58,
+   "r2": 0.942,
+   "spearman": 0.978,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.46,
+   "mae": 0.39,
+   "within90": 0.69,
+   "r2": 0.901,
+   "spearman": 0.942,
+   "skill": -0.697
+  },
+  "peers": {
+   "rmse": 0.22,
+   "mae": 0.15,
+   "within90": 0.36,
+   "r2": 0.978,
+   "spearman": 0.989,
+   "skill": 0.62
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034199",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795910400000.0,
+   "date": "2026-11-29",
+   "firstPassAfter": "2026-12-02",
+   "outside": 0.066,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-02",
+   "time": 1796243434000,
+   "outside": 0.066,
+   "expected": 0.77
+  },
+  "last": {
+   "rmse": 0.97,
+   "mae": 0.79,
+   "within90": 1.57,
+   "r2": 0.785,
+   "spearman": 0.892,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.57,
+   "mae": 1.22,
+   "within90": 2.63,
+   "r2": 0.433,
+   "spearman": 0.738,
+   "skill": -1.632
+  },
+  "peers": {
+   "rmse": 0.47,
+   "mae": 0.38,
+   "within90": 0.74,
+   "r2": 0.949,
+   "spearman": 0.975,
+   "skill": 0.762
+  }
+ },
+ {
   "id": "event-gdacs-wf1034207",
   "name": "Forest fires in Australia",
   "cells": 576,
@@ -3577,39 +3709,83 @@
   "event": {
    "time": 1795910400000.0,
    "date": "2026-11-29",
-   "firstPassAfter": "2026-12-03",
-   "outside": 0.0,
+   "firstPassAfter": "2026-12-02",
+   "outside": 0.01,
    "newVersion": null
   },
   "peerSurprise": {
-   "date": "2026-12-03",
-   "time": 1796333398000,
-   "outside": 0.0,
-   "expected": 1.3
+   "date": "2026-12-02",
+   "time": 1796205078000,
+   "outside": 0.01,
+   "expected": 0.67
   },
   "last": {
-   "rmse": 1.67,
-   "mae": 1.31,
-   "within90": 2.65,
-   "r2": -0.449,
-   "spearman": 0.173,
+   "rmse": 0.48,
+   "mae": 0.36,
+   "within90": 0.73,
+   "r2": 0.816,
+   "spearman": 0.91,
    "skill": 0.0
   },
   "line": {
-   "rmse": 3.02,
-   "mae": 2.73,
-   "within90": 4.38,
-   "r2": -3.74,
-   "spearman": 0.072,
-   "skill": -2.272
+   "rmse": 0.91,
+   "mae": 0.75,
+   "within90": 1.35,
+   "r2": 0.341,
+   "spearman": 0.727,
+   "skill": -2.57
   },
   "peers": {
-   "rmse": 0.62,
-   "mae": 0.4,
-   "within90": 0.97,
-   "r2": 0.799,
-   "spearman": 0.914,
-   "skill": 0.861
+   "rmse": 0.33,
+   "mae": 0.2,
+   "within90": 0.47,
+   "r2": 0.913,
+   "spearman": 0.966,
+   "skill": 0.526
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034243",
+  "name": "Forest fires in Central African Republic, South Sudan, Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1795910400000.0,
+   "date": "2026-11-29",
+   "firstPassAfter": "2026-12-02",
+   "outside": 0.049,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-02",
+   "time": 1796184006000,
+   "outside": 0.049,
+   "expected": 0.2
+  },
+  "last": {
+   "rmse": 0.15,
+   "mae": 0.12,
+   "within90": 0.25,
+   "r2": 0.904,
+   "spearman": 0.953,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.55,
+   "mae": 0.41,
+   "within90": 0.96,
+   "r2": -0.275,
+   "spearman": 0.67,
+   "skill": -12.262
+  },
+  "peers": {
+   "rmse": 0.12,
+   "mae": 0.09,
+   "within90": 0.19,
+   "r2": 0.945,
+   "spearman": 0.966,
+   "skill": 0.429
   }
  },
  {
@@ -4416,61 +4592,61 @@
   "name": "Mekong Delta",
   "cells": 1024,
   "passes": 14,
-  "best": "last",
+  "best": "learnt",
   "event": null,
   "peerSurprise": {
-   "date": "2026-10-05",
-   "time": 1791239760000,
-   "outside": 0.125,
-   "expected": 0.84
+   "date": "2026-10-03",
+   "time": 1791026600000,
+   "outside": 0.139,
+   "expected": 0.62
   },
   "last": {
-   "rmse": 0.72,
-   "mae": 0.49,
-   "within90": 1.02,
-   "r2": 0.945,
-   "spearman": 0.964,
+   "rmse": 0.69,
+   "mae": 0.43,
+   "within90": 0.91,
+   "r2": 0.954,
+   "spearman": 0.972,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.19,
-   "mae": 0.89,
-   "within90": 1.63,
-   "r2": 0.851,
-   "spearman": 0.9,
-   "skill": -1.717
+   "rmse": 1.09,
+   "mae": 0.69,
+   "within90": 1.42,
+   "r2": 0.886,
+   "spearman": 0.934,
+   "skill": -1.5
   },
   "peers": {
-   "rmse": 0.57,
-   "mae": 0.31,
-   "within90": 0.71,
-   "r2": 0.966,
-   "spearman": 0.988,
-   "skill": 0.377
+   "rmse": 0.58,
+   "mae": 0.3,
+   "within90": 0.64,
+   "r2": 0.968,
+   "spearman": 0.989,
+   "skill": 0.296
   },
   "mean": {
-   "rmse": 0.82,
-   "mae": 0.6,
-   "within90": 1.18,
-   "r2": 0.929,
-   "spearman": 0.96,
-   "skill": -0.288
+   "rmse": 0.73,
+   "mae": 0.51,
+   "within90": 1.09,
+   "r2": 0.948,
+   "spearman": 0.971,
+   "skill": -0.131
   },
   "trend": {
-   "rmse": 0.81,
-   "mae": 0.54,
-   "within90": 1.08,
+   "rmse": 0.84,
+   "mae": 0.53,
+   "within90": 1.09,
    "r2": 0.932,
-   "spearman": 0.966,
-   "skill": -0.248
+   "spearman": 0.961,
+   "skill": -0.478
   },
   "learnt": {
-   "rmse": 0.75,
-   "mae": 0.52,
-   "within90": 1.03,
-   "r2": 0.942,
-   "spearman": 0.963,
-   "skill": -0.06
+   "rmse": 0.66,
+   "mae": 0.42,
+   "within90": 0.88,
+   "r2": 0.958,
+   "spearman": 0.976,
+   "skill": 0.077
   }
  },
  {
