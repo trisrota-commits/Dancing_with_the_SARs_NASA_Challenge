@@ -1,0 +1,76 @@
+{
+ "id": "event-eonet-eonet-27009",
+ "name": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+ "lat": 37.0913,
+ "lon": -83.5055,
+ "radiusKm": 25,
+ "track": "119-A-020-DHDH",
+ "setup": {
+  "lat": 37.0913,
+  "lon": -83.5055,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1796169600000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1792492747000,
+   "hh": -5.07,
+   "hv": -9.56,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_033_119_A_020_4005_DHDH_A_20261020T103907_20261020T103942_P05023_N_F_J_001.h5"
+  },
+  {
+   "time": 1793529547000,
+   "hh": -5.03,
+   "hv": -9.36,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_034_119_A_020_4005_DHDH_A_20261101T103907_20261101T103942_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794566348000,
+   "hh": -5.38,
+   "hv": -9.46,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_035_119_A_020_4005_DHDH_A_20261113T103908_20261113T103942_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795603148000,
+   "hh": -5.32,
+   "hv": -9.51,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_036_119_A_020_4005_DHDH_A_20261125T103908_20261125T103943_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796639949000,
+   "hh": -4.63,
+   "hv": -8.73,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_037_119_A_020_4005_DHDH_A_20261207T103909_20261207T103944_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795603148000,
+  "after": 1796639949000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-27009_change.png",
+  "bounds": {
+   "west": -83.57306966915219,
+   "east": -83.4379303308478,
+   "south": 37.03740132950053,
+   "north": 37.14519867049946
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 0.3,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-02: between 2026-11-25 and 2026-12-07, HH backscatter here changed by +0.7 dB and HV by +0.8 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 119-A-020-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-02, and 'before' the last pass before it.",
+ "generated": "2026-12-10T18:42:54Z"
+}

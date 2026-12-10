@@ -252,6 +252,33 @@
   "file": "event-eonet-eonet-26867.json"
  },
  {
+  "id": "event-eonet-eonet-27006",
+  "name": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+  "lat": 29.1543,
+  "lon": -95.2637,
+  "radiusKm": 25,
+  "event": 1796601600000.0,
+  "file": "event-eonet-eonet-27006.json"
+ },
+ {
+  "id": "event-eonet-eonet-27008",
+  "name": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+  "lat": 48.4499,
+  "lon": -117.2129,
+  "radiusKm": 25,
+  "event": 1796256000000.0,
+  "file": "event-eonet-eonet-27008.json"
+ },
+ {
+  "id": "event-eonet-eonet-27009",
+  "name": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+  "lat": 37.0913,
+  "lon": -83.5055,
+  "radiusKm": 25,
+  "event": 1796169600000.0,
+  "file": "event-eonet-eonet-27009.json"
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "lat": -15.4332,

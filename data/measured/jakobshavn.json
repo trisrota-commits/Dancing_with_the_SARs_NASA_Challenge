@@ -134,5 +134,5 @@
  "firstDrop": null,
  "summary": "Between 2026-06-18 and 2026-12-03, HH backscatter here changed by +3.3 dB (mean within 500 m). Across the mapped area, 31% got at least 3 dB weaker and 14% at least 3 dB stronger.",
  "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 14 passes on track 059-A-037-SHNA. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the pass that differs most from the first in HH.",
- "generated": "2026-12-09T17:07:12Z"
+ "generated": "2026-12-10T18:39:25Z"
 }

@@ -1,0 +1,69 @@
+{
+ "id": "event-eonet-eonet-27008",
+ "name": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+ "lat": 48.4499,
+ "lon": -117.2129,
+ "radiusKm": 25,
+ "track": "077-A-026-DHDH",
+ "setup": {
+  "lat": 48.4499,
+  "lon": -117.2129,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1796256000000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793278042000,
+   "hh": -13.15,
+   "hv": -18.58,
+   "pixels": 7855,
+   "file": "NISAR_L2_PR_GCOV_034_077_A_026_4005_DHDH_A_20261029T124722_20261029T124757_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794314842000,
+   "hh": -12.55,
+   "hv": -17.88,
+   "pixels": 7855,
+   "file": "NISAR_L2_PR_GCOV_035_077_A_026_4005_DHDH_A_20261110T124722_20261110T124758_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795351643000,
+   "hh": -15.79,
+   "hv": -21.77,
+   "pixels": 7855,
+   "file": "NISAR_L2_PR_GCOV_036_077_A_026_4005_DHDH_A_20261122T124723_20261122T124758_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796388444000,
+   "hh": -14.2,
+   "hv": -20.01,
+   "pixels": 7855,
+   "file": "NISAR_L2_PR_GCOV_037_077_A_026_4005_DHDH_A_20261204T124724_20261204T124759_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795351643000,
+  "after": 1796388444000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-27008_change.png",
+  "bounds": {
+   "west": -117.29416146132345,
+   "east": -117.13163853867655,
+   "south": 48.396001329500535,
+   "north": 48.503798670499464
+  },
+  "weakerPct": 1.3,
+  "strongerPct": 13.9,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-03: between 2026-11-22 and 2026-12-04, HH backscatter here changed by +1.6 dB and HV by +1.8 dB (mean within 500 m). Across the mapped area, 1% got at least 3 dB weaker and 14% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 4 passes on track 077-A-026-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-03, and 'before' the last pass before it.",
+ "generated": "2026-12-10T18:41:54Z"
+}
