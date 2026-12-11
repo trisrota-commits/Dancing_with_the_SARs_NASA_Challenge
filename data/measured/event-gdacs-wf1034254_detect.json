@@ -1,38 +1,38 @@
 {
  "id": "event-gdacs-wf1034254",
  "name": "Forest fires in Chad, Nigeria, Cameroon",
- "track": "101-A-008-DHDH",
+ "track": "094-D-082-DHDH",
  "cellM": 500.0,
  "cells": 576,
  "passes": 5,
- "from": "2026-10-19",
- "to": "2026-12-06",
+ "from": "2026-10-18",
+ "to": "2026-12-05",
  "falseAlarm": 0.01,
  "water": 0.0,
  "event": {
   "time": 1796169600000.0,
   "date": "2026-12-02",
-  "firstPassAfter": "2026-12-06",
+  "firstPassAfter": "2026-12-05",
   "stood": 0.0087,
   "recent": 0.0104,
-  "long": 0.0677,
+  "long": 0.0712,
   "stillNext": null,
   "newVersion": null,
   "baseline": 2,
   "grade": "both"
  },
  "most": {
-  "date": "2026-12-06",
-  "time": 1796531671000,
+  "date": "2026-12-05",
+  "time": 1796492243000,
   "stood": 0.0087,
   "recent": 0.0104,
-  "long": 0.0677
+  "long": 0.0712
  },
  "picture": {
-  "date": "2026-12-06",
-  "time": 1796531671000,
-  "baselineFrom": "2026-10-19",
-  "baselineTo": "2026-11-24",
+  "date": "2026-12-05",
+  "time": 1796492243000,
+  "baselineFrom": "2026-10-18",
+  "baselineTo": "2026-11-23",
   "n": 24
  },
  "kindsOfChange": {
@@ -50,33 +50,33 @@
  },
  "byDate": [
   {
-   "time": 1795494870000,
-   "date": "2026-11-24",
+   "time": 1795455442000,
+   "date": "2026-11-23",
    "baseline": 2,
    "history": 3,
    "grade": "both",
    "channels": 2,
-   "threshold": 43.56,
-   "over": 0.0174,
+   "threshold": 32.92,
+   "over": 0.0208,
    "stood": 0.0,
-   "recent": 0.0139,
+   "recent": 0.0174,
    "long": 0.0,
    "rose": 0.0,
    "fell": 0.0,
    "afterEvent": false
   },
   {
-   "time": 1796531671000,
-   "date": "2026-12-06",
+   "time": 1796492243000,
+   "date": "2026-12-05",
    "baseline": 2,
    "history": 4,
    "grade": "both",
    "channels": 2,
-   "threshold": 34.87,
+   "threshold": 35.94,
    "over": 0.0139,
    "stood": 0.0087,
    "recent": 0.0104,
-   "long": 0.0677,
+   "long": 0.0712,
    "rose": 0.0,
    "fell": 0.0087,
    "kinds": {
@@ -89,13 +89,13 @@
     "other": 0.0
    },
    "afterEvent": true,
-   "image": "event-gdacs-wf1034254_stood_2026-12-06.png"
+   "image": "event-gdacs-wf1034254_stood_2026-12-05.png"
   }
  ],
- "summary": "On NISAR's first pass after the event of 2026-12-02 (2026-12-06), 0.9 % of the cells stood out: they read differently both from the two passes just before and from their own history over 4 passes.",
+ "summary": "On NISAR's first pass after the event of 2026-12-02 (2026-12-05), 0.9 % of the cells stood out: they read differently both from the two passes just before and from their own history over 4 passes.",
  "method": "NISAR L2 GCOV backscatter in cells of 500 m. From each pass the middle of all cells is taken away, so that what moved the whole area alike drops out. A cell stands out if two checks agree. One: its step from the mean of the 2 latest passes before (at an event: before the event) is beyond the spread such steps had over the area. Two: it lies beyond its own usual value and spread over the whole baseline (at most 10 passes). Both in HH and, where recorded, HV. Each threshold is the score that 1% of the cells exceeded when the baseline passes were judged against each other, and a cell counts only if at least 2 of its eight neighbours are over it too. Open water (cells whose cross-polarised echo is usually under -24 dB) is left out.",
  "limits": "It says that the ground changed and where, not why. A baseline of a few passes knows nothing of the season: a crop growing or ground freezing stands out as well. Over open water the echo follows the wind from pass to pass. Cells next to each other share speckle and weather, so a cluster is weaker evidence than its size suggests.",
- "generated": "2026-12-10T18:47:27Z",
+ "generated": "2026-12-11T20:10:12Z",
  "bounds": {
   "west": 14.024824146860263,
   "east": 14.135575853139736,

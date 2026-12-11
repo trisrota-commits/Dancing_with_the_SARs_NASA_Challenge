@@ -3,7 +3,7 @@
   "id": "aletsch",
   "name": "Aletsch Glacier (Konkordiaplatz)",
   "cells": 1020,
-  "passes": 13,
+  "passes": 14,
   "best": "last",
   "event": null,
   "peerSurprise": {
@@ -13,52 +13,52 @@
    "expected": 1.2
   },
   "last": {
-   "rmse": 0.83,
-   "mae": 0.55,
-   "within90": 1.18,
-   "r2": 0.941,
-   "spearman": 0.97,
+   "rmse": 0.8,
+   "mae": 0.52,
+   "within90": 1.15,
+   "r2": 0.945,
+   "spearman": 0.971,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.43,
-   "mae": 0.89,
-   "within90": 1.93,
-   "r2": 0.825,
-   "spearman": 0.92,
-   "skill": -1.959
+   "rmse": 1.39,
+   "mae": 0.86,
+   "within90": 1.88,
+   "r2": 0.835,
+   "spearman": 0.923,
+   "skill": -1.981
   },
   "peers": {
-   "rmse": 0.79,
-   "mae": 0.52,
-   "within90": 1.11,
-   "r2": 0.946,
-   "spearman": 0.973,
-   "skill": 0.088
+   "rmse": 0.77,
+   "mae": 0.49,
+   "within90": 1.08,
+   "r2": 0.95,
+   "spearman": 0.974,
+   "skill": 0.089
   },
   "mean": {
-   "rmse": 1.11,
-   "mae": 0.82,
-   "within90": 1.8,
-   "r2": 0.896,
-   "spearman": 0.937,
-   "skill": -0.769
+   "rmse": 1.14,
+   "mae": 0.85,
+   "within90": 1.85,
+   "r2": 0.89,
+   "spearman": 0.932,
+   "skill": -0.99
   },
   "trend": {
-   "rmse": 0.94,
-   "mae": 0.62,
-   "within90": 1.36,
-   "r2": 0.925,
-   "spearman": 0.963,
-   "skill": -0.276
+   "rmse": 0.91,
+   "mae": 0.6,
+   "within90": 1.33,
+   "r2": 0.929,
+   "spearman": 0.964,
+   "skill": -0.28
   },
   "learnt": {
-   "rmse": 0.84,
-   "mae": 0.61,
-   "within90": 1.3,
-   "r2": 0.939,
-   "spearman": 0.967,
-   "skill": -0.025
+   "rmse": 0.81,
+   "mae": 0.58,
+   "within90": 1.25,
+   "r2": 0.944,
+   "spearman": 0.969,
+   "skill": -0.019
   }
  },
  {
@@ -1115,6 +1115,50 @@
    "r2": 0.937,
    "spearman": 0.958,
    "skill": 0.335
+  }
+ },
+ {
+  "id": "event-eonet-eonet-27008",
+  "name": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796256000000.0,
+   "date": "2026-12-03",
+   "firstPassAfter": "2026-12-09",
+   "outside": 0.233,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-09",
+   "time": 1796785296000,
+   "outside": 0.233,
+   "expected": 0.52
+  },
+  "last": {
+   "rmse": 0.68,
+   "mae": 0.5,
+   "within90": 1.05,
+   "r2": 0.864,
+   "spearman": 0.825,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.77,
+   "mae": 0.55,
+   "within90": 1.19,
+   "r2": 0.824,
+   "spearman": 0.769,
+   "skill": -0.29
+  },
+  "peers": {
+   "rmse": 0.46,
+   "mae": 0.3,
+   "within90": 0.69,
+   "r2": 0.937,
+   "spearman": 0.921,
+   "skill": 0.537
   }
  },
  {
@@ -3789,6 +3833,94 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034210",
+  "name": "Forest fires in Australia",
+  "cells": 515,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796169600000.0,
+   "date": "2026-12-02",
+   "firstPassAfter": "2026-12-08",
+   "outside": 0.039,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-08",
+   "time": 1796764898000,
+   "outside": 0.039,
+   "expected": 1.01
+  },
+  "last": {
+   "rmse": 0.85,
+   "mae": 0.65,
+   "within90": 1.42,
+   "r2": 0.974,
+   "spearman": 0.955,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.66,
+   "mae": 1.37,
+   "within90": 2.66,
+   "r2": 0.896,
+   "spearman": 0.844,
+   "skill": -2.771
+  },
+  "peers": {
+   "rmse": 0.59,
+   "mae": 0.43,
+   "within90": 0.95,
+   "r2": 0.987,
+   "spearman": 0.984,
+   "skill": 0.515
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034214",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796169600000.0,
+   "date": "2026-12-02",
+   "firstPassAfter": "2026-12-05",
+   "outside": 0.799,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-05",
+   "time": 1796501170000,
+   "outside": 0.799,
+   "expected": 0.22
+  },
+  "last": {
+   "rmse": 0.58,
+   "mae": 0.39,
+   "within90": 1.06,
+   "r2": 0.435,
+   "spearman": 0.736,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.08,
+   "mae": 0.8,
+   "within90": 1.78,
+   "r2": -0.959,
+   "spearman": 0.741,
+   "skill": -2.467
+  },
+  "peers": {
+   "rmse": 0.41,
+   "mae": 0.26,
+   "within90": 0.74,
+   "r2": 0.716,
+   "spearman": 0.872,
+   "skill": 0.497
+  }
+ },
+ {
   "id": "event-gdacs-wf1034229",
   "name": "Forest fires in Australia",
   "cells": 576,
@@ -3929,39 +4061,39 @@
   "event": {
    "time": 1796083200000.0,
    "date": "2026-12-01",
-   "firstPassAfter": "2026-12-07",
-   "outside": 0.085,
+   "firstPassAfter": "2026-12-08",
+   "outside": 0.002,
    "newVersion": null
   },
   "peerSurprise": {
-   "date": "2026-12-07",
-   "time": 1796636578000,
-   "outside": 0.085,
-   "expected": 1.72
+   "date": "2026-12-08",
+   "time": 1796764898000,
+   "outside": 0.002,
+   "expected": 1.04
   },
   "last": {
-   "rmse": 1.65,
-   "mae": 1.31,
-   "within90": 2.75,
-   "r2": 0.486,
-   "spearman": 0.733,
+   "rmse": 0.71,
+   "mae": 0.48,
+   "within90": 1.33,
+   "r2": 0.844,
+   "spearman": 0.931,
    "skill": 0.0
   },
   "line": {
-   "rmse": 2.78,
-   "mae": 2.29,
-   "within90": 4.59,
-   "r2": -0.465,
-   "spearman": 0.452,
-   "skill": -1.849
+   "rmse": 1.22,
+   "mae": 0.9,
+   "within90": 1.96,
+   "r2": 0.532,
+   "spearman": 0.808,
+   "skill": -1.996
   },
   "peers": {
-   "rmse": 1.03,
-   "mae": 0.83,
-   "within90": 1.7,
-   "r2": 0.798,
-   "spearman": 0.889,
-   "skill": 0.608
+   "rmse": 0.51,
+   "mae": 0.35,
+   "within90": 0.9,
+   "r2": 0.919,
+   "spearman": 0.965,
+   "skill": 0.484
   }
  },
  {
@@ -4105,39 +4237,39 @@
   "event": {
    "time": 1796169600000.0,
    "date": "2026-12-02",
-   "firstPassAfter": "2026-12-06",
-   "outside": 0.2,
+   "firstPassAfter": "2026-12-05",
+   "outside": 0.092,
    "newVersion": null
   },
   "peerSurprise": {
-   "date": "2026-12-06",
-   "time": 1796531671000,
-   "outside": 0.2,
-   "expected": 0.43
+   "date": "2026-12-05",
+   "time": 1796492243000,
+   "outside": 0.092,
+   "expected": 0.93
   },
   "last": {
-   "rmse": 0.79,
-   "mae": 0.31,
-   "within90": 0.59,
-   "r2": 0.955,
-   "spearman": 0.965,
+   "rmse": 0.96,
+   "mae": 0.42,
+   "within90": 0.95,
+   "r2": 0.935,
+   "spearman": 0.964,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.23,
-   "mae": 0.61,
-   "within90": 1.06,
-   "r2": 0.89,
-   "spearman": 0.909,
-   "skill": -1.424
+   "rmse": 1.5,
+   "mae": 0.64,
+   "within90": 1.44,
+   "r2": 0.839,
+   "spearman": 0.944,
+   "skill": -1.461
   },
   "peers": {
-   "rmse": 0.8,
-   "mae": 0.29,
-   "within90": 0.6,
-   "r2": 0.954,
+   "rmse": 0.95,
+   "mae": 0.38,
+   "within90": 0.9,
+   "r2": 0.936,
    "spearman": 0.965,
-   "skill": -0.011
+   "skill": 0.015
   }
  },
  {
@@ -4270,6 +4402,50 @@
    "r2": -0.137,
    "spearman": 0.667,
    "skill": 0.108
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034330",
+  "name": "Forest fires in Central African Republic",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796428800000.0,
+   "date": "2026-12-05",
+   "firstPassAfter": "2026-12-09",
+   "outside": 0.12,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-09",
+   "time": 1796789306000,
+   "outside": 0.12,
+   "expected": 0.15
+  },
+  "last": {
+   "rmse": 0.12,
+   "mae": 0.09,
+   "within90": 0.2,
+   "r2": 0.983,
+   "spearman": 0.988,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.16,
+   "mae": 0.13,
+   "within90": 0.27,
+   "r2": 0.967,
+   "spearman": 0.985,
+   "skill": -0.912
+  },
+  "peers": {
+   "rmse": 0.1,
+   "mae": 0.08,
+   "within90": 0.16,
+   "r2": 0.989,
+   "spearman": 0.992,
+   "skill": 0.341
   }
  },
  {
@@ -5341,62 +5517,62 @@
   "id": "west-bengal",
   "name": "Rice fields of Bardhaman",
   "cells": 1024,
-  "passes": 14,
+  "passes": 13,
   "best": "learnt",
   "event": null,
   "peerSurprise": {
-   "date": "2026-10-06",
-   "time": 1791329857000,
+   "date": "2026-12-10",
+   "time": 1796945360000,
    "outside": 0.146,
-   "expected": 2.07
+   "expected": 1.62
   },
   "last": {
-   "rmse": 1.88,
-   "mae": 1.49,
-   "within90": 3.07,
-   "r2": 0.697,
-   "spearman": 0.84,
+   "rmse": 1.56,
+   "mae": 1.16,
+   "within90": 2.69,
+   "r2": 0.633,
+   "spearman": 0.778,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.94,
-   "mae": 1.49,
-   "within90": 3.12,
-   "r2": 0.678,
-   "spearman": 0.876,
-   "skill": -0.064
+   "rmse": 1.68,
+   "mae": 1.29,
+   "within90": 2.74,
+   "r2": 0.573,
+   "spearman": 0.82,
+   "skill": -0.165
   },
   "peers": {
-   "rmse": 1.22,
-   "mae": 0.91,
-   "within90": 1.86,
-   "r2": 0.873,
-   "spearman": 0.935,
-   "skill": 0.58
+   "rmse": 1.05,
+   "mae": 0.77,
+   "within90": 1.65,
+   "r2": 0.834,
+   "spearman": 0.91,
+   "skill": 0.548
   },
   "mean": {
-   "rmse": 4.12,
-   "mae": 3.21,
-   "within90": 7.15,
-   "r2": -0.448,
-   "spearman": 0.403,
-   "skill": -3.781
+   "rmse": 2.26,
+   "mae": 1.81,
+   "within90": 3.76,
+   "r2": 0.225,
+   "spearman": 0.307,
+   "skill": -1.114
   },
   "trend": {
-   "rmse": 2.49,
-   "mae": 1.93,
-   "within90": 3.99,
-   "r2": 0.471,
-   "spearman": 0.896,
-   "skill": -0.747
+   "rmse": 3.3,
+   "mae": 2.12,
+   "within90": 5.53,
+   "r2": -0.649,
+   "spearman": 0.788,
+   "skill": -3.496
   },
   "learnt": {
-   "rmse": 1.65,
-   "mae": 1.28,
-   "within90": 2.6,
-   "r2": 0.767,
-   "spearman": 0.886,
-   "skill": 0.23
+   "rmse": 1.32,
+   "mae": 1.03,
+   "within90": 2.15,
+   "r2": 0.737,
+   "spearman": 0.847,
+   "skill": 0.282
   }
  }
 ]
