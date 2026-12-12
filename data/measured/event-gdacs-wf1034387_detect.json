@@ -1,0 +1,31 @@
+{
+ "id": "event-gdacs-wf1034387",
+ "name": "Forest fires in Australia",
+ "track": "168-A-167-DHDH",
+ "cellM": 500.0,
+ "cells": 0,
+ "passes": 4,
+ "from": "2026-11-04",
+ "to": "2026-12-10",
+ "water": 0.905,
+ "event": {
+  "time": 1796860800000.0,
+  "date": "2026-12-10",
+  "firstPassAfter": null,
+  "stood": null,
+  "openWater": true
+ },
+ "most": null,
+ "picture": null,
+ "byDate": [],
+ "summary": "Nearly all of the window around this point reads as open water (the cross-polarised echo is under -24 dB there). On water the echo follows the wind from pass to pass, so nothing can be said about change here.",
+ "method": "",
+ "limits": "",
+ "generated": "2026-12-12T18:49:24Z",
+ "bounds": {
+  "west": 124.70447153289271,
+  "east": 124.8205284671073,
+  "south": -21.80049867049946,
+  "north": -21.69270132950054
+ }
+}

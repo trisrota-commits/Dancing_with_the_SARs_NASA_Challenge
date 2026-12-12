@@ -80,6 +80,13 @@
    "hv": -14.86,
    "pixels": 7856,
    "file": "NISAR_L2_PR_GCOV_033_161_A_173_2005_DHDH_A_20261023T100117_20261023T100152_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796896880000,
+   "hh": -8.43,
+   "hv": -15.16,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_037_161_A_173_2005_DHDH_A_20261210T100120_20261210T100154_P05036_F_F_J_001.h5"
   }
  ],
  "change": {
@@ -99,6 +106,6 @@
  },
  "firstDrop": null,
  "summary": "Between 2026-06-25 and 2026-09-05, HH backscatter here changed by +1.0 dB and HV by +0.3 dB (mean within 1000 m). Across the mapped area, 0% got at least 3 dB weaker and 4% at least 3 dB stronger.",
- "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 9 passes on track 161-A-173-DHDH. Time series: mean linear power within 1000 m of the point, in dB. Change map: HV after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the pass that differs most from the first in HH.",
- "generated": "2026-12-11T19:57:01Z"
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 10 passes on track 161-A-173-DHDH. Time series: mean linear power within 1000 m of the point, in dB. Change map: HV after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the pass that differs most from the first in HH.",
+ "generated": "2026-12-12T18:40:51Z"
 }
