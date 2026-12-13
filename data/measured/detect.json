@@ -3963,6 +3963,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034336",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-09",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-09",
+   "time": 1796848667000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034345",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -4112,6 +4138,32 @@
   "most": {
    "date": "2026-12-10",
    "time": 1796894381000,
+   "stood": 0.0,
+   "recent": 0.0052,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034356",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796601600000.0,
+   "date": "2026-12-07",
+   "firstPassAfter": "2026-12-07",
+   "stood": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-07",
+   "time": 1796615473000,
    "stood": 0.0,
    "recent": 0.0052,
    "long": 0.0
@@ -4301,6 +4353,84 @@
    "stood": 0.0019,
    "recent": 0.0019,
    "long": 0.0019
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034427",
+  "name": "Forest fires in Nigeria",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796774400000.0,
+   "date": "2026-12-09",
+   "firstPassAfter": "2026-12-10",
+   "stood": 0.0,
+   "recent": 0.0104,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-10",
+   "time": 1796879269000,
+   "stood": 0.0,
+   "recent": 0.0104,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034428",
+  "name": "Forest fires in Ghana",
+  "cells": 566,
+  "passes": 3,
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-11",
+   "stood": 0.0053,
+   "recent": 0.0053,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "two"
+  },
+  "most": {
+   "date": "2026-12-11",
+   "time": 1797013707000,
+   "stood": 0.0053,
+   "recent": 0.0053,
+   "long": null
+  },
+  "water": 0.017
+ },
+ {
+  "id": "event-gdacs-wf1034441",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1796774400000.0,
+   "date": "2026-12-09",
+   "firstPassAfter": "2026-12-09",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-09",
+   "time": 1796833982000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null
   },
   "water": 0.0
  },
@@ -4727,7 +4857,7 @@
   "id": "okavango",
   "name": "Okavango Delta",
   "cells": 3600,
-  "passes": 13,
+  "passes": 14,
   "event": null,
   "most": {
    "date": "2026-10-12",
@@ -4793,7 +4923,7 @@
    "date": "2026-12-10",
    "time": 1796945360000,
    "stood": 0.0029,
-   "recent": 0.165,
+   "recent": 0.167,
    "long": 0.0029
   },
   "water": 0.0
