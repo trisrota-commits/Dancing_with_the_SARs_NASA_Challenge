@@ -1,0 +1,62 @@
+{
+ "id": "event-gdacs-wf1034436",
+ "name": "Forest fires in Australia",
+ "lat": -20.0727,
+ "lon": 143.5102,
+ "radiusKm": 25,
+ "track": "023-A-168-DHDH",
+ "setup": {
+  "lat": -20.0727,
+  "lon": 143.5102,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1796947200000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793996068000,
+   "hh": -11.69,
+   "hv": -18.74,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_035_023_A_168_2005_DHDH_A_20261106T201428_20261106T201502_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795032869000,
+   "hh": -7.76,
+   "hv": -14.85,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_036_023_A_168_2005_DHDH_A_20261118T201429_20261118T201503_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797106470000,
+   "hh": -13.1,
+   "hv": -19.53,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_038_023_A_168_2005_DHDH_A_20261212T201430_20261212T201504_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795032869000,
+  "after": 1797106470000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034436_change.png",
+  "bounds": {
+   "west": 143.4528156851776,
+   "east": 143.5675843148224,
+   "south": -20.12659867049946,
+   "north": -20.01880132950054
+  },
+  "weakerPct": 94.7,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-11: between 2026-11-18 and 2026-12-12, HH backscatter here changed by -5.3 dB and HV by -4.7 dB (mean within 500 m). Across the mapped area, 95% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 3 passes on track 023-A-168-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-11, and 'before' the last pass before it.",
+ "generated": "2026-12-14T19:46:42Z"
+}

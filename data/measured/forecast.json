@@ -4537,6 +4537,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034288",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796342400000.0,
+   "date": "2026-12-04",
+   "firstPassAfter": "2026-12-12",
+   "outside": 0.306,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-12",
+   "time": 1797112429000,
+   "outside": 0.306,
+   "expected": 0.21
+  },
+  "last": {
+   "rmse": 0.26,
+   "mae": 0.22,
+   "within90": 0.39,
+   "r2": 0.993,
+   "spearman": 0.993,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.4,
+   "mae": 0.33,
+   "within90": 0.64,
+   "r2": 0.982,
+   "spearman": 0.982,
+   "skill": -1.441
+  },
+  "peers": {
+   "rmse": 0.18,
+   "mae": 0.13,
+   "within90": 0.27,
+   "r2": 0.996,
+   "spearman": 0.998,
+   "skill": 0.506
+  }
+ },
+ {
   "id": "event-gdacs-wf1034294",
   "name": "Forest fires in Australia",
   "cells": 576,
@@ -4578,6 +4622,50 @@
    "r2": 0.967,
    "spearman": 0.986,
    "skill": 0.628
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034324",
+  "name": "Forest fires in Benin",
+  "cells": 567,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796428800000.0,
+   "date": "2026-12-05",
+   "firstPassAfter": "2026-12-12",
+   "outside": 0.049,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-12",
+   "time": 1797053034000,
+   "outside": 0.049,
+   "expected": 0.43
+  },
+  "last": {
+   "rmse": 0.47,
+   "mae": 0.35,
+   "within90": 0.8,
+   "r2": 0.87,
+   "spearman": 0.959,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.47,
+   "mae": 0.37,
+   "within90": 0.78,
+   "r2": 0.869,
+   "spearman": 0.957,
+   "skill": -0.012
+  },
+  "peers": {
+   "rmse": 0.26,
+   "mae": 0.18,
+   "within90": 0.4,
+   "r2": 0.961,
+   "spearman": 0.977,
+   "skill": 0.7
   }
  },
  {
@@ -4625,6 +4713,162 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034345",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796774400000.0,
+   "date": "2026-12-09",
+   "firstPassAfter": "2026-12-12",
+   "outside": 0.172,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-12",
+   "time": 1797046975000,
+   "outside": 0.172,
+   "expected": 0.87
+  },
+  "last": {
+   "rmse": 1.76,
+   "mae": 1.55,
+   "within90": 2.68,
+   "r2": -0.655,
+   "spearman": 0.025,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.92,
+   "mae": 2.5,
+   "within90": 4.5,
+   "r2": -3.518,
+   "spearman": -0.126,
+   "skill": -1.731
+  },
+  "peers": {
+   "rmse": 0.56,
+   "mae": 0.42,
+   "within90": 0.94,
+   "r2": 0.836,
+   "spearman": 0.907,
+   "skill": 0.901
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034347",
+  "name": "Forest fires in Benin",
+  "cells": 563,
+  "passes": 9,
+  "best": "learnt",
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-12",
+   "outside": 0.112,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-12",
+   "time": 1797053034000,
+   "outside": 0.112,
+   "expected": 0.16
+  },
+  "last": {
+   "rmse": 0.32,
+   "mae": 0.28,
+   "within90": 0.46,
+   "r2": 0.822,
+   "spearman": 0.904,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.57,
+   "mae": 0.52,
+   "within90": 0.82,
+   "r2": 0.428,
+   "spearman": 0.735,
+   "skill": -2.22
+  },
+  "peers": {
+   "rmse": 0.1,
+   "mae": 0.07,
+   "within90": 0.16,
+   "r2": 0.984,
+   "spearman": 0.991,
+   "skill": 0.91
+  },
+  "mean": {
+   "rmse": 0.3,
+   "mae": 0.25,
+   "within90": 0.48,
+   "r2": 0.845,
+   "spearman": 0.952,
+   "skill": 0.129
+  },
+  "trend": {
+   "rmse": 0.26,
+   "mae": 0.23,
+   "within90": 0.39,
+   "r2": 0.881,
+   "spearman": 0.952,
+   "skill": 0.327
+  },
+  "learnt": {
+   "rmse": 0.22,
+   "mae": 0.18,
+   "within90": 0.35,
+   "r2": 0.918,
+   "spearman": 0.959,
+   "skill": 0.54
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034353",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-12",
+   "outside": 0.139,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-12",
+   "time": 1797046941000,
+   "outside": 0.139,
+   "expected": 0.72
+  },
+  "last": {
+   "rmse": 1.49,
+   "mae": 1.41,
+   "within90": 2.0,
+   "r2": -1.726,
+   "spearman": -0.172,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.49,
+   "mae": 2.32,
+   "within90": 3.45,
+   "r2": -6.593,
+   "spearman": -0.417,
+   "skill": -1.785
+  },
+  "peers": {
+   "rmse": 0.44,
+   "mae": 0.35,
+   "within90": 0.75,
+   "r2": 0.762,
+   "spearman": 0.884,
+   "skill": 0.913
+  }
+ },
+ {
   "id": "event-gdacs-wf1034358",
   "name": "Forest fires in Australia",
   "cells": 576,
@@ -4666,6 +4910,94 @@
    "r2": 0.963,
    "spearman": 0.98,
    "skill": 0.207
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034388",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-12",
+   "outside": 0.023,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-12",
+   "time": 1797068315000,
+   "outside": 0.023,
+   "expected": 1.05
+  },
+  "last": {
+   "rmse": 1.19,
+   "mae": 0.96,
+   "within90": 1.98,
+   "r2": 0.632,
+   "spearman": 0.681,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.04,
+   "mae": 1.69,
+   "within90": 3.22,
+   "r2": -0.084,
+   "spearman": 0.534,
+   "skill": -1.945
+  },
+  "peers": {
+   "rmse": 0.56,
+   "mae": 0.43,
+   "within90": 0.96,
+   "r2": 0.917,
+   "spearman": 0.947,
+   "skill": 0.775
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034441",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796774400000.0,
+   "date": "2026-12-09",
+   "firstPassAfter": "2026-12-12",
+   "outside": 0.016,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-12",
+   "time": 1797046941000,
+   "outside": 0.016,
+   "expected": 1.19
+  },
+  "last": {
+   "rmse": 1.19,
+   "mae": 0.9,
+   "within90": 2.01,
+   "r2": -0.474,
+   "spearman": 0.181,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.58,
+   "mae": 1.16,
+   "within90": 2.79,
+   "r2": -1.626,
+   "spearman": -0.103,
+   "skill": -0.782
+  },
+  "peers": {
+   "rmse": 0.54,
+   "mae": 0.37,
+   "within90": 1.04,
+   "r2": 0.698,
+   "spearman": 0.847,
+   "skill": 0.795
   }
  },
  {
