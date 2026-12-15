@@ -795,6 +795,84 @@
   "water": 0.0
  },
  {
+  "id": "event-eonet-eonet-27010",
+  "name": "Karangtang Volcano, Indonesia",
+  "cells": 350,
+  "passes": 5,
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-13",
+   "stood": 0.0,
+   "recent": 0.0171,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-01",
+   "time": 1796159933000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.392
+ },
+ {
+  "id": "event-eonet-eonet-27140",
+  "name": "Wildfire Marsh 2, Yuma, Arizona",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796947200000.0,
+   "date": "2026-12-11",
+   "firstPassAfter": "2026-12-11",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-11",
+   "time": 1796993473000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-eonet-eonet-27142",
+  "name": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-12",
+   "stood": 0.0,
+   "recent": 0.0087,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-11-30",
+   "time": 1796040676000,
+   "stood": 0.0,
+   "recent": 0.0122,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "cells": 0,
@@ -3965,28 +4043,28 @@
  {
   "id": "event-gdacs-wf1034336",
   "name": "Forest fires in Australia",
-  "cells": 576,
-  "passes": 4,
+  "cells": 327,
+  "passes": 5,
   "event": {
    "time": 1796688000000.0,
    "date": "2026-12-08",
-   "firstPassAfter": "2026-12-09",
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0,
+   "firstPassAfter": "2026-12-13",
+   "stood": 0.0795,
+   "recent": 0.1346,
+   "long": 0.0795,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-09",
-   "time": 1796848667000,
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0
+   "date": "2026-12-13",
+   "time": 1797152117000,
+   "stood": 0.0795,
+   "recent": 0.1346,
+   "long": 0.0795
   },
-  "water": 0.0
+  "water": 0.432
  },
  {
   "id": "event-gdacs-wf1034345",
@@ -4437,26 +4515,26 @@
  {
   "id": "event-gdacs-wf1034436",
   "name": "Forest fires in Australia",
-  "cells": 576,
-  "passes": 3,
+  "cells": 319,
+  "passes": 4,
   "event": {
    "time": 1796947200000.0,
    "date": "2026-12-11",
-   "firstPassAfter": "2026-12-12",
-   "stood": 0.0052,
-   "recent": 0.0052,
-   "long": null,
+   "firstPassAfter": "2026-12-11",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
-   "grade": "two"
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-12",
-   "time": 1797106470000,
-   "stood": 0.0052,
-   "recent": 0.0052,
-   "long": null
+   "date": "2026-12-11",
+   "time": 1796978217000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -4535,6 +4613,84 @@
    "stood": 0.0052,
    "recent": 0.0052,
    "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034488",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-12",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-12",
+   "time": 1797046975000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034489",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-12",
+   "stood": 0.0,
+   "recent": 0.0139,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-12",
+   "time": 1797046975000,
+   "stood": 0.0,
+   "recent": 0.0139,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034502",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-12",
+   "stood": 0.0,
+   "recent": 0.0712,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-12",
+   "time": 1797046941000,
+   "stood": 0.0,
+   "recent": 0.0712,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -4976,7 +5132,7 @@
   "id": "perito-moreno",
   "name": "Perito Moreno Glacier",
   "cells": 1014,
-  "passes": 13,
+  "passes": 14,
   "event": null,
   "most": {
    "date": "2026-10-14",

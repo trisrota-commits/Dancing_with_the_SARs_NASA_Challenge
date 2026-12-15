@@ -1206,6 +1206,94 @@
   }
  },
  {
+  "id": "event-eonet-eonet-27010",
+  "name": "Karangtang Volcano, Indonesia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-13",
+   "outside": 0.014,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-13",
+   "time": 1797196734000,
+   "outside": 0.014,
+   "expected": 3.5
+  },
+  "last": {
+   "rmse": 1.59,
+   "mae": 0.93,
+   "within90": 2.93,
+   "r2": 0.938,
+   "spearman": 0.912,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.87,
+   "mae": 1.72,
+   "within90": 4.78,
+   "r2": 0.799,
+   "spearman": 0.887,
+   "skill": -2.252
+  },
+  "peers": {
+   "rmse": 1.54,
+   "mae": 0.86,
+   "within90": 2.88,
+   "r2": 0.942,
+   "spearman": 0.919,
+   "skill": 0.066
+  }
+ },
+ {
+  "id": "event-eonet-eonet-27142",
+  "name": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-12",
+   "outside": 0.196,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-12",
+   "time": 1797077477000,
+   "outside": 0.196,
+   "expected": 0.73
+  },
+  "last": {
+   "rmse": 1.06,
+   "mae": 0.89,
+   "within90": 1.68,
+   "r2": 0.339,
+   "spearman": 0.83,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.16,
+   "mae": 0.93,
+   "within90": 1.92,
+   "r2": 0.202,
+   "spearman": 0.571,
+   "skill": -0.207
+  },
+  "peers": {
+   "rmse": 0.48,
+   "mae": 0.36,
+   "within90": 0.82,
+   "r2": 0.862,
+   "spearman": 0.918,
+   "skill": 0.791
+  }
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "cells": 576,
@@ -4713,6 +4801,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034336",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-13",
+   "outside": 0.333,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-13",
+   "time": 1797152117000,
+   "outside": 0.333,
+   "expected": 0.17
+  },
+  "last": {
+   "rmse": 0.21,
+   "mae": 0.18,
+   "within90": 0.33,
+   "r2": 0.932,
+   "spearman": 0.964,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.42,
+   "mae": 0.36,
+   "within90": 0.67,
+   "r2": 0.733,
+   "spearman": 0.868,
+   "skill": -2.946
+  },
+  "peers": {
+   "rmse": 0.13,
+   "mae": 0.1,
+   "within90": 0.21,
+   "r2": 0.975,
+   "spearman": 0.986,
+   "skill": 0.629
+  }
+ },
+ {
   "id": "event-gdacs-wf1034345",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -5883,7 +6015,7 @@
   "id": "perito-moreno",
   "name": "Perito Moreno Glacier",
   "cells": 1014,
-  "passes": 13,
+  "passes": 14,
   "best": "learnt",
   "event": null,
   "peerSurprise": {
@@ -5893,52 +6025,52 @@
    "expected": 0.92
   },
   "last": {
-   "rmse": 0.88,
-   "mae": 0.58,
-   "within90": 1.35,
-   "r2": 0.943,
-   "spearman": 0.956,
+   "rmse": 0.87,
+   "mae": 0.56,
+   "within90": 1.33,
+   "r2": 0.946,
+   "spearman": 0.957,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.35,
-   "mae": 0.87,
-   "within90": 2.07,
-   "r2": 0.865,
-   "spearman": 0.923,
-   "skill": -1.34
+   "rmse": 1.33,
+   "mae": 0.86,
+   "within90": 2.04,
+   "r2": 0.871,
+   "spearman": 0.925,
+   "skill": -1.367
   },
   "peers": {
-   "rmse": 0.86,
-   "mae": 0.55,
-   "within90": 1.31,
-   "r2": 0.946,
-   "spearman": 0.96,
-   "skill": 0.06
+   "rmse": 0.84,
+   "mae": 0.54,
+   "within90": 1.28,
+   "r2": 0.949,
+   "spearman": 0.961,
+   "skill": 0.058
   },
   "mean": {
-   "rmse": 1.28,
-   "mae": 0.89,
-   "within90": 1.89,
-   "r2": 0.88,
-   "spearman": 0.889,
-   "skill": -1.114
+   "rmse": 1.29,
+   "mae": 0.9,
+   "within90": 1.91,
+   "r2": 0.879,
+   "spearman": 0.887,
+   "skill": -1.235
   },
   "trend": {
-   "rmse": 1.07,
-   "mae": 0.76,
-   "within90": 1.68,
-   "r2": 0.916,
-   "spearman": 0.939,
-   "skill": -0.46
+   "rmse": 1.04,
+   "mae": 0.73,
+   "within90": 1.64,
+   "r2": 0.921,
+   "spearman": 0.941,
+   "skill": -0.438
   },
   "learnt": {
-   "rmse": 0.85,
-   "mae": 0.59,
-   "within90": 1.3,
-   "r2": 0.946,
-   "spearman": 0.96,
-   "skill": 0.068
+   "rmse": 0.84,
+   "mae": 0.57,
+   "within90": 1.27,
+   "r2": 0.949,
+   "spearman": 0.961,
+   "skill": 0.065
   }
  },
  {

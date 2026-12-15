@@ -1,0 +1,76 @@
+{
+ "id": "event-eonet-eonet-27142",
+ "name": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+ "lat": 37.5098,
+ "lon": -106.6035,
+ "radiusKm": 25,
+ "track": "019-A-021-DHDH",
+ "setup": {
+  "lat": 37.5098,
+  "lon": -106.6035,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1796688000000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1792930274000,
+   "hh": -5.1,
+   "hv": -11.45,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_034_019_A_021_4005_DHDH_A_20261025T121114_20261025T121145_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1793967075000,
+   "hh": -8.03,
+   "hv": -15.75,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_035_019_A_021_4005_DHDH_A_20261106T121115_20261106T121146_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795003876000,
+   "hh": -9.08,
+   "hv": -16.66,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_036_019_A_021_4005_DHDH_A_20261118T121116_20261118T121146_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796040676000,
+   "hh": -9.44,
+   "hv": -16.85,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_037_019_A_021_4005_DHDH_A_20261130T121116_20261130T121147_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797077477000,
+   "hh": -10.51,
+   "hv": -18.3,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_038_019_A_021_4005_DHDH_A_20261212T121117_20261212T121147_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796040676000,
+  "after": 1797077477000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-27142_change.png",
+  "bounds": {
+   "west": -106.67144670599929,
+   "east": -106.5355532940007,
+   "south": 37.455901329500534,
+   "north": 37.56369867049946
+  },
+  "weakerPct": 2.5,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": 1795003876000,
+ "summary": "Across the event of 2026-12-08: between 2026-11-30 and 2026-12-12, HH backscatter here changed by -1.1 dB and HV by -1.4 dB (mean within 500 m). Across the mapped area, 2% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 019-A-021-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-08, and 'before' the last pass before it.",
+ "generated": "2026-12-15T23:36:37Z"
+}
