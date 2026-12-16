@@ -847,6 +847,32 @@
   "water": 0.0
  },
  {
+  "id": "event-eonet-eonet-27141",
+  "name": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1796860800000.0,
+   "date": "2026-12-10",
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0,
+   "recent": 0.0243,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-02",
+   "time": 1796179997000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-eonet-eonet-27142",
   "name": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
   "cells": 576,
@@ -1247,11 +1273,11 @@
   "id": "event-gdacs-fl1104310",
   "name": "Flood in Indonesia",
   "cells": 576,
-  "passes": 4,
+  "passes": 5,
   "event": {
    "time": 1796601600000.0,
    "date": "2026-12-07",
-   "firstPassAfter": "2026-12-07",
+   "firstPassAfter": "2026-12-14",
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0,
@@ -1261,8 +1287,8 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-07",
-   "time": 1796642371000,
+   "date": "2026-12-02",
+   "time": 1796210870000,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
@@ -3965,28 +3991,28 @@
  {
   "id": "event-gdacs-wf1034322",
   "name": "Forest fires in Central African Republic",
-  "cells": 576,
-  "passes": 4,
+  "cells": 543,
+  "passes": 5,
   "event": {
    "time": 1796688000000.0,
    "date": "2026-12-08",
-   "firstPassAfter": "2026-12-09",
-   "stood": 0.0312,
-   "recent": 0.1198,
-   "long": 0.0312,
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0902,
+   "recent": 0.1308,
+   "long": 0.0902,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-09",
-   "time": 1796789272000,
-   "stood": 0.0312,
-   "recent": 0.1198,
-   "long": 0.0312
+   "date": "2026-12-14",
+   "time": 1797220773000,
+   "stood": 0.0902,
+   "recent": 0.1308,
+   "long": 0.0902
   },
-  "water": 0.0
+  "water": 0.03
  },
  {
   "id": "event-gdacs-wf1034324",
@@ -4355,17 +4381,28 @@
  {
   "id": "event-gdacs-wf1034387",
   "name": "Forest fires in Australia",
-  "cells": 0,
-  "passes": 4,
+  "cells": 490,
+  "passes": 5,
   "event": {
    "time": 1796860800000.0,
    "date": "2026-12-10",
-   "firstPassAfter": null,
-   "stood": null,
-   "openWater": true
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.502,
+   "recent": 0.6163,
+   "long": 0.5204,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
   },
-  "most": null,
-  "water": 0.905
+  "most": {
+   "date": "2026-12-14",
+   "time": 1797241946000,
+   "stood": 0.502,
+   "recent": 0.6163,
+   "long": 0.5204
+  },
+  "water": 0.149
  },
  {
   "id": "event-gdacs-wf1034388",
@@ -4490,27 +4527,53 @@
   "id": "event-gdacs-wf1034428",
   "name": "Forest fires in Ghana",
   "cells": 566,
-  "passes": 3,
+  "passes": 5,
   "event": {
    "time": 1796688000000.0,
    "date": "2026-12-08",
-   "firstPassAfter": "2026-12-11",
-   "stood": 0.0053,
-   "recent": 0.0053,
-   "long": null,
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0,
+   "recent": 0.03,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
-   "grade": "two"
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-11",
-   "time": 1797013707000,
-   "stood": 0.0053,
-   "recent": 0.0053,
-   "long": null
+   "date": "2026-12-02",
+   "time": 1796189999000,
+   "stood": 0.0,
+   "recent": 0.0124,
+   "long": 0.0
   },
   "water": 0.017
+ },
+ {
+  "id": "event-gdacs-wf1034429",
+  "name": "Forest fires in South Sudan, Central African Republic",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1796688000000.0,
+   "date": "2026-12-08",
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-02",
+   "time": 1796183973000,
+   "stood": 0.5347,
+   "recent": 0.6545,
+   "long": 0.6719
+  },
+  "water": 0.0
  },
  {
   "id": "event-gdacs-wf1034436",
@@ -4617,6 +4680,58 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034466",
+  "name": "Forest fires in Central African Republic",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-14",
+   "time": 1797220773000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034480",
+  "name": "Forest fires in Central African Republic",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0,
+   "recent": 0.0208,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-14",
+   "time": 1797220773000,
+   "stood": 0.0,
+   "recent": 0.0208,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034488",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -4669,6 +4784,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034501",
+  "name": "Forest fires in South Sudan, Central African Republic",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-14",
+   "time": 1797220773000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034502",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -4690,6 +4831,58 @@
    "time": 1797046941000,
    "stood": 0.0,
    "recent": 0.0712,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034505",
+  "name": "Forest fires in C\u00f4te d'Ivoire",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-13",
+   "stood": 0.0104,
+   "recent": 0.0104,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-13",
+   "time": 1797187506000,
+   "stood": 0.0104,
+   "recent": 0.0104,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034524",
+  "name": "Forest fires in Central African Republic",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-14",
+   "time": 1797220773000,
+   "stood": 0.0,
+   "recent": 0.0,
    "long": 0.0
   },
   "water": 0.0
@@ -5102,7 +5295,7 @@
   "id": "mekong",
   "name": "Mekong Delta",
   "cells": 1024,
-  "passes": 14,
+  "passes": 15,
   "event": null,
   "most": {
    "date": "2026-07-23",

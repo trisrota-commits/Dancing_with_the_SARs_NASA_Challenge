@@ -1,0 +1,76 @@
+{
+ "id": "event-eonet-eonet-27141",
+ "name": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+ "lat": 48.4165,
+ "lon": -117.207,
+ "radiusKm": 25,
+ "track": "042-D-064-DHDH",
+ "setup": {
+  "lat": 48.4165,
+  "lon": -117.207,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1796860800000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793069595000,
+   "hh": -3.57,
+   "hv": -9.47,
+   "pixels": 7843,
+   "file": "NISAR_L2_PR_GCOV_034_042_D_064_4005_DHDH_A_20261027T025315_20261027T025350_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794106395000,
+   "hh": -3.89,
+   "hv": -9.73,
+   "pixels": 7843,
+   "file": "NISAR_L2_PR_GCOV_035_042_D_064_4005_DHDH_A_20261108T025315_20261108T025351_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795143196000,
+   "hh": -3.83,
+   "hv": -10.18,
+   "pixels": 7843,
+   "file": "NISAR_L2_PR_GCOV_036_042_D_064_4005_DHDH_A_20261120T025316_20261120T025351_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796179997000,
+   "hh": -3.26,
+   "hv": -9.12,
+   "pixels": 7843,
+   "file": "NISAR_L2_PR_GCOV_037_042_D_064_4005_DHDH_A_20261202T025317_20261202T025352_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797216797000,
+   "hh": -6.98,
+   "hv": -13.68,
+   "pixels": 7843,
+   "file": "NISAR_L2_PR_GCOV_038_042_D_064_4005_DHDH_A_20261214T025317_20261214T025352_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796179997000,
+  "after": 1797216797000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-27141_change.png",
+  "bounds": {
+   "west": -117.28820806182263,
+   "east": -117.12579193817736,
+   "south": 48.362601329500535,
+   "north": 48.47039867049946
+  },
+  "weakerPct": 57.0,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": 1797216797000,
+ "summary": "Across the event of 2026-12-10: between 2026-12-02 and 2026-12-14, HH backscatter here changed by -3.7 dB and HV by -4.6 dB (mean within 500 m). Across the mapped area, 57% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 042-D-064-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-10, and 'before' the last pass before it.",
+ "generated": "2026-12-16T14:44:47Z"
+}
