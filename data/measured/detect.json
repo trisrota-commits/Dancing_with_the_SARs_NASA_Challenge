@@ -4199,14 +4199,14 @@
  {
   "id": "event-gdacs-wf1034351",
   "name": "Forest fires in Australia",
-  "cells": 576,
-  "passes": 4,
+  "cells": 302,
+  "passes": 5,
   "event": {
    "time": 1796688000000.0,
    "date": "2026-12-08",
-   "firstPassAfter": "2026-12-10",
+   "firstPassAfter": "2026-12-15",
    "stood": 0.0,
-   "recent": 0.0885,
+   "recent": 0.1523,
    "long": 0.0,
    "stillNext": null,
    "newVersion": null,
@@ -4214,13 +4214,13 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-10",
-   "time": 1796894381000,
+   "date": "2026-12-03",
+   "time": 1796289082000,
    "stood": 0.0,
-   "recent": 0.0885,
+   "recent": 0.0,
    "long": 0.0
   },
-  "water": 0.0
+  "water": 0.193
  },
  {
   "id": "event-gdacs-wf1034353",
@@ -4474,28 +4474,28 @@
  {
   "id": "event-gdacs-wf1034411",
   "name": "Forest fires in South Africa",
-  "cells": 516,
-  "passes": 4,
+  "cells": 390,
+  "passes": 5,
   "event": {
    "time": 1796774400000.0,
    "date": "2026-12-09",
-   "firstPassAfter": "2026-12-09",
-   "stood": 0.0019,
-   "recent": 0.0019,
-   "long": 0.0019,
+   "firstPassAfter": "2026-12-15",
+   "stood": 0.0,
+   "recent": 0.0799,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-09",
-   "time": 1796834619000,
-   "stood": 0.0019,
-   "recent": 0.0019,
-   "long": 0.0019
+   "date": "2026-12-03",
+   "time": 1796273182000,
+   "stood": 0.0149,
+   "recent": 0.039,
+   "long": 0.0149
   },
-  "water": 0.0
+  "water": 0.002
  },
  {
   "id": "event-gdacs-wf1034427",
@@ -4706,6 +4706,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034468",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796947200000.0,
+   "date": "2026-12-11",
+   "firstPassAfter": "2026-12-11",
+   "stood": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-11",
+   "time": 1796978217000,
+   "stood": 0.0,
+   "recent": 0.0052,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034480",
   "name": "Forest fires in Central African Republic",
   "cells": 576,
@@ -4888,6 +4914,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034509",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1796947200000.0,
+   "date": "2026-12-11",
+   "firstPassAfter": "2026-12-11",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-11",
+   "time": 1796978150000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034524",
   "name": "Forest fires in Central African Republic",
   "cells": 576,
@@ -5066,6 +5118,110 @@
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034546",
+  "name": "Forest fires in Ghana",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0,
+   "recent": 0.0104,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-14",
+   "time": 1797226800000,
+   "stood": 0.0,
+   "recent": 0.0104,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034563",
+  "name": "Forest fires in Ghana",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797120000000.0,
+   "date": "2026-12-13",
+   "firstPassAfter": "2026-12-14",
+   "stood": 0.0,
+   "recent": 0.0451,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-14",
+   "time": 1797226766000,
+   "stood": 0.0,
+   "recent": 0.0451,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034564",
+  "name": "Forest fires in C\u00f4te d'Ivoire",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-13",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-13",
+   "time": 1797187506000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034565",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 3,
+  "event": {
+   "time": 1797033600000.0,
+   "date": "2026-12-12",
+   "firstPassAfter": "2026-12-12",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "two"
+  },
+  "most": {
+   "date": "2026-12-12",
+   "time": 1797106537000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null
   },
   "water": 0.0
  },
@@ -5462,14 +5618,14 @@
   "id": "jakobshavn",
   "name": "Sermeq Kujalleq (Jakobshavn)",
   "cells": 2304,
-  "passes": 14,
+  "passes": 15,
   "event": null,
   "most": {
-   "date": "2026-11-28",
-   "time": 1795909922000,
-   "stood": 0.0725,
-   "recent": 0.1128,
-   "long": 0.0951
+   "date": "2026-12-03",
+   "time": 1796280953000,
+   "stood": 0.1011,
+   "recent": 0.1233,
+   "long": 0.1424
   },
   "water": 0.0
  },
