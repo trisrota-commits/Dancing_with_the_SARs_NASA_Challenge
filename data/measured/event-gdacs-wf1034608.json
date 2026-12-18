@@ -1,0 +1,69 @@
+{
+ "id": "event-gdacs-wf1034608",
+ "name": "Forest fires in Australia",
+ "lat": -18.9019,
+ "lon": 145.428,
+ "radiusKm": 25,
+ "track": "074-D-098-DHDH",
+ "setup": {
+  "lat": -18.9019,
+  "lon": 145.428,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797292800000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1794299316000,
+   "hh": -10.03,
+   "hv": -16.88,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_035_074_D_098_2005_DHDH_A_20261110T082836_20261110T082910_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795336116000,
+   "hh": -9.68,
+   "hv": -16.74,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_036_074_D_098_2005_DHDH_A_20261122T082836_20261122T082911_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796372917000,
+   "hh": -9.64,
+   "hv": -16.01,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_037_074_D_098_2005_DHDH_A_20261204T082837_20261204T082912_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797409718000,
+   "hh": -10.79,
+   "hv": -17.49,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_038_074_D_098_2005_DHDH_A_20261216T082838_20261216T082912_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796372917000,
+  "after": 1797409718000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034608_change.png",
+  "bounds": {
+   "west": 145.37102915484422,
+   "east": 145.48497084515577,
+   "south": -18.955798670499462,
+   "north": -18.84800132950054
+  },
+  "weakerPct": 0.2,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-15: between 2026-12-04 and 2026-12-16, HH backscatter here changed by -1.1 dB and HV by -1.5 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 4 passes on track 074-D-098-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-15, and 'before' the last pass before it.",
+ "generated": "2026-12-18T19:56:24Z"
+}

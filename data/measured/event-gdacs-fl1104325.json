@@ -1,0 +1,69 @@
+{
+ "id": "event-gdacs-fl1104325",
+ "name": "Flood in Ecuador, Indonesia",
+ "lat": 2.1924,
+ "lon": 99.3812,
+ "radiusKm": 25,
+ "track": "076-D-087-DHDH",
+ "setup": {
+  "lat": 2.1924,
+  "lon": 99.3812,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797379200000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1794310934000,
+   "hh": 12.27,
+   "hv": 7.33,
+   "pixels": 7627,
+   "file": "NISAR_L2_PR_GCOV_035_076_D_087_4005_DHDH_A_20261110T114214_20261110T114248_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795347734000,
+   "hh": 11.77,
+   "hv": 8.2,
+   "pixels": 7625,
+   "file": "NISAR_L2_PR_GCOV_036_076_D_087_4005_DHDH_A_20261122T114214_20261122T114249_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796384535000,
+   "hh": 12.84,
+   "hv": 7.62,
+   "pixels": 7625,
+   "file": "NISAR_L2_PR_GCOV_037_076_D_087_4005_DHDH_A_20261204T114215_20261204T114250_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797421336000,
+   "hh": 13.5,
+   "hv": 8.03,
+   "pixels": 7624,
+   "file": "NISAR_L2_PR_GCOV_038_076_D_087_4005_DHDH_A_20261216T114216_20261216T114250_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796384535000,
+  "after": 1797421336000,
+  "pol": "HH",
+  "image": "event-gdacs-fl1104325_change.png",
+  "bounds": {
+   "west": 99.32726184674925,
+   "east": 99.43513815325076,
+   "south": 2.138501329500539,
+   "north": 2.246298670499461
+  },
+  "weakerPct": 0.2,
+  "strongerPct": 0.3,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-16: between 2026-12-04 and 2026-12-16, HH backscatter here changed by +0.7 dB and HV by +0.4 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 4 passes on track 076-D-087-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-16, and 'before' the last pass before it.",
+ "generated": "2026-12-18T19:55:13Z"
+}
