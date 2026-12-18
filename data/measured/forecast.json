@@ -5441,6 +5441,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034439",
+  "name": "Forest fires in Central African Republic, Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796860800000.0,
+   "date": "2026-12-10",
+   "firstPassAfter": "2026-12-14",
+   "outside": 0.141,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-14",
+   "time": 1797220807000,
+   "outside": 0.141,
+   "expected": 0.14
+  },
+  "last": {
+   "rmse": 0.11,
+   "mae": 0.09,
+   "within90": 0.19,
+   "r2": 0.943,
+   "spearman": 0.957,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.15,
+   "mae": 0.12,
+   "within90": 0.24,
+   "r2": 0.907,
+   "spearman": 0.946,
+   "skill": -0.642
+  },
+  "peers": {
+   "rmse": 0.09,
+   "mae": 0.07,
+   "within90": 0.15,
+   "r2": 0.963,
+   "spearman": 0.973,
+   "skill": 0.355
+  }
+ },
+ {
   "id": "event-gdacs-wf1034441",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -5482,6 +5526,226 @@
    "r2": 0.698,
    "spearman": 0.847,
    "skill": 0.795
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034459",
+  "name": "Forest fires in Central African Republic, Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796860800000.0,
+   "date": "2026-12-10",
+   "firstPassAfter": "2026-12-14",
+   "outside": 0.122,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-14",
+   "time": 1797220807000,
+   "outside": 0.122,
+   "expected": 0.15
+  },
+  "last": {
+   "rmse": 0.12,
+   "mae": 0.08,
+   "within90": 0.17,
+   "r2": 0.98,
+   "spearman": 0.991,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.18,
+   "mae": 0.12,
+   "within90": 0.23,
+   "r2": 0.959,
+   "spearman": 0.984,
+   "skill": -1.023
+  },
+  "peers": {
+   "rmse": 0.11,
+   "mae": 0.07,
+   "within90": 0.15,
+   "r2": 0.983,
+   "spearman": 0.993,
+   "skill": 0.172
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034462",
+  "name": "Forest fires in Central African Republic, Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796860800000.0,
+   "date": "2026-12-10",
+   "firstPassAfter": "2026-12-14",
+   "outside": 0.057,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-14",
+   "time": 1797220807000,
+   "outside": 0.057,
+   "expected": 0.18
+  },
+  "last": {
+   "rmse": 0.11,
+   "mae": 0.09,
+   "within90": 0.18,
+   "r2": 0.968,
+   "spearman": 0.976,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.16,
+   "mae": 0.12,
+   "within90": 0.26,
+   "r2": 0.935,
+   "spearman": 0.96,
+   "skill": -1.004
+  },
+  "peers": {
+   "rmse": 0.1,
+   "mae": 0.08,
+   "within90": 0.17,
+   "r2": 0.971,
+   "spearman": 0.979,
+   "skill": 0.109
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034506",
+  "name": "Forest fires in Central African Republic",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796947200000.0,
+   "date": "2026-12-11",
+   "firstPassAfter": "2026-12-16",
+   "outside": 0.116,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-16",
+   "time": 1797394606000,
+   "outside": 0.116,
+   "expected": 0.19
+  },
+  "last": {
+   "rmse": 0.17,
+   "mae": 0.14,
+   "within90": 0.28,
+   "r2": 0.844,
+   "spearman": 0.936,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.2,
+   "mae": 0.16,
+   "within90": 0.32,
+   "r2": 0.798,
+   "spearman": 0.881,
+   "skill": -0.293
+  },
+  "peers": {
+   "rmse": 0.12,
+   "mae": 0.09,
+   "within90": 0.19,
+   "r2": 0.929,
+   "spearman": 0.945,
+   "skill": 0.547
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034539",
+  "name": "Forest fires in Chad",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797120000000.0,
+   "date": "2026-12-13",
+   "firstPassAfter": "2026-12-16",
+   "outside": 0.087,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-16",
+   "time": 1797394606000,
+   "outside": 0.087,
+   "expected": 0.18
+  },
+  "last": {
+   "rmse": 0.15,
+   "mae": 0.11,
+   "within90": 0.23,
+   "r2": 0.987,
+   "spearman": 0.996,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.18,
+   "mae": 0.14,
+   "within90": 0.29,
+   "r2": 0.981,
+   "spearman": 0.99,
+   "skill": -0.511
+  },
+  "peers": {
+   "rmse": 0.12,
+   "mae": 0.09,
+   "within90": 0.18,
+   "r2": 0.992,
+   "spearman": 0.997,
+   "skill": 0.354
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034562",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797120000000.0,
+   "date": "2026-12-13",
+   "firstPassAfter": "2026-12-16",
+   "outside": 0.168,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-16",
+   "time": 1797409684000,
+   "outside": 0.168,
+   "expected": 0.89
+  },
+  "last": {
+   "rmse": 0.86,
+   "mae": 0.64,
+   "within90": 1.5,
+   "r2": 0.348,
+   "spearman": 0.705,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.29,
+   "mae": 0.95,
+   "within90": 2.09,
+   "r2": -0.458,
+   "spearman": 0.504,
+   "skill": -1.236
+  },
+  "peers": {
+   "rmse": 0.56,
+   "mae": 0.42,
+   "within90": 0.96,
+   "r2": 0.72,
+   "spearman": 0.867,
+   "skill": 0.57
   }
  },
  {
@@ -6553,62 +6817,62 @@
   "id": "west-bengal",
   "name": "Rice fields of Bardhaman",
   "cells": 1024,
-  "passes": 13,
+  "passes": 15,
   "best": "learnt",
   "event": null,
   "peerSurprise": {
-   "date": "2026-12-10",
-   "time": 1796945360000,
-   "outside": 0.148,
-   "expected": 1.62
+   "date": "2026-10-06",
+   "time": 1791329857000,
+   "outside": 0.146,
+   "expected": 2.07
   },
   "last": {
-   "rmse": 1.56,
-   "mae": 1.16,
-   "within90": 2.69,
-   "r2": 0.634,
-   "spearman": 0.778,
+   "rmse": 1.84,
+   "mae": 1.46,
+   "within90": 2.98,
+   "r2": 0.703,
+   "spearman": 0.847,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.68,
-   "mae": 1.29,
-   "within90": 2.73,
-   "r2": 0.573,
-   "spearman": 0.82,
-   "skill": -0.165
+   "rmse": 1.88,
+   "mae": 1.43,
+   "within90": 3.03,
+   "r2": 0.691,
+   "spearman": 0.89,
+   "skill": -0.041
   },
   "peers": {
-   "rmse": 1.05,
-   "mae": 0.77,
-   "within90": 1.65,
-   "r2": 0.834,
-   "spearman": 0.91,
-   "skill": 0.548
+   "rmse": 1.19,
+   "mae": 0.88,
+   "within90": 1.8,
+   "r2": 0.876,
+   "spearman": 0.941,
+   "skill": 0.583
   },
   "mean": {
-   "rmse": 2.26,
-   "mae": 1.81,
-   "within90": 3.76,
-   "r2": 0.225,
-   "spearman": 0.307,
-   "skill": -1.117
+   "rmse": 3.96,
+   "mae": 3.06,
+   "within90": 6.96,
+   "r2": -0.377,
+   "spearman": 0.349,
+   "skill": -3.639
   },
   "trend": {
-   "rmse": 3.3,
-   "mae": 2.12,
-   "within90": 5.53,
-   "r2": -0.649,
-   "spearman": 0.788,
-   "skill": -3.502
+   "rmse": 2.38,
+   "mae": 1.79,
+   "within90": 3.86,
+   "r2": 0.503,
+   "spearman": 0.902,
+   "skill": -0.674
   },
   "learnt": {
-   "rmse": 1.32,
-   "mae": 1.03,
-   "within90": 2.15,
-   "r2": 0.737,
-   "spearman": 0.847,
-   "skill": 0.282
+   "rmse": 1.61,
+   "mae": 1.25,
+   "within90": 2.52,
+   "r2": 0.773,
+   "spearman": 0.892,
+   "skill": 0.235
   }
  }
 ]

@@ -1,0 +1,62 @@
+{
+ "id": "event-gdacs-wf1034575",
+ "name": "Forest fires in Ethiopia",
+ "lat": 8.451,
+ "lon": 35.0359,
+ "radiusKm": 25,
+ "track": "057-A-006-DHDH",
+ "setup": {
+  "lat": 8.451,
+  "lon": 35.0359,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797120000000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1794194308000,
+   "hh": -6.19,
+   "hv": -12.23,
+   "pixels": 1961,
+   "file": "NISAR_L2_PR_GCOV_035_057_A_006_2005_DHDH_A_20261109T031828_20261109T031902_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795231108000,
+   "hh": -6.23,
+   "hv": -12.45,
+   "pixels": 1961,
+   "file": "NISAR_L2_PR_GCOV_036_057_A_006_2005_DHDH_A_20261121T031828_20261121T031903_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797304710000,
+   "hh": -7.13,
+   "hv": -12.95,
+   "pixels": 1961,
+   "file": "NISAR_L2_PR_GCOV_038_057_A_006_2005_DHDH_A_20261215T031830_20261215T031904_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795231108000,
+  "after": 1797304710000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034575_change.png",
+  "bounds": {
+   "west": 34.981409668575274,
+   "east": 35.09039033142472,
+   "south": 8.39710132950054,
+   "north": 8.504898670499461
+  },
+  "weakerPct": 0.6,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-13: between 2026-11-21 and 2026-12-15, HH backscatter here changed by -0.9 dB and HV by -0.5 dB (mean within 500 m). Across the mapped area, 1% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 3 passes on track 057-A-006-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-13, and 'before' the last pass before it.",
+ "generated": "2026-12-18T10:00:14Z"
+}
