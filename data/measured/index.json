@@ -1935,6 +1935,15 @@
   "file": "event-gdacs-wf1034608.json"
  },
  {
+  "id": "event-gdacs-wf1034612",
+  "name": "Forest fires in South Sudan",
+  "lat": 7.296,
+  "lon": 31.0206,
+  "radiusKm": 25,
+  "event": 1797379200000.0,
+  "file": "event-gdacs-wf1034612.json"
+ },
+ {
   "id": "event-gdacs-wf1034613",
   "name": "Forest fires in South Sudan, Central African Republic",
   "lat": 7.9249,
@@ -1960,6 +1969,33 @@
   "radiusKm": 25,
   "event": 1797206400000.0,
   "file": "event-gdacs-wf1034618.json"
+ },
+ {
+  "id": "event-gdacs-wf1034626",
+  "name": "Forest fires in Senegal",
+  "lat": 13.2266,
+  "lon": -12.8568,
+  "radiusKm": 25,
+  "event": 1797465600000.0,
+  "file": "event-gdacs-wf1034626.json"
+ },
+ {
+  "id": "event-gdacs-wf1034627",
+  "name": "Forest fires in Benin",
+  "lat": 10.9941,
+  "lon": 1.4957,
+  "radiusKm": 25,
+  "event": 1797292800000.0,
+  "file": "event-gdacs-wf1034627.json"
+ },
+ {
+  "id": "event-gdacs-wf1034646",
+  "name": "Forest fires in Central African Republic",
+  "lat": 7.8286,
+  "lon": 19.6599,
+  "radiusKm": 25,
+  "event": 1797379200000.0,
+  "file": "event-gdacs-wf1034646.json"
  },
  {
   "id": "event-usgs-us6000u19w",

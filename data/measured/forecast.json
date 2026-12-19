@@ -5661,6 +5661,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034509",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1796947200000.0,
+   "date": "2026-12-11",
+   "firstPassAfter": "2026-12-17",
+   "outside": 0.201,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-17",
+   "time": 1797538037000,
+   "outside": 0.201,
+   "expected": 0.51
+  },
+  "last": {
+   "rmse": 0.92,
+   "mae": 0.71,
+   "within90": 1.48,
+   "r2": -0.345,
+   "spearman": 0.338,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.44,
+   "mae": 1.08,
+   "within90": 2.4,
+   "r2": -2.34,
+   "spearman": 0.164,
+   "skill": -1.483
+  },
+  "peers": {
+   "rmse": 0.36,
+   "mae": 0.24,
+   "within90": 0.58,
+   "r2": 0.787,
+   "spearman": 0.914,
+   "skill": 0.842
+  }
+ },
+ {
   "id": "event-gdacs-wf1034539",
   "name": "Forest fires in Chad",
   "cells": 576,
@@ -6856,7 +6900,7 @@
    "within90": 6.96,
    "r2": -0.377,
    "spearman": 0.349,
-   "skill": -3.639
+   "skill": -3.641
   },
   "trend": {
    "rmse": 2.38,
@@ -6864,7 +6908,7 @@
    "within90": 3.86,
    "r2": 0.503,
    "spearman": 0.902,
-   "skill": -0.674
+   "skill": -0.675
   },
   "learnt": {
    "rmse": 1.61,
@@ -6872,7 +6916,7 @@
    "within90": 2.52,
    "r2": 0.773,
    "spearman": 0.892,
-   "skill": 0.235
+   "skill": 0.234
   }
  }
 ]
