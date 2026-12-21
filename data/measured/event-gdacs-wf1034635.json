@@ -1,0 +1,62 @@
+{
+ "id": "event-gdacs-wf1034635",
+ "name": "Forest fires in Ghana",
+ "lat": 10.012,
+ "lon": -1.134,
+ "radiusKm": 25,
+ "track": "109-D-083-DHDH",
+ "setup": {
+  "lat": 10.012,
+  "lon": -1.134,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797292800000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793471771000,
+   "hh": -11.33,
+   "hv": -18.21,
+   "pixels": 1959,
+   "file": "NISAR_L2_PR_GCOV_034_109_D_083_2005_DHDH_M_20261031T183611_20261031T183645_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795545372000,
+   "hh": -11.65,
+   "hv": -18.38,
+   "pixels": 1959,
+   "file": "NISAR_L2_PR_GCOV_036_109_D_083_2005_DHDH_M_20261124T183612_20261124T183646_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797618973000,
+   "hh": -11.72,
+   "hv": -18.45,
+   "pixels": 1959,
+   "file": "NISAR_L2_PR_GCOV_038_109_D_083_2005_DHDH_M_20261218T183613_20261218T183648_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795545372000,
+  "after": 1797618973000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034635_change.png",
+  "bounds": {
+   "west": -1.1887321668207806,
+   "east": -1.0792678331792191,
+   "south": 9.95810132950054,
+   "north": 10.065898670499461
+  },
+  "weakerPct": 0.4,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-15: between 2026-11-24 and 2026-12-18, HH backscatter here changed by -0.1 dB and HV by -0.1 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 3 passes on track 109-D-083-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-15, and 'before' the last pass before it.",
+ "generated": "2026-12-21T11:00:24Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "event-eonet-eonet-27299",
+ "name": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+ "lat": 28.7612,
+ "lon": -95.8228,
+ "radiusKm": 25,
+ "track": "113-D-074-DHDH",
+ "setup": {
+  "lat": 28.7612,
+  "lon": -95.8228,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797292800000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793495441000,
+   "hh": -14.66,
+   "hv": -21.14,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_034_113_D_074_4005_DHDH_A_20261101T011041_20261101T011116_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794532242000,
+   "hh": -14.45,
+   "hv": -20.99,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_035_113_D_074_4005_DHDH_A_20261113T011042_20261113T011116_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795569042000,
+   "hh": -12.98,
+   "hv": -19.74,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_036_113_D_074_4005_DHDH_A_20261125T011042_20261125T011117_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796605843000,
+   "hh": -13.73,
+   "hv": -20.33,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_037_113_D_074_4005_DHDH_A_20261207T011043_20261207T011118_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797642643000,
+   "hh": -14.15,
+   "hv": -20.69,
+   "pixels": 7857,
+   "file": "NISAR_L2_PR_GCOV_038_113_D_074_4005_DHDH_A_20261219T011043_20261219T011118_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796605843000,
+  "after": 1797642643000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-27299_change.png",
+  "bounds": {
+   "west": -95.88428375422002,
+   "east": -95.76131624577998,
+   "south": 28.707301329500538,
+   "north": 28.81509867049946
+  },
+  "weakerPct": 7.5,
+  "strongerPct": 0.2,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-15: between 2026-12-07 and 2026-12-19, HH backscatter here changed by -0.4 dB and HV by -0.4 dB (mean within 500 m). Across the mapped area, 8% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 113-D-074-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-15, and 'before' the last pass before it.",
+ "generated": "2026-12-21T10:58:41Z"
+}

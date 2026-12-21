@@ -324,6 +324,24 @@
   "file": "event-eonet-eonet-27142.json"
  },
  {
+  "id": "event-eonet-eonet-27298",
+  "name": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+  "lat": 28.9141,
+  "lon": -95.5661,
+  "radiusKm": 25,
+  "event": 1797292800000.0,
+  "file": "event-eonet-eonet-27298.json"
+ },
+ {
+  "id": "event-eonet-eonet-27299",
+  "name": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+  "lat": 28.7612,
+  "lon": -95.8228,
+  "radiusKm": 25,
+  "event": 1797292800000.0,
+  "file": "event-eonet-eonet-27299.json"
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "lat": -15.4332,
@@ -493,6 +511,15 @@
   "radiusKm": 25,
   "event": 1797379200000.0,
   "file": "event-gdacs-fl1104326.json"
+ },
+ {
+  "id": "event-gdacs-fl1104328",
+  "name": "Flood in Italy",
+  "lat": 44.1132,
+  "lon": 9.96,
+  "radiusKm": 25,
+  "event": 1797465600000.0,
+  "file": "event-gdacs-fl1104328.json"
  },
  {
   "id": "event-gdacs-vo1000151",
@@ -1971,6 +1998,15 @@
   "file": "event-gdacs-wf1034618.json"
  },
  {
+  "id": "event-gdacs-wf1034619",
+  "name": "Forest fires in Central African Republic",
+  "lat": 8.4625,
+  "lon": 19.4342,
+  "radiusKm": 25,
+  "event": 1797120000000.0,
+  "file": "event-gdacs-wf1034619.json"
+ },
+ {
   "id": "event-gdacs-wf1034626",
   "name": "Forest fires in Senegal",
   "lat": 13.2266,
@@ -1987,6 +2023,33 @@
   "radiusKm": 25,
   "event": 1797292800000.0,
   "file": "event-gdacs-wf1034627.json"
+ },
+ {
+  "id": "event-gdacs-wf1034629",
+  "name": "Forest fires in Central African Republic",
+  "lat": 8.7029,
+  "lon": 21.6146,
+  "radiusKm": 25,
+  "event": 1797292800000.0,
+  "file": "event-gdacs-wf1034629.json"
+ },
+ {
+  "id": "event-gdacs-wf1034635",
+  "name": "Forest fires in Ghana",
+  "lat": 10.012,
+  "lon": -1.134,
+  "radiusKm": 25,
+  "event": 1797292800000.0,
+  "file": "event-gdacs-wf1034635.json"
+ },
+ {
+  "id": "event-gdacs-wf1034643",
+  "name": "Forest fires in South Sudan, Central African Republic",
+  "lat": 6.0923,
+  "lon": 26.5321,
+  "radiusKm": 25,
+  "event": 1797465600000.0,
+  "file": "event-gdacs-wf1034643.json"
  },
  {
   "id": "event-gdacs-wf1034646",
