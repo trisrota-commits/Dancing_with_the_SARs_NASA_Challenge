@@ -6867,7 +6867,7 @@
   "id": "gerd",
   "name": "Grand Ethiopian Renaissance Dam reservoir",
   "cells": 3600,
-  "passes": 14,
+  "passes": 15,
   "best": "last",
   "event": null,
   "peerSurprise": {
@@ -6877,52 +6877,52 @@
    "expected": 1.55
   },
   "last": {
-   "rmse": 0.88,
-   "mae": 0.61,
-   "within90": 1.54,
-   "r2": 0.978,
-   "spearman": 0.927,
+   "rmse": 0.85,
+   "mae": 0.57,
+   "within90": 1.47,
+   "r2": 0.98,
+   "spearman": 0.931,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.43,
-   "mae": 1.0,
-   "within90": 2.43,
-   "r2": 0.942,
-   "spearman": 0.902,
-   "skill": -1.64
+   "rmse": 1.39,
+   "mae": 0.96,
+   "within90": 2.35,
+   "r2": 0.945,
+   "spearman": 0.905,
+   "skill": -1.687
   },
   "peers": {
-   "rmse": 0.86,
-   "mae": 0.56,
-   "within90": 1.52,
-   "r2": 0.979,
-   "spearman": 0.927,
-   "skill": 0.061
+   "rmse": 0.82,
+   "mae": 0.53,
+   "within90": 1.45,
+   "r2": 0.981,
+   "spearman": 0.931,
+   "skill": 0.06
   },
   "mean": {
-   "rmse": 1.39,
-   "mae": 0.97,
-   "within90": 2.09,
-   "r2": 0.946,
-   "spearman": 0.917,
-   "skill": -1.485
+   "rmse": 1.36,
+   "mae": 0.95,
+   "within90": 2.04,
+   "r2": 0.948,
+   "spearman": 0.921,
+   "skill": -1.553
   },
   "trend": {
-   "rmse": 1.0,
-   "mae": 0.74,
-   "within90": 1.68,
-   "r2": 0.972,
-   "spearman": 0.917,
-   "skill": -0.289
+   "rmse": 0.97,
+   "mae": 0.7,
+   "within90": 1.62,
+   "r2": 0.973,
+   "spearman": 0.92,
+   "skill": -0.299
   },
   "learnt": {
-   "rmse": 1.06,
-   "mae": 0.76,
-   "within90": 1.64,
-   "r2": 0.969,
-   "spearman": 0.917,
-   "skill": -0.437
+   "rmse": 1.02,
+   "mae": 0.72,
+   "within90": 1.6,
+   "r2": 0.97,
+   "spearman": 0.921,
+   "skill": -0.443
   }
  },
  {

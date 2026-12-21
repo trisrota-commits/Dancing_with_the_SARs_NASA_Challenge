@@ -5254,14 +5254,14 @@
  {
   "id": "event-gdacs-wf1034535",
   "name": "Forest fires in South Sudan, Sudan",
-  "cells": 575,
+  "cells": 576,
   "passes": 3,
   "event": {
    "time": 1797120000000.0,
    "date": "2026-12-13",
-   "firstPassAfter": "2026-12-15",
-   "stood": 0.0209,
-   "recent": 0.0209,
+   "firstPassAfter": "2026-12-19",
+   "stood": 0.0,
+   "recent": 0.0,
    "long": null,
    "stillNext": null,
    "newVersion": null,
@@ -5269,13 +5269,13 @@
    "grade": "two"
   },
   "most": {
-   "date": "2026-12-15",
-   "time": 1797304710000,
-   "stood": 0.0209,
-   "recent": 0.0209,
+   "date": "2026-12-19",
+   "time": 1797696916000,
+   "stood": 0.0,
+   "recent": 0.0,
    "long": null
   },
-  "water": 0.002
+  "water": 0.0
  },
  {
   "id": "event-gdacs-wf1034537",
@@ -6330,17 +6330,17 @@
  {
   "id": "gerd",
   "name": "Grand Ethiopian Renaissance Dam reservoir",
-  "cells": 3535,
-  "passes": 14,
+  "cells": 3547,
+  "passes": 15,
   "event": null,
   "most": {
    "date": "2026-10-09",
    "time": 1791515441000,
-   "stood": 0.0113,
-   "recent": 0.0272,
-   "long": 0.1092
+   "stood": 0.0104,
+   "recent": 0.0268,
+   "long": 0.0778
   },
-  "water": 0.018
+  "water": 0.015
  },
  {
   "id": "jakobshavn",
