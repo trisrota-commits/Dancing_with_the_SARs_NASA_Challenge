@@ -1338,6 +1338,50 @@
   }
  },
  {
+  "id": "event-eonet-eonet-27297",
+  "name": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797292800000.0,
+   "date": "2026-12-15",
+   "firstPassAfter": "2026-12-20",
+   "outside": 0.042,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-20",
+   "time": 1797766523000,
+   "outside": 0.042,
+   "expected": 1.48
+  },
+  "last": {
+   "rmse": 1.0,
+   "mae": 0.72,
+   "within90": 1.6,
+   "r2": 0.933,
+   "spearman": 0.944,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.79,
+   "mae": 1.4,
+   "within90": 3.09,
+   "r2": 0.785,
+   "spearman": 0.891,
+   "skill": -2.212
+  },
+  "peers": {
+   "rmse": 0.95,
+   "mae": 0.63,
+   "within90": 1.35,
+   "r2": 0.939,
+   "spearman": 0.959,
+   "skill": 0.094
+  }
+ },
+ {
   "id": "event-eonet-eonet-27298",
   "name": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
   "cells": 576,
@@ -1423,6 +1467,50 @@
    "r2": 0.927,
    "spearman": 0.957,
    "skill": 0.481
+  }
+ },
+ {
+  "id": "event-eonet-eonet-27300",
+  "name": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797292800000.0,
+   "date": "2026-12-15",
+   "firstPassAfter": "2026-12-20",
+   "outside": 0.082,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-20",
+   "time": 1797766523000,
+   "outside": 0.082,
+   "expected": 0.65
+  },
+  "last": {
+   "rmse": 0.51,
+   "mae": 0.41,
+   "within90": 0.86,
+   "r2": 0.949,
+   "spearman": 0.954,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.85,
+   "mae": 0.71,
+   "within90": 1.31,
+   "r2": 0.86,
+   "spearman": 0.879,
+   "skill": -1.767
+  },
+  "peers": {
+   "rmse": 0.39,
+   "mae": 0.3,
+   "within90": 0.64,
+   "r2": 0.971,
+   "spearman": 0.974,
+   "skill": 0.417
   }
  },
  {
@@ -7239,7 +7327,7 @@
   "id": "sacramento",
   "name": "Sacramento Valley rice",
   "cells": 1024,
-  "passes": 32,
+  "passes": 33,
   "best": "last",
   "event": null,
   "peerSurprise": {
@@ -7250,51 +7338,51 @@
   },
   "last": {
    "rmse": 1.61,
-   "mae": 1.04,
-   "within90": 2.49,
-   "r2": 0.784,
-   "spearman": 0.895,
+   "mae": 1.03,
+   "within90": 2.47,
+   "r2": 0.787,
+   "spearman": 0.896,
    "skill": 0.0
   },
   "line": {
-   "rmse": 2.25,
-   "mae": 1.51,
-   "within90": 3.6,
-   "r2": 0.576,
-   "spearman": 0.848,
-   "skill": -0.959
+   "rmse": 2.23,
+   "mae": 1.48,
+   "within90": 3.55,
+   "r2": 0.588,
+   "spearman": 0.852,
+   "skill": -0.936
   },
   "peers": {
    "rmse": 1.43,
-   "mae": 0.87,
-   "within90": 2.12,
-   "r2": 0.829,
-   "spearman": 0.921,
-   "skill": 0.208
+   "mae": 0.86,
+   "within90": 2.1,
+   "r2": 0.831,
+   "spearman": 0.922,
+   "skill": 0.207
   },
   "mean": {
-   "rmse": 2.3,
-   "mae": 1.63,
-   "within90": 3.78,
-   "r2": 0.559,
-   "spearman": 0.771,
-   "skill": -1.037
+   "rmse": 2.29,
+   "mae": 1.62,
+   "within90": 3.77,
+   "r2": 0.568,
+   "spearman": 0.775,
+   "skill": -1.032
   },
   "trend": {
-   "rmse": 2.08,
+   "rmse": 2.09,
    "mae": 1.4,
-   "within90": 3.33,
-   "r2": 0.639,
-   "spearman": 0.857,
-   "skill": -0.67
+   "within90": 3.31,
+   "r2": 0.641,
+   "spearman": 0.858,
+   "skill": -0.688
   },
   "learnt": {
-   "rmse": 1.7,
-   "mae": 1.12,
-   "within90": 2.61,
-   "r2": 0.76,
-   "spearman": 0.879,
-   "skill": -0.109
+   "rmse": 1.69,
+   "mae": 1.11,
+   "within90": 2.59,
+   "r2": 0.765,
+   "spearman": 0.881,
+   "skill": -0.105
   }
  },
  {

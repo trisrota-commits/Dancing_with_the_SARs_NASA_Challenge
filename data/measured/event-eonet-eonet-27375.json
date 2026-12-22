@@ -1,0 +1,69 @@
+{
+ "id": "event-eonet-eonet-27375",
+ "name": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+ "lat": 31.1242,
+ "lon": -93.7917,
+ "radiusKm": 25,
+ "track": "134-A-017-DHDH",
+ "setup": {
+  "lat": 31.1242,
+  "lon": -93.7917,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797638400000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1794656142000,
+   "hh": -6.26,
+   "hv": -12.05,
+   "pixels": 7850,
+   "file": "NISAR_L2_PR_GCOV_035_134_A_017_4005_DHDH_A_20261114T113542_20261114T113617_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795692943000,
+   "hh": -5.71,
+   "hv": -11.94,
+   "pixels": 7850,
+   "file": "NISAR_L2_PR_GCOV_036_134_A_017_4005_DHDH_A_20261126T113543_20261126T113618_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796729744000,
+   "hh": -4.91,
+   "hv": -11.1,
+   "pixels": 7850,
+   "file": "NISAR_L2_PR_GCOV_037_134_A_017_4005_DHDH_A_20261208T113544_20261208T113618_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797766544000,
+   "hh": -4.79,
+   "hv": -11.21,
+   "pixels": 7850,
+   "file": "NISAR_L2_PR_GCOV_038_134_A_017_4005_DHDH_A_20261220T113544_20261220T113619_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796729744000,
+  "after": 1797766544000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-27375_change.png",
+  "bounds": {
+   "west": -93.85466214417632,
+   "east": -93.7287378558237,
+   "south": 31.070301329500538,
+   "north": 31.17809867049946
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-19: between 2026-12-08 and 2026-12-20, HH backscatter here changed by +0.1 dB and HV by -0.1 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 4 passes on track 134-A-017-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-19, and 'before' the last pass before it.",
+ "generated": "2026-12-22T10:34:16Z"
+}

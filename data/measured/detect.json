@@ -899,6 +899,32 @@
   "water": 0.0
  },
  {
+  "id": "event-eonet-eonet-27297",
+  "name": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+  "cells": 341,
+  "passes": 5,
+  "event": {
+   "time": 1797292800000.0,
+   "date": "2026-12-15",
+   "firstPassAfter": "2026-12-20",
+   "stood": 0.0,
+   "recent": 0.0088,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-08",
+   "time": 1796729722000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.408
+ },
+ {
   "id": "event-eonet-eonet-27298",
   "name": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
   "cells": 576,
@@ -949,6 +975,58 @@
    "long": 0.0
   },
   "water": 0.102
+ },
+ {
+  "id": "event-eonet-eonet-27300",
+  "name": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797292800000.0,
+   "date": "2026-12-15",
+   "firstPassAfter": "2026-12-20",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-08",
+   "time": 1796729722000,
+   "stood": 0.0,
+   "recent": 0.0069,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-eonet-eonet-27375",
+  "name": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797638400000.0,
+   "date": "2026-12-19",
+   "firstPassAfter": "2026-12-20",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-20",
+   "time": 1797766544000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
  },
  {
   "id": "event-gdacs-eq1570077",
@@ -1445,6 +1523,32 @@
   "most": {
    "date": "2026-12-18",
    "time": 1797618401000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-fl1104329",
+  "name": "Flood in Democratic Republic of Congo",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797724800000.0,
+   "date": "2026-12-20",
+   "firstPassAfter": "2026-12-20",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-20",
+   "time": 1797741969000,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
@@ -5954,6 +6058,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034689",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797552000000.0,
+   "date": "2026-12-18",
+   "firstPassAfter": "2026-12-19",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-19",
+   "time": 1797652274000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-usgs-us6000u19w",
   "name": "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
   "cells": 360,
@@ -6420,17 +6550,17 @@
  {
   "id": "sacramento",
   "name": "Sacramento Valley rice",
-  "cells": 1020,
-  "passes": 32,
+  "cells": 1019,
+  "passes": 33,
   "event": null,
   "most": {
    "date": "2026-03-31",
    "time": 1774963076000,
-   "stood": 0.0245,
-   "recent": 0.0382,
-   "long": 0.0569
+   "stood": 0.0226,
+   "recent": 0.0363,
+   "long": 0.054
   },
-  "water": 0.004
+  "water": 0.005
  },
  {
   "id": "west-bengal",

@@ -1,0 +1,69 @@
+{
+ "id": "event-gdacs-fl1104329",
+ "name": "Flood in Democratic Republic of Congo",
+ "lat": -4.4557,
+ "lon": 15.2291,
+ "radiusKm": 25,
+ "track": "129-A-175-DHDH",
+ "setup": {
+  "lat": -4.4557,
+  "lon": 15.2291,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797724800000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1794631567000,
+   "hh": -3.47,
+   "hv": -11.42,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_035_129_A_175_2005_DHDH_A_20261114T044607_20261114T044642_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795668368000,
+   "hh": -3.19,
+   "hv": -11.96,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_036_129_A_175_2005_DHDH_A_20261126T044608_20261126T044642_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796705169000,
+   "hh": -2.88,
+   "hv": -11.59,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_037_129_A_175_2005_DHDH_A_20261208T044609_20261208T044643_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797741969000,
+   "hh": -2.37,
+   "hv": -11.29,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_038_129_A_175_2005_DHDH_A_20261220T044609_20261220T044644_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796705169000,
+  "after": 1797741969000,
+  "pol": "HH",
+  "image": "event-gdacs-fl1104329_change.png",
+  "bounds": {
+   "west": 15.175037937665493,
+   "east": 15.283162062334508,
+   "south": -4.509598670499461,
+   "north": -4.40180132950054
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 0.2,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-20: between 2026-12-08 and 2026-12-20, HH backscatter here changed by +0.5 dB and HV by +0.3 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 4 passes on track 129-A-175-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-20, and 'before' the last pass before it.",
+ "generated": "2026-12-22T10:33:49Z"
+}
