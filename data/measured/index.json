@@ -2133,6 +2133,15 @@
   "file": "event-gdacs-wf1034677.json"
  },
  {
+  "id": "event-gdacs-wf1034688",
+  "name": "Forest fires in Central African Republic",
+  "lat": 8.2942,
+  "lon": 22.9701,
+  "radiusKm": 25,
+  "event": 1797638400000.0,
+  "file": "event-gdacs-wf1034688.json"
+ },
+ {
   "id": "event-gdacs-wf1034689",
   "name": "Forest fires in South Sudan",
   "lat": 7.0132,
@@ -2160,6 +2169,24 @@
   "file": "event-gdacs-wf1034691.json"
  },
  {
+  "id": "event-gdacs-wf1034694",
+  "name": "Forest fires in Central African Republic",
+  "lat": 9.08,
+  "lon": 22.2731,
+  "radiusKm": 25,
+  "event": 1797379200000.0,
+  "file": "event-gdacs-wf1034694.json"
+ },
+ {
+  "id": "event-gdacs-wf1034695",
+  "name": "Forest fires in Central African Republic",
+  "lat": 7.9976,
+  "lon": 23.4804,
+  "radiusKm": 25,
+  "event": 1797379200000.0,
+  "file": "event-gdacs-wf1034695.json"
+ },
+ {
   "id": "event-gdacs-wf1034704",
   "name": "Forest fires in South Sudan",
   "lat": 5.8111,
@@ -2176,6 +2203,24 @@
   "radiusKm": 25,
   "event": 1797465600000.0,
   "file": "event-gdacs-wf1034706.json"
+ },
+ {
+  "id": "event-gdacs-wf1034708",
+  "name": "Forest fires in Togo",
+  "lat": 9.0979,
+  "lon": 0.8981,
+  "radiusKm": 25,
+  "event": 1797379200000.0,
+  "file": "event-gdacs-wf1034708.json"
+ },
+ {
+  "id": "event-gdacs-wf1034709",
+  "name": "Forest fires in South Sudan",
+  "lat": 6.211,
+  "lon": 27.4108,
+  "radiusKm": 25,
+  "event": 1797379200000.0,
+  "file": "event-gdacs-wf1034709.json"
  },
  {
   "id": "event-gdacs-wf1034717",

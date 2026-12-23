@@ -1,0 +1,76 @@
+{
+ "id": "event-gdacs-wf1034694",
+ "name": "Forest fires in Central African Republic",
+ "lat": 9.08,
+ "lon": 22.2731,
+ "radiusKm": 25,
+ "track": "144-A-006-DHDH",
+ "setup": {
+  "lat": 9.08,
+  "lon": 22.2731,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797379200000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793678904000,
+   "hh": -9.28,
+   "hv": -14.95,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_034_144_A_006_2005_DHDH_A_20261103T040824_20261103T040858_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794715704000,
+   "hh": -9.44,
+   "hv": -15.08,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_035_144_A_006_2005_DHDH_A_20261115T040824_20261115T040859_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795752505000,
+   "hh": -9.47,
+   "hv": -15.09,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_036_144_A_006_2005_DHDH_A_20261127T040825_20261127T040859_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796789306000,
+   "hh": -9.44,
+   "hv": -15.01,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_037_144_A_006_2005_DHDH_A_20261209T040826_20261209T040900_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797826106000,
+   "hh": -9.5,
+   "hv": -15.07,
+   "pixels": 1963,
+   "file": "NISAR_L2_PR_GCOV_038_144_A_006_2005_DHDH_A_20261221T040826_20261221T040901_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796789306000,
+  "after": 1797826106000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034694_change.png",
+  "bounds": {
+   "west": 22.218517351835043,
+   "east": 22.327682648164956,
+   "south": 9.02610132950054,
+   "north": 9.13389867049946
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-16: between 2026-12-09 and 2026-12-21, HH backscatter here changed by -0.1 dB and HV by -0.1 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 144-A-006-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-16, and 'before' the last pass before it.",
+ "generated": "2026-12-23T10:37:45Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "event-gdacs-wf1034708",
+ "name": "Forest fires in Togo",
+ "lat": 9.0979,
+ "lon": 0.8981,
+ "radiusKm": 25,
+ "track": "116-A-006-DHDH",
+ "setup": {
+  "lat": 9.0979,
+  "lon": 0.8981,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797379200000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793511098000,
+   "hh": -7.48,
+   "hv": -13.38,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_034_116_A_006_2005_DHDH_M_20261101T053138_20261101T053213_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794547899000,
+   "hh": -7.37,
+   "hv": -13.43,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_035_116_A_006_2005_DHDH_M_20261113T053139_20261113T053213_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795584699000,
+   "hh": -8.37,
+   "hv": -14.0,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_036_116_A_006_2005_DHDH_M_20261125T053139_20261125T053214_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796621500000,
+   "hh": -8.46,
+   "hv": -14.06,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_037_116_A_006_2005_DHDH_M_20261207T053140_20261207T053214_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797658300000,
+   "hh": -8.52,
+   "hv": -14.06,
+   "pixels": 1962,
+   "file": "NISAR_L2_PR_GCOV_038_116_A_006_2005_DHDH_M_20261219T053140_20261219T053215_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796621500000,
+  "after": 1797658300000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034708_change.png",
+  "bounds": {
+   "west": 0.8435146237910832,
+   "east": 0.9526853762089168,
+   "south": 9.044001329500539,
+   "north": 9.15179867049946
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-16: between 2026-12-07 and 2026-12-19, HH backscatter here changed by -0.1 dB and HV by +0.0 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 116-A-006-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-16, and 'before' the last pass before it.",
+ "generated": "2026-12-23T10:37:17Z"
+}
