@@ -369,6 +369,15 @@
   "file": "event-eonet-eonet-27375.json"
  },
  {
+  "id": "event-eonet-eonet-27421",
+  "name": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+  "lat": 38.002,
+  "lon": -106.524,
+  "radiusKm": 25,
+  "event": 1797292800000.0,
+  "file": "event-eonet-eonet-27421.json"
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "lat": -15.4332,
@@ -2304,6 +2313,15 @@
   "file": "event-gdacs-wf1034717.json"
  },
  {
+  "id": "event-gdacs-wf1034718",
+  "name": "Forest fires in Cameroon",
+  "lat": 7.8792,
+  "lon": 13.0875,
+  "radiusKm": 25,
+  "event": 1797638400000.0,
+  "file": "event-gdacs-wf1034718.json"
+ },
+ {
   "id": "event-gdacs-wf1034722",
   "name": "Forest fires in South Sudan",
   "lat": 6.3183,
@@ -2329,6 +2347,24 @@
   "radiusKm": 25,
   "event": 1797552000000.0,
   "file": "event-gdacs-wf1034730.json"
+ },
+ {
+  "id": "event-gdacs-wf1034734",
+  "name": "Forest fires in South Sudan",
+  "lat": 6.5669,
+  "lon": 27.8017,
+  "radiusKm": 25,
+  "event": 1797724800000.0,
+  "file": "event-gdacs-wf1034734.json"
+ },
+ {
+  "id": "event-gdacs-wf1034742",
+  "name": "Forest fires in C\u00f4te d'Ivoire",
+  "lat": 8.8018,
+  "lon": -3.6521,
+  "radiusKm": 25,
+  "event": 1797638400000.0,
+  "file": "event-gdacs-wf1034742.json"
  },
  {
   "id": "event-usgs-us6000u19w",

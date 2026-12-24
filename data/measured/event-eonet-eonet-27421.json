@@ -1,0 +1,76 @@
+{
+ "id": "event-eonet-eonet-27421",
+ "name": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+ "lat": 38.002,
+ "lon": -106.524,
+ "radiusKm": 25,
+ "track": "120-A-021-DHDH",
+ "setup": {
+  "lat": 38.002,
+  "lon": -106.524,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797292800000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793535574000,
+   "hh": -6.12,
+   "hv": -11.78,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_034_120_A_021_4005_DHDH_A_20261101T121934_20261101T122009_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794572374000,
+   "hh": -7.32,
+   "hv": -13.34,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_035_120_A_021_4005_DHDH_A_20261113T121934_20261113T122009_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795609175000,
+   "hh": -9.9,
+   "hv": -17.22,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_036_120_A_021_4005_DHDH_A_20261125T121935_20261125T122010_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796645976000,
+   "hh": -10.64,
+   "hv": -18.41,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_037_120_A_021_4005_DHDH_A_20261207T121936_20261207T122011_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797682776000,
+   "hh": -10.06,
+   "hv": -17.34,
+   "pixels": 7856,
+   "file": "NISAR_L2_PR_GCOV_038_120_A_021_4005_DHDH_A_20261219T121936_20261219T122011_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1796645976000,
+  "after": 1797682776000,
+  "pol": "HH",
+  "image": "event-eonet-eonet-27421_change.png",
+  "bounds": {
+   "west": -106.59240026008648,
+   "east": -106.45559973991352,
+   "south": 37.94810132950054,
+   "north": 38.05589867049947
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 0.2,
+  "spansEvent": true
+ },
+ "firstDrop": 1795609175000,
+ "summary": "Across the event of 2026-12-15: between 2026-12-07 and 2026-12-19, HH backscatter here changed by +0.6 dB and HV by +1.1 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 120-A-021-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-15, and 'before' the last pass before it.",
+ "generated": "2026-12-24T20:50:40Z"
+}

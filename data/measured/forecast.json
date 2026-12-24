@@ -1514,6 +1514,50 @@
   }
  },
  {
+  "id": "event-eonet-eonet-27421",
+  "name": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+  "cells": 576,
+  "passes": 5,
+  "best": "line",
+  "event": {
+   "time": 1797292800000.0,
+   "date": "2026-12-15",
+   "firstPassAfter": "2026-12-19",
+   "outside": 0.042,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-19",
+   "time": 1797682776000,
+   "outside": 0.042,
+   "expected": 0.68
+  },
+  "last": {
+   "rmse": 1.3,
+   "mae": 1.07,
+   "within90": 2.22,
+   "r2": -0.655,
+   "spearman": 0.633,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.27,
+   "mae": 1.11,
+   "within90": 1.87,
+   "r2": -0.588,
+   "spearman": 0.778,
+   "skill": 0.041
+  },
+  "peers": {
+   "rmse": 0.39,
+   "mae": 0.29,
+   "within90": 0.64,
+   "r2": 0.849,
+   "spearman": 0.919,
+   "skill": 0.909
+  }
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "cells": 576,
@@ -6717,6 +6761,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034718",
+  "name": "Forest fires in Cameroon",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797638400000.0,
+   "date": "2026-12-19",
+   "firstPassAfter": "2026-12-22",
+   "outside": 0.161,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-22",
+   "time": 1797960645000,
+   "outside": 0.161,
+   "expected": 0.12
+  },
+  "last": {
+   "rmse": 0.1,
+   "mae": 0.08,
+   "within90": 0.16,
+   "r2": 0.982,
+   "spearman": 0.992,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.19,
+   "mae": 0.16,
+   "within90": 0.32,
+   "r2": 0.931,
+   "spearman": 0.969,
+   "skill": -2.87
+  },
+  "peers": {
+   "rmse": 0.08,
+   "mae": 0.06,
+   "within90": 0.13,
+   "r2": 0.988,
+   "spearman": 0.994,
+   "skill": 0.304
+  }
+ },
+ {
   "id": "event-gdacs-wf1034727",
   "name": "Forest fires in Ethiopia",
   "cells": 576,
@@ -7829,62 +7917,62 @@
   "id": "west-bengal",
   "name": "Rice fields of Bardhaman",
   "cells": 1024,
-  "passes": 15,
+  "passes": 14,
   "best": "learnt",
   "event": null,
   "peerSurprise": {
-   "date": "2026-10-06",
-   "time": 1791329857000,
-   "outside": 0.146,
-   "expected": 2.07
+   "date": "2026-12-10",
+   "time": 1796945360000,
+   "outside": 0.148,
+   "expected": 1.62
   },
   "last": {
-   "rmse": 1.84,
-   "mae": 1.46,
-   "within90": 2.98,
-   "r2": 0.703,
-   "spearman": 0.847,
+   "rmse": 1.51,
+   "mae": 1.13,
+   "within90": 2.58,
+   "r2": 0.673,
+   "spearman": 0.808,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.88,
-   "mae": 1.43,
-   "within90": 3.03,
-   "r2": 0.691,
-   "spearman": 0.89,
-   "skill": -0.041
+   "rmse": 1.65,
+   "mae": 1.26,
+   "within90": 2.68,
+   "r2": 0.613,
+   "spearman": 0.849,
+   "skill": -0.185
   },
   "peers": {
-   "rmse": 1.19,
-   "mae": 0.88,
-   "within90": 1.8,
-   "r2": 0.876,
-   "spearman": 0.941,
-   "skill": 0.583
+   "rmse": 1.02,
+   "mae": 0.75,
+   "within90": 1.59,
+   "r2": 0.852,
+   "spearman": 0.924,
+   "skill": 0.546
   },
   "mean": {
-   "rmse": 3.96,
-   "mae": 3.06,
-   "within90": 6.96,
-   "r2": -0.377,
-   "spearman": 0.349,
-   "skill": -3.641
+   "rmse": 2.32,
+   "mae": 1.88,
+   "within90": 3.83,
+   "r2": 0.23,
+   "spearman": 0.318,
+   "skill": -1.357
   },
   "trend": {
-   "rmse": 2.38,
-   "mae": 1.79,
-   "within90": 3.86,
-   "r2": 0.503,
-   "spearman": 0.902,
-   "skill": -0.675
+   "rmse": 3.14,
+   "mae": 1.95,
+   "within90": 5.04,
+   "r2": -0.405,
+   "spearman": 0.799,
+   "skill": -3.301
   },
   "learnt": {
-   "rmse": 1.61,
-   "mae": 1.25,
-   "within90": 2.52,
-   "r2": 0.773,
-   "spearman": 0.892,
-   "skill": 0.234
+   "rmse": 1.31,
+   "mae": 1.03,
+   "within90": 2.13,
+   "r2": 0.754,
+   "spearman": 0.867,
+   "skill": 0.247
   }
  }
 ]

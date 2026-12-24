@@ -1029,6 +1029,32 @@
   "water": 0.0
  },
  {
+  "id": "event-eonet-eonet-27421",
+  "name": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797292800000.0,
+   "date": "2026-12-15",
+   "firstPassAfter": "2026-12-19",
+   "stood": 0.0,
+   "recent": 0.0833,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-07",
+   "time": 1796645976000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-eq1570077",
   "name": "M 6.3 - 117 km NE of Norsup, Vanuatu",
   "cells": 0,
@@ -6567,6 +6593,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034718",
+  "name": "Forest fires in Cameroon",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797638400000.0,
+   "date": "2026-12-19",
+   "firstPassAfter": "2026-12-22",
+   "stood": 0.0,
+   "recent": 0.0764,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-10",
+   "time": 1796923844000,
+   "stood": 0.0,
+   "recent": 0.0035,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034722",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -6641,6 +6693,58 @@
    "stood": 0.0,
    "recent": 0.0,
    "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034734",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1797724800000.0,
+   "date": "2026-12-20",
+   "firstPassAfter": "2026-12-21",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-21",
+   "time": 1797870749000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034742",
+  "name": "Forest fires in C\u00f4te d'Ivoire",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797638400000.0,
+   "date": "2026-12-19",
+   "firstPassAfter": "2026-12-21",
+   "stood": 0.0,
+   "recent": 0.0382,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-21",
+   "time": 1797832099000,
+   "stood": 0.0,
+   "recent": 0.0382,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -7127,14 +7231,14 @@
   "id": "west-bengal",
   "name": "Rice fields of Bardhaman",
   "cells": 1024,
-  "passes": 15,
+  "passes": 14,
   "event": null,
   "most": {
-   "date": "2026-10-06",
-   "time": 1791329857000,
-   "stood": 0.0713,
-   "recent": 0.6406,
-   "long": 0.0723
+   "date": "2026-12-10",
+   "time": 1796945360000,
+   "stood": 0.0029,
+   "recent": 0.167,
+   "long": 0.0029
   },
   "water": 0.0
  }
