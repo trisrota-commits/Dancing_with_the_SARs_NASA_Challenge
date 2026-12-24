@@ -5616,6 +5616,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034570",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797379200000.0,
+   "date": "2026-12-16",
+   "firstPassAfter": "2026-12-22",
+   "stood": 0.0,
+   "recent": 0.0035,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-10",
+   "time": 1796894482000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034573",
   "name": "Forest fires in South Sudan, Central African Republic",
   "cells": 576,
@@ -5928,6 +5954,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034642",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1797638400000.0,
+   "date": "2026-12-19",
+   "firstPassAfter": "2026-12-21",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-21",
+   "time": 1797870749000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034643",
   "name": "Forest fires in South Sudan, Central African Republic",
   "cells": 576,
@@ -5954,6 +6006,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034644",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 3,
+  "event": {
+   "time": 1797465600000.0,
+   "date": "2026-12-17",
+   "firstPassAfter": "2026-12-21",
+   "stood": 0.026,
+   "recent": 0.026,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "two"
+  },
+  "most": {
+   "date": "2026-12-21",
+   "time": 1797870782000,
+   "stood": 0.026,
+   "recent": 0.026,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034646",
   "name": "Forest fires in Central African Republic",
   "cells": 576,
@@ -5976,6 +6054,32 @@
    "stood": 0.0,
    "recent": 0.0017,
    "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034647",
+  "name": "Forest fires in Central African Republic, Sudan",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1797379200000.0,
+   "date": "2026-12-16",
+   "firstPassAfter": "2026-12-18",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-18",
+   "time": 1797613013000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null
   },
   "water": 0.0
  },
@@ -6058,6 +6162,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034670",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 3,
+  "event": {
+   "time": 1797379200000.0,
+   "date": "2026-12-16",
+   "firstPassAfter": "2026-12-21",
+   "stood": 0.0295,
+   "recent": 0.0295,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "two"
+  },
+  "most": {
+   "date": "2026-12-21",
+   "time": 1797870782000,
+   "stood": 0.0295,
+   "recent": 0.0295,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034677",
   "name": "Forest fires in Chad",
   "cells": 576,
@@ -6082,6 +6212,21 @@
    "long": null
   },
   "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034687",
+  "name": "Forest fires in South Sudan",
+  "cells": 0,
+  "passes": 4,
+  "event": {
+   "time": 1797724800000.0,
+   "date": "2026-12-20",
+   "firstPassAfter": null,
+   "stood": null,
+   "openWater": true
+  },
+  "most": null,
+  "water": 0.823
  },
  {
   "id": "event-gdacs-wf1034688",
@@ -6188,6 +6333,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034693",
+  "name": "Forest fires in Central African Republic",
+  "cells": 363,
+  "passes": 2,
+  "event": {
+   "time": 1797379200000.0,
+   "date": "2026-12-16",
+   "firstPassAfter": "2026-12-18",
+   "stood": 0.028,
+   "recent": 0.028,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-18",
+   "time": 1797613013000,
+   "stood": 0.028,
+   "recent": 0.028,
+   "long": null
+  },
+  "water": 0.076
+ },
+ {
   "id": "event-gdacs-wf1034694",
   "name": "Forest fires in Central African Republic",
   "cells": 576,
@@ -6242,28 +6413,54 @@
  {
   "id": "event-gdacs-wf1034704",
   "name": "Forest fires in South Sudan",
-  "cells": 481,
-  "passes": 4,
+  "cells": 576,
+  "passes": 5,
   "event": {
    "time": 1797465600000.0,
    "date": "2026-12-17",
-   "firstPassAfter": "2026-12-17",
-   "stood": 0.0,
-   "recent": 0.0083,
-   "long": 0.0,
+   "firstPassAfter": "2026-12-22",
+   "stood": 0.0174,
+   "recent": 0.1528,
+   "long": 0.0174,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-17",
-   "time": 1797478442000,
-   "stood": 0.0,
-   "recent": 0.0083,
-   "long": 0.0
+   "date": "2026-12-22",
+   "time": 1797909976000,
+   "stood": 0.0174,
+   "recent": 0.1528,
+   "long": 0.0174
   },
-  "water": 0.113
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034705",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797465600000.0,
+   "date": "2026-12-17",
+   "firstPassAfter": "2026-12-22",
+   "stood": 0.026,
+   "recent": 0.1562,
+   "long": 0.026,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-22",
+   "time": 1797910009000,
+   "stood": 0.026,
+   "recent": 0.1562,
+   "long": 0.026
+  },
+  "water": 0.0
  },
  {
   "id": "event-gdacs-wf1034706",
@@ -6363,6 +6560,84 @@
   "most": {
    "date": "2026-12-20",
    "time": 1797786812000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034722",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 3,
+  "event": {
+   "time": 1797552000000.0,
+   "date": "2026-12-18",
+   "firstPassAfter": "2026-12-21",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "two"
+  },
+  "most": {
+   "date": "2026-12-21",
+   "time": 1797870749000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034727",
+  "name": "Forest fires in Ethiopia",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797465600000.0,
+   "date": "2026-12-17",
+   "firstPassAfter": "2026-12-20",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-08",
+   "time": 1796699443000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034730",
+  "name": "Forest fires in Central African Republic, Chad",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1797552000000.0,
+   "date": "2026-12-18",
+   "firstPassAfter": "2026-12-20",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-20",
+   "time": 1797786846000,
    "stood": 0.0,
    "recent": 0.0,
    "long": null
@@ -6822,7 +7097,7 @@
   "id": "rondonia",
   "name": "Rond\u00f4nia",
   "cells": 1361,
-  "passes": 10,
+  "passes": 11,
   "event": null,
   "most": {
    "date": "2026-09-05",

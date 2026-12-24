@@ -1,0 +1,31 @@
+{
+ "id": "event-gdacs-wf1034687",
+ "name": "Forest fires in South Sudan",
+ "track": "158-A-006-DHDH",
+ "cellM": 500.0,
+ "cells": 0,
+ "passes": 4,
+ "from": "2026-11-16",
+ "to": "2026-12-22",
+ "water": 0.823,
+ "event": {
+  "time": 1797724800000.0,
+  "date": "2026-12-20",
+  "firstPassAfter": null,
+  "stood": null,
+  "openWater": true
+ },
+ "most": null,
+ "picture": null,
+ "byDate": [],
+ "summary": "82% of the window around this point reads as open water (the cross-polarised echo is under -24 dB there). On water the echo follows the wind from pass to pass, so nothing can be said about change here.",
+ "method": "",
+ "limits": "",
+ "generated": "2026-12-24T10:50:40Z",
+ "bounds": {
+  "west": 32.57193778166013,
+  "east": 32.681262218339874,
+  "south": 9.533901329500539,
+  "north": 9.64169867049946
+ }
+}
