@@ -1,0 +1,61 @@
+{
+ "id": "event-gdacs-wf1034725",
+ "name": "Forest fires in Central African Republic",
+ "lat": 6.9007,
+ "lon": 24.9105,
+ "radiusKm": 25,
+ "track": "007-D-085-SHSH",
+ "setup": {
+  "lat": 6.9007,
+  "lon": 24.9105,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797724800000.0,
+ "pols": [
+  "HH"
+ ],
+ "series": [
+  {
+   "time": 1793897346000,
+   "hh": -4.69,
+   "hv": null,
+   "pixels": 1961,
+   "file": "NISAR_L2_PR_GCOV_035_007_D_085_2005_SHSH_A_20261105T164906_20261105T164940_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1795970947000,
+   "hh": -5.63,
+   "hv": null,
+   "pixels": 1961,
+   "file": "NISAR_L2_PR_GCOV_037_007_D_085_2005_SHSH_A_20261129T164907_20261129T164941_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1798044548000,
+   "hh": -6.14,
+   "hv": null,
+   "pixels": 1961,
+   "file": "NISAR_L2_PR_GCOV_039_007_D_085_2005_SHSH_A_20261223T164908_20261223T164943_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795970947000,
+  "after": 1798044548000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034725_change.png",
+  "bounds": {
+   "west": 24.85620803164681,
+   "east": 24.96479196835319,
+   "south": 6.846801329500539,
+   "north": 6.95459867049946
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-20: between 2026-11-29 and 2026-12-23, HH backscatter here changed by -0.5 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 3 passes on track 007-D-085-SHSH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-20, and 'before' the last pass before it.",
+ "generated": "2026-12-25T20:44:33Z"
+}

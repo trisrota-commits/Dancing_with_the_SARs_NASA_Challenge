@@ -1,0 +1,55 @@
+{
+ "id": "event-gdacs-wf1034748",
+ "name": "Forest fires in Brazil",
+ "lat": -1.7249,
+ "lon": -52.3707,
+ "radiusKm": 25,
+ "track": "010-D-089-DHDH",
+ "setup": {
+  "lat": -1.7249,
+  "lon": -52.3707,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797984000000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1795989060000,
+   "hh": -10.79,
+   "hv": -18.06,
+   "pixels": 1956,
+   "file": "NISAR_L2_PR_GCOV_037_010_D_089_2005_DHDH_A_20261129T215100_20261129T215134_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1798062661000,
+   "hh": -11.59,
+   "hv": -18.79,
+   "pixels": 1956,
+   "file": "NISAR_L2_PR_GCOV_039_010_D_089_2005_DHDH_A_20261223T215101_20261223T215135_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1795989060000,
+  "after": 1798062661000,
+  "pol": "HH",
+  "image": "event-gdacs-wf1034748_change.png",
+  "bounds": {
+   "west": -52.424623104505145,
+   "east": -52.316776895494854,
+   "south": -1.7787986704994612,
+   "north": -1.671001329500539
+  },
+  "weakerPct": 0.3,
+  "strongerPct": 0.0,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-23: between 2026-11-29 and 2026-12-23, HH backscatter here changed by -0.8 dB and HV by -0.7 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 2 passes on track 010-D-089-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-23, and 'before' the last pass before it.",
+ "generated": "2026-12-25T20:43:55Z"
+}

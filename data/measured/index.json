@@ -2331,6 +2331,15 @@
   "file": "event-gdacs-wf1034722.json"
  },
  {
+  "id": "event-gdacs-wf1034725",
+  "name": "Forest fires in Central African Republic",
+  "lat": 6.9007,
+  "lon": 24.9105,
+  "radiusKm": 25,
+  "event": 1797724800000.0,
+  "file": "event-gdacs-wf1034725.json"
+ },
+ {
   "id": "event-gdacs-wf1034727",
   "name": "Forest fires in Ethiopia",
   "lat": 10.3032,
@@ -2383,6 +2392,24 @@
   "radiusKm": 25,
   "event": 1797638400000.0,
   "file": "event-gdacs-wf1034742.json"
+ },
+ {
+  "id": "event-gdacs-wf1034746",
+  "name": "Forest fires in Central African Republic, South Sudan",
+  "lat": 8.0661,
+  "lon": 24.6718,
+  "radiusKm": 25,
+  "event": 1797811200000.0,
+  "file": "event-gdacs-wf1034746.json"
+ },
+ {
+  "id": "event-gdacs-wf1034748",
+  "name": "Forest fires in Brazil",
+  "lat": -1.7249,
+  "lon": -52.3707,
+  "radiusKm": 25,
+  "event": 1797984000000.0,
+  "file": "event-gdacs-wf1034748.json"
  },
  {
   "id": "event-usgs-us6000u19w",

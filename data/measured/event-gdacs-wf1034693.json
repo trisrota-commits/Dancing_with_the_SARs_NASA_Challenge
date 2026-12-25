@@ -4,7 +4,7 @@
  "lat": 8.3264,
  "lon": 23.6421,
  "radiusKm": 25,
- "track": "108-D-084-DHDH",
+ "track": "007-D-084-SHSH",
  "setup": {
   "lat": 8.3264,
   "lon": 23.6421,
@@ -14,28 +14,34 @@
  },
  "event": 1797379200000.0,
  "pols": [
-  "HH",
-  "HV"
+  "HH"
  ],
  "series": [
   {
-   "time": 1795539412000,
-   "hh": -10.25,
-   "hv": -15.36,
-   "pixels": 1964,
-   "file": "NISAR_L2_PR_GCOV_036_108_D_084_2005_DHDH_A_20261124T165652_20261124T165727_P05036_N_F_J_001.h5"
+   "time": 1793897312000,
+   "hh": -6.51,
+   "hv": null,
+   "pixels": 1961,
+   "file": "NISAR_L2_PR_GCOV_035_007_D_084_2005_SHSH_A_20261105T164832_20261105T164907_P05036_N_F_J_001.h5"
   },
   {
-   "time": 1797613013000,
-   "hh": -10.3,
-   "hv": -15.27,
-   "pixels": 1964,
-   "file": "NISAR_L2_PR_GCOV_038_108_D_084_2005_DHDH_A_20261218T165653_20261218T165728_P05036_N_F_J_001.h5"
+   "time": 1795970914000,
+   "hh": -7.02,
+   "hv": null,
+   "pixels": 1961,
+   "file": "NISAR_L2_PR_GCOV_037_007_D_084_2005_SHSH_A_20261129T164834_20261129T164908_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1798044515000,
+   "hh": -7.35,
+   "hv": null,
+   "pixels": 1961,
+   "file": "NISAR_L2_PR_GCOV_039_007_D_084_2005_SHSH_A_20261223T164835_20261223T164909_P05036_N_F_J_001.h5"
   }
  ],
  "change": {
-  "before": 1795539412000,
-  "after": 1797613013000,
+  "before": 1795970914000,
+  "after": 1798044515000,
   "pol": "HH",
   "image": "event-gdacs-wf1034693_change.png",
   "bounds": {
@@ -44,12 +50,12 @@
    "south": 8.272501329500539,
    "north": 8.38029867049946
   },
-  "weakerPct": 0.2,
-  "strongerPct": 3.9,
+  "weakerPct": 0.0,
+  "strongerPct": 0.0,
   "spansEvent": true
  },
  "firstDrop": null,
- "summary": "Across the event of 2026-12-16: between 2026-11-24 and 2026-12-18, HH backscatter here changed by -0.1 dB and HV by +0.1 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 4% at least 3 dB stronger.",
- "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 2 passes on track 108-D-084-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-16, and 'before' the last pass before it.",
- "generated": "2026-12-25T10:58:02Z"
+ "summary": "Across the event of 2026-12-16: between 2026-11-29 and 2026-12-23, HH backscatter here changed by -0.3 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 0% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 3 passes on track 007-D-084-SHSH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-16, and 'before' the last pass before it.",
+ "generated": "2026-12-25T20:46:01Z"
 }

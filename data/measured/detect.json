@@ -6087,22 +6087,22 @@
   "id": "event-gdacs-wf1034647",
   "name": "Forest fires in Central African Republic, Sudan",
   "cells": 576,
-  "passes": 2,
+  "passes": 3,
   "event": {
    "time": 1797379200000.0,
    "date": "2026-12-16",
-   "firstPassAfter": "2026-12-18",
+   "firstPassAfter": "2026-12-23",
    "stood": 0.0,
    "recent": 0.0,
    "long": null,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "two"
   },
   "most": {
-   "date": "2026-12-18",
-   "time": 1797613013000,
+   "date": "2026-12-23",
+   "time": 1798044515000,
    "stood": 0.0,
    "recent": 0.0,
    "long": null
@@ -6361,28 +6361,28 @@
  {
   "id": "event-gdacs-wf1034693",
   "name": "Forest fires in Central African Republic",
-  "cells": 363,
-  "passes": 2,
+  "cells": 576,
+  "passes": 3,
   "event": {
    "time": 1797379200000.0,
    "date": "2026-12-16",
-   "firstPassAfter": "2026-12-18",
-   "stood": 0.028,
-   "recent": 0.028,
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0035,
+   "recent": 0.0035,
    "long": null,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "two"
   },
   "most": {
-   "date": "2026-12-18",
-   "time": 1797613013000,
-   "stood": 0.028,
-   "recent": 0.028,
+   "date": "2026-12-23",
+   "time": 1798044515000,
+   "stood": 0.0035,
+   "recent": 0.0035,
    "long": null
   },
-  "water": 0.076
+  "water": 0.0
  },
  {
   "id": "event-gdacs-wf1034694",
@@ -6414,24 +6414,24 @@
   "id": "event-gdacs-wf1034695",
   "name": "Forest fires in Central African Republic",
   "cells": 576,
-  "passes": 2,
+  "passes": 3,
   "event": {
    "time": 1797379200000.0,
    "date": "2026-12-16",
-   "firstPassAfter": "2026-12-18",
-   "stood": 0.0017,
-   "recent": 0.0017,
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0885,
+   "recent": 0.0885,
    "long": null,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "two"
   },
   "most": {
-   "date": "2026-12-18",
-   "time": 1797613013000,
-   "stood": 0.0017,
-   "recent": 0.0017,
+   "date": "2026-12-23",
+   "time": 1798044548000,
+   "stood": 0.0885,
+   "recent": 0.0885,
    "long": null
   },
   "water": 0.0
@@ -6645,6 +6645,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034725",
+  "name": "Forest fires in Central African Republic",
+  "cells": 576,
+  "passes": 3,
+  "event": {
+   "time": 1797724800000.0,
+   "date": "2026-12-20",
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0017,
+   "recent": 0.0017,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "two"
+  },
+  "most": {
+   "date": "2026-12-23",
+   "time": 1798044548000,
+   "stood": 0.0017,
+   "recent": 0.0017,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034727",
   "name": "Forest fires in Ethiopia",
   "cells": 576,
@@ -6797,6 +6823,58 @@
    "stood": 0.0,
    "recent": 0.0382,
    "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034746",
+  "name": "Forest fires in Central African Republic, South Sudan",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1797811200000.0,
+   "date": "2026-12-21",
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0122,
+   "recent": 0.0122,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-23",
+   "time": 1798044515000,
+   "stood": 0.0122,
+   "recent": 0.0122,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034748",
+  "name": "Forest fires in Brazil",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1797984000000.0,
+   "date": "2026-12-23",
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0764,
+   "recent": 0.0764,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-23",
+   "time": 1798062661000,
+   "stood": 0.0764,
+   "recent": 0.0764,
+   "long": null
   },
   "water": 0.0
  },
