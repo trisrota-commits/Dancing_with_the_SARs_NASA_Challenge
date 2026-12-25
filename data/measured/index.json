@@ -2036,8 +2036,8 @@
  {
   "id": "event-gdacs-wf1034616",
   "name": "Forest fires in South Sudan, Central African Republic",
-  "lat": 6.5797,
-  "lon": 26.5555,
+  "lat": 6.598,
+  "lon": 26.5355,
   "radiusKm": 25,
   "event": 1797292800000.0,
   "file": "event-gdacs-wf1034616.json"
@@ -2349,6 +2349,15 @@
   "file": "event-gdacs-wf1034730.json"
  },
  {
+  "id": "event-gdacs-wf1034733",
+  "name": "Forest fires in C\u00f4te d'Ivoire",
+  "lat": 9.1872,
+  "lon": -4.0592,
+  "radiusKm": 25,
+  "event": 1797292800000.0,
+  "file": "event-gdacs-wf1034733.json"
+ },
+ {
   "id": "event-gdacs-wf1034734",
   "name": "Forest fires in South Sudan",
   "lat": 6.5669,
@@ -2356,6 +2365,15 @@
   "radiusKm": 25,
   "event": 1797724800000.0,
   "file": "event-gdacs-wf1034734.json"
+ },
+ {
+  "id": "event-gdacs-wf1034741",
+  "name": "Forest fires in Chad",
+  "lat": 8.2282,
+  "lon": 17.0736,
+  "radiusKm": 25,
+  "event": 1797638400000.0,
+  "file": "event-gdacs-wf1034741.json"
  },
  {
   "id": "event-gdacs-wf1034742",

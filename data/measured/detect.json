@@ -6217,25 +6217,25 @@
   "id": "event-gdacs-wf1034677",
   "name": "Forest fires in Chad",
   "cells": 576,
-  "passes": 3,
+  "passes": 5,
   "event": {
    "time": 1797379200000.0,
    "date": "2026-12-16",
-   "firstPassAfter": "2026-12-20",
-   "stood": 0.0052,
-   "recent": 0.0052,
-   "long": null,
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
-   "grade": "two"
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-20",
-   "time": 1797786812000,
-   "stood": 0.0052,
-   "recent": 0.0052,
-   "long": null
+   "date": "2026-12-11",
+   "time": 1796963105000,
+   "stood": 0.0,
+   "recent": 0.0191,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -6570,25 +6570,25 @@
   "id": "event-gdacs-wf1034717",
   "name": "Forest fires in Central African Republic, Chad",
   "cells": 576,
-  "passes": 2,
+  "passes": 5,
   "event": {
    "time": 1797638400000.0,
    "date": "2026-12-19",
-   "firstPassAfter": "2026-12-20",
+   "firstPassAfter": "2026-12-23",
    "stood": 0.0,
    "recent": 0.0,
-   "long": null,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-20",
-   "time": 1797786812000,
+   "date": "2026-12-11",
+   "time": 1796963105000,
    "stood": 0.0,
-   "recent": 0.0,
-   "long": null
+   "recent": 0.0052,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -6674,25 +6674,51 @@
   "id": "event-gdacs-wf1034730",
   "name": "Forest fires in Central African Republic, Chad",
   "cells": 576,
-  "passes": 2,
+  "passes": 5,
   "event": {
    "time": 1797552000000.0,
    "date": "2026-12-18",
-   "firstPassAfter": "2026-12-20",
+   "firstPassAfter": "2026-12-23",
    "stood": 0.0,
-   "recent": 0.0,
-   "long": null,
+   "recent": 0.0069,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-20",
-   "time": 1797786846000,
+   "date": "2026-12-11",
+   "time": 1796963071000,
    "stood": 0.0,
    "recent": 0.0,
-   "long": null
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034733",
+  "name": "Forest fires in C\u00f4te d'Ivoire",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797292800000.0,
+   "date": "2026-12-15",
+   "firstPassAfter": "2026-12-21",
+   "stood": 0.0,
+   "recent": 0.0069,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-09",
+   "time": 1796795299000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -6719,6 +6745,32 @@
    "stood": 0.0,
    "recent": 0.0,
    "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034741",
+  "name": "Forest fires in Chad",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797638400000.0,
+   "date": "2026-12-19",
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0052,
+   "recent": 0.0191,
+   "long": 0.0052,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-23",
+   "time": 1797999905000,
+   "stood": 0.0052,
+   "recent": 0.0191,
+   "long": 0.0052
   },
   "water": 0.0
  },
@@ -7144,11 +7196,11 @@
   "passes": 15,
   "event": null,
   "most": {
-   "date": "2026-12-03",
-   "time": 1796280953000,
-   "stood": 0.1011,
-   "recent": 0.1233,
-   "long": 0.1424
+   "date": "2026-11-28",
+   "time": 1795909922000,
+   "stood": 0.0725,
+   "recent": 0.1128,
+   "long": 0.0951
   },
   "water": 0.0
  },
@@ -7171,7 +7223,7 @@
   "id": "okavango",
   "name": "Okavango Delta",
   "cells": 3600,
-  "passes": 14,
+  "passes": 15,
   "event": null,
   "most": {
    "date": "2026-10-12",
