@@ -1,0 +1,76 @@
+{
+ "id": "event-usgs-us7000u727",
+ "name": "M 7.1 - East of Hokkaido, Japan",
+ "lat": 44.0264,
+ "lon": 147.6085,
+ "radiusKm": 25,
+ "track": "017-D-066-DHDH",
+ "setup": {
+  "lat": 44.0264,
+  "lon": 147.6085,
+  "seriesRadiusM": 500,
+  "mapRadiusM": 6000,
+  "mapPol": "co"
+ },
+ "event": 1797552000000.0,
+ "pols": [
+  "HH",
+  "HV"
+ ],
+ "series": [
+  {
+   "time": 1793956637000,
+   "hh": -19.77,
+   "hv": -23.73,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_035_017_D_066_2005_DHDH_M_20261106T091717_20261106T091752_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1794993437000,
+   "hh": -16.31,
+   "hv": -23.2,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_036_017_D_066_2005_DHDH_M_20261118T091717_20261118T091752_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1796030238000,
+   "hh": -19.87,
+   "hv": -23.9,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_037_017_D_066_2005_DHDH_M_20261130T091718_20261130T091753_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1797067039000,
+   "hh": -20.12,
+   "hv": -23.95,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_038_017_D_066_2005_DHDH_M_20261212T091719_20261212T091754_P05036_N_F_J_001.h5"
+  },
+  {
+   "time": 1798103839000,
+   "hh": -17.14,
+   "hv": -22.98,
+   "pixels": 1966,
+   "file": "NISAR_L2_PR_GCOV_039_017_D_066_2005_DHDH_M_20261224T091719_20261224T091754_P05036_N_F_J_001.h5"
+  }
+ ],
+ "change": {
+  "before": 1797067039000,
+  "after": 1798103839000,
+  "pol": "HH",
+  "image": "event-usgs-us7000u727_change.png",
+  "bounds": {
+   "west": 147.53353866810855,
+   "east": 147.68346133189144,
+   "south": 43.97250132950054,
+   "north": 44.08029867049947
+  },
+  "weakerPct": 0.0,
+  "strongerPct": 67.7,
+  "spansEvent": true
+ },
+ "firstDrop": null,
+ "summary": "Across the event of 2026-12-18: between 2026-12-12 and 2026-12-24, HH backscatter here changed by +3.0 dB and HV by +1.0 dB (mean within 500 m). Across the mapped area, 0% got at least 3 dB weaker and 68% at least 3 dB stronger.",
+ "method": "NISAR L2 GCOV (terrain-corrected gamma-naught), frequency A, 5 passes on track 017-D-066-DHDH. Time series: mean linear power within 500 m of the point, in dB. Change map: HH after minus before, 5\u00d75 mean filter against speckle, changes under 1.5 dB not drawn; 'after' is the first pass after the event of 2026-12-18, and 'before' the last pass before it.",
+ "generated": "2026-12-26T10:26:56Z"
+}

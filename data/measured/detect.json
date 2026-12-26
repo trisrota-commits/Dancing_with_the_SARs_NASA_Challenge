@@ -5983,25 +5983,25 @@
   "id": "event-gdacs-wf1034642",
   "name": "Forest fires in South Sudan",
   "cells": 576,
-  "passes": 2,
+  "passes": 5,
   "event": {
    "time": 1797638400000.0,
    "date": "2026-12-19",
-   "firstPassAfter": "2026-12-21",
+   "firstPassAfter": "2026-12-24",
    "stood": 0.0,
-   "recent": 0.0,
-   "long": null,
+   "recent": 0.033,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-21",
-   "time": 1797870749000,
+   "date": "2026-12-12",
+   "time": 1797046975000,
    "stood": 0.0,
    "recent": 0.0,
-   "long": null
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -6035,25 +6035,25 @@
   "id": "event-gdacs-wf1034644",
   "name": "Forest fires in South Sudan",
   "cells": 576,
-  "passes": 3,
+  "passes": 5,
   "event": {
    "time": 1797465600000.0,
    "date": "2026-12-17",
-   "firstPassAfter": "2026-12-21",
-   "stood": 0.026,
-   "recent": 0.026,
-   "long": null,
+   "firstPassAfter": "2026-12-24",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
-   "grade": "two"
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-21",
-   "time": 1797870782000,
-   "stood": 0.026,
-   "recent": 0.026,
-   "long": null
+   "date": "2026-12-12",
+   "time": 1797046941000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -6622,25 +6622,25 @@
   "id": "event-gdacs-wf1034722",
   "name": "Forest fires in South Sudan",
   "cells": 576,
-  "passes": 3,
+  "passes": 5,
   "event": {
    "time": 1797552000000.0,
    "date": "2026-12-18",
-   "firstPassAfter": "2026-12-21",
+   "firstPassAfter": "2026-12-24",
    "stood": 0.0,
    "recent": 0.0,
-   "long": null,
+   "long": 0.0017,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
-   "grade": "two"
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-21",
-   "time": 1797870749000,
+   "date": "2026-12-12",
+   "time": 1797046975000,
    "stood": 0.0,
    "recent": 0.0,
-   "long": null
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -6752,25 +6752,25 @@
   "id": "event-gdacs-wf1034734",
   "name": "Forest fires in South Sudan",
   "cells": 576,
-  "passes": 2,
+  "passes": 5,
   "event": {
    "time": 1797724800000.0,
    "date": "2026-12-20",
-   "firstPassAfter": "2026-12-21",
+   "firstPassAfter": "2026-12-24",
    "stood": 0.0,
-   "recent": 0.0,
-   "long": null,
+   "recent": 0.0017,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-21",
-   "time": 1797870749000,
+   "date": "2026-12-12",
+   "time": 1797046975000,
    "stood": 0.0,
    "recent": 0.0,
-   "long": null
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -6875,6 +6875,58 @@
    "stood": 0.0764,
    "recent": 0.0764,
    "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034752",
+  "name": "Forest fires in Australia",
+  "cells": 470,
+  "passes": 4,
+  "event": {
+   "time": 1797984000000.0,
+   "date": "2026-12-23",
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-23",
+   "time": 1798014984000,
+   "stood": 0.0,
+   "recent": 0.0052,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034753",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 4,
+  "event": {
+   "time": 1797897600000.0,
+   "date": "2026-12-22",
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0087,
+   "recent": 0.0764,
+   "long": 0.0087,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-23",
+   "time": 1798015018000,
+   "stood": 0.0087,
+   "recent": 0.0764,
+   "long": 0.0087
   },
   "water": 0.0
  },
@@ -7251,6 +7303,32 @@
   },
   "most": null,
   "water": 0.884
+ },
+ {
+  "id": "event-usgs-us7000u727",
+  "name": "M 7.1 - East of Hokkaido, Japan",
+  "cells": 412,
+  "passes": 5,
+  "event": {
+   "time": 1797552000000.0,
+   "date": "2026-12-18",
+   "firstPassAfter": "2026-12-24",
+   "stood": 0.0,
+   "recent": 0.0049,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-12",
+   "time": 1797067039000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
+  },
+  "water": 0.285
  },
  {
   "id": "gerd",

@@ -6453,6 +6453,94 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034642",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797638400000.0,
+   "date": "2026-12-19",
+   "firstPassAfter": "2026-12-24",
+   "outside": 0.003,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-24",
+   "time": 1798083775000,
+   "outside": 0.003,
+   "expected": 1.01
+  },
+  "last": {
+   "rmse": 0.64,
+   "mae": 0.47,
+   "within90": 1.17,
+   "r2": 0.588,
+   "spearman": 0.809,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.26,
+   "mae": 1.01,
+   "within90": 2.1,
+   "r2": -0.59,
+   "spearman": 0.495,
+   "skill": -2.858
+  },
+  "peers": {
+   "rmse": 0.5,
+   "mae": 0.36,
+   "within90": 0.86,
+   "r2": 0.753,
+   "spearman": 0.875,
+   "skill": 0.4
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034644",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797465600000.0,
+   "date": "2026-12-17",
+   "firstPassAfter": "2026-12-24",
+   "outside": 0.0,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-24",
+   "time": 1798083742000,
+   "outside": 0.0,
+   "expected": 0.8
+  },
+  "last": {
+   "rmse": 1.49,
+   "mae": 1.26,
+   "within90": 2.25,
+   "r2": -0.576,
+   "spearman": 0.172,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.73,
+   "mae": 2.53,
+   "within90": 4.01,
+   "r2": -4.337,
+   "spearman": 0.163,
+   "skill": -2.387
+  },
+  "peers": {
+   "rmse": 0.4,
+   "mae": 0.3,
+   "within90": 0.69,
+   "r2": 0.887,
+   "spearman": 0.925,
+   "skill": 0.928
+  }
+ },
+ {
   "id": "event-gdacs-wf1034649",
   "name": "Forest fires in South Sudan",
   "cells": 576,
@@ -6893,6 +6981,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034722",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797552000000.0,
+   "date": "2026-12-18",
+   "firstPassAfter": "2026-12-24",
+   "outside": 0.003,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-24",
+   "time": 1798083775000,
+   "outside": 0.003,
+   "expected": 0.71
+  },
+  "last": {
+   "rmse": 1.23,
+   "mae": 1.03,
+   "within90": 1.96,
+   "r2": -0.037,
+   "spearman": 0.436,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.31,
+   "mae": 2.14,
+   "within90": 3.26,
+   "r2": -2.621,
+   "spearman": 0.266,
+   "skill": -2.493
+  },
+  "peers": {
+   "rmse": 0.39,
+   "mae": 0.28,
+   "within90": 0.61,
+   "r2": 0.897,
+   "spearman": 0.947,
+   "skill": 0.9
+  }
+ },
+ {
   "id": "event-gdacs-wf1034727",
   "name": "Forest fires in Ethiopia",
   "cells": 576,
@@ -7022,6 +7154,50 @@
    "r2": 0.944,
    "spearman": 0.967,
    "skill": 0.443
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034734",
+  "name": "Forest fires in South Sudan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797724800000.0,
+   "date": "2026-12-20",
+   "firstPassAfter": "2026-12-24",
+   "outside": 0.0,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-24",
+   "time": 1798083775000,
+   "outside": 0.0,
+   "expected": 0.67
+  },
+  "last": {
+   "rmse": 0.61,
+   "mae": 0.45,
+   "within90": 1.06,
+   "r2": 0.443,
+   "spearman": 0.708,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.16,
+   "mae": 0.98,
+   "within90": 1.84,
+   "r2": -0.99,
+   "spearman": 0.417,
+   "skill": -2.575
+  },
+  "peers": {
+   "rmse": 0.33,
+   "mae": 0.24,
+   "within90": 0.57,
+   "r2": 0.838,
+   "spearman": 0.914,
+   "skill": 0.709
   }
  },
  {
@@ -7697,6 +7873,50 @@
    "r2": -0.102,
    "spearman": 0.549,
    "skill": 0.354
+  }
+ },
+ {
+  "id": "event-usgs-us7000u727",
+  "name": "M 7.1 - East of Hokkaido, Japan",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797552000000.0,
+   "date": "2026-12-18",
+   "firstPassAfter": "2026-12-24",
+   "outside": 0.038,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-24",
+   "time": 1798103839000,
+   "outside": 0.038,
+   "expected": 0.57
+  },
+  "last": {
+   "rmse": 2.86,
+   "mae": 2.45,
+   "within90": 3.85,
+   "r2": -2.628,
+   "spearman": -0.369,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 5.16,
+   "mae": 4.77,
+   "within90": 7.77,
+   "r2": -10.809,
+   "spearman": 0.391,
+   "skill": -2.255
+  },
+  "peers": {
+   "rmse": 0.31,
+   "mae": 0.24,
+   "within90": 0.52,
+   "r2": 0.957,
+   "spearman": 0.849,
+   "skill": 0.988
   }
  },
  {
