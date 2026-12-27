@@ -255,6 +255,45 @@ def plausible(db) -> bool:
     return db is not None and PLAUSIBLE_DB[0] <= db <= PLAUSIBLE_DB[1]
 
 
+# A single value can be possible and the pass still wrong. Over the rice
+# fields of Bardhaman the pass of 19 July 2026 read +5.7 dB at the point,
+# 13 dB above that place's other passes, while another track read -10.9 dB
+# five days earlier and -10.5 dB a week later; at a fire in Mozambique the
+# whole window read +15.4 dB once and -8 to -11 dB ever after. So a pass is
+# also held against the others at its place, by the median of its window:
+# it is left out if that lies more than JUMP_DB above the median of the
+# other passes AND above JUMP_LEVEL_DB. In the 1,496 passes measured by 27
+# December 2026 no other pass lay more than 5.3 dB above. Both conditions
+# are needed: a glacier that freezes again after the melt can rise by more
+# than 8 dB, but its window stays below 0 dB. Only rises are judged, since
+# melt and flooding are real falls. Passes kept from earlier runs are held
+# against it too, so a wrong one goes as soon as enough others are there.
+JUMP_DB = 8.0
+JUMP_LEVEL_DB = 0.0
+JUMP_OTHERS = 3  # other passes needed before one can be called the odd one out
+
+
+def too_bright(levels: dict[str, float | None]) -> dict[str, float]:
+    """The passes (by file name) whose window is far brighter than the same
+    place on its other passes, with how far above them each lies in dB."""
+    known = {name: v for name, v in levels.items() if v is not None and np.isfinite(v)}
+    out = {}
+    for name, level in known.items():
+        others = [v for other, v in known.items() if other != name]
+        if len(others) < JUMP_OTHERS:
+            continue
+        rise = level - float(np.median(others))
+        if rise > JUMP_DB and level > JUMP_LEVEL_DB:
+            out[name] = rise
+    return out
+
+
+def window_level(hh_cells: list) -> float | None:
+    """Median of a pass's cells in dB, or None where no cell has data."""
+    values = [v for v in hh_cells if v is not None]
+    return float(np.median(values)) if values else None
+
+
 def refused_passes() -> dict:
     """Passes left out on an earlier run for an impossible value, by file
     name, so that they are not fetched and read again on every run."""
@@ -479,6 +518,15 @@ def measure(site: dict, passes: list[dict], previous: dict | None = None) -> dic
         print(f"    {p['time']:%Y-%m-%d}: {co_l} {hh:6.2f} dB" + (f", {cross_l} {hv:6.2f} dB" if hv is not None else ""))
     if reused:
         print(f"    {reused} pass(es) kept from the earlier measurement, {len(windows)} new")
+    # The whole window where its cells are at hand, else the point itself.
+    levels = {s["file"]: window_level(cells[s["file"]][0]) if s["file"] in cells else s["hh"] for s in series}
+    for name, rise in too_bright(levels).items():
+        why = f"{levels[name]:.1f} dB, {rise:.1f} dB above the other passes here: not a reading of the ground"
+        print(f"    {name}: {why}; this pass is left out")
+        refused[name] = why
+        newly_refused = True
+        series = [s for s in series if s["file"] != name]
+        cells.pop(name, None)
     if newly_refused:
         OUT_DIR.mkdir(parents=True, exist_ok=True)
         (OUT_DIR / "refused.json").write_text(json.dumps(refused, indent=1, sort_keys=True) + "\n")
