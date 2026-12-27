@@ -25,7 +25,7 @@ DATES = ["20260621T053000", "20260703T053000", "20260715T053000", "20260727T0530
 HH_DB = [-8.0, -8.5, -16.0, -16.5, -15.5]  # melt starts between 3 and 15 July
 
 
-def make_file(folder: Path, stamp: str, hh_db: float) -> None:
+def make_file(folder: Path, stamp: str, hh_db: float, ground_db: float = -9.0) -> None:
     cx, cy = Transformer.from_crs(4326, EPSG, always_xy=True).transform(LON, LAT)
     spacing = 20.0
     xs = np.arange(cx - 10_000, cx + 10_000, spacing)
@@ -33,7 +33,7 @@ def make_file(folder: Path, stamp: str, hh_db: float) -> None:
     xx, yy = np.meshgrid(xs, ys)
     rng = np.random.default_rng(int(stamp[:8]))
     glacier = (xx - cx) ** 2 + (yy - cy) ** 2 < 3000**2
-    hh = np.where(glacier, 10 ** (hh_db / 10), 10 ** (-9 / 10))
+    hh = np.where(glacier, 10 ** (hh_db / 10), 10 ** (ground_db / 10))
     hh *= rng.gamma(4, 1 / 4, hh.shape)  # speckle, about four looks
     hv = hh * 10 ** (-7 / 10)
     hh[:5, :] = np.nan  # a strip of no data, as at swath edges
@@ -134,6 +134,39 @@ def main() -> None:
         measure.open_pass = real_open
         measure.GRID_M = None
         (measure.OUT_DIR / "test_grid.json").unlink()
+
+        # A pass far brighter than the place's other passes is left out though
+        # its value is possible, also when an earlier run had kept it, and
+        # neither the series, the cells nor the change map uses it.
+        bright = tmp / "bright"
+        bright.mkdir()
+        for stamp, db in zip(DATES, HH_DB):
+            make_file(bright, stamp, db)
+        make_file(bright, "20260913T053000", 6.0, ground_db=5.0)
+        measure.GRID_M = 500
+        spot = {**site, "id": "bright"}
+        jump_off, measure.JUMP_DB = measure.JUMP_DB, 99.0  # as before the check existed
+        kept = measure.measure(spot, measure.local_passes(bright))
+        assert len(kept["series"]) == 6 and abs(kept["series"][-1]["hh"] - 6.0) < 0.6, kept["series"]
+        measure.JUMP_DB = jump_off
+        cleaned = measure.measure(spot, measure.local_passes(bright), kept)
+        assert len(cleaned["series"]) == 5 and all(s["hh"] < 0 for s in cleaned["series"]), cleaned["series"]
+        assert cleaned["change"]["after"] != kept["change"]["after"], cleaned["change"]
+        cleaned_grid = json.loads((measure.OUT_DIR / "bright_grid.json").read_text())
+        assert len(cleaned_grid["files"]) == len(cleaned_grid["hh"]) == 5 and not any("20260913" in f for f in cleaned_grid["files"])
+        assert any("20260913" in name for name in measure.refused_passes())
+        measure.GRID_M = None
+        (measure.OUT_DIR / "bright_grid.json").unlink()
+
+        # What the check must leave alone: a glacier freezing again after the
+        # melt, a fall, and a place with too few passes to say which is odd.
+        assert not measure.too_bright({"a": -16.0, "b": -16.5, "c": -15.5, "d": -4.0})
+        assert not measure.too_bright({"a": -5.0, "b": -5.2, "c": -4.8, "d": -19.0})
+        assert not measure.too_bright({"a": -8.0, "b": -9.0, "c": 15.4})
+        assert not measure.too_bright({"a": None, "b": -9.0, "c": 15.4, "d": -8.0})
+        # The two real cases it was written for.
+        assert list(measure.too_bright({"a": -10.4, "b": 2.3, "c": -11.3, "d": -10.3, "e": -8.8, "f": -5.3})) == ["b"]
+        assert list(measure.too_bright({"a": 15.4, "b": -8.1, "c": -9.4, "d": -10.5, "e": -10.3})) == ["a"]
 
         measure.write_index()
         index = json.loads((measure.OUT_DIR / "index.json").read_text())
