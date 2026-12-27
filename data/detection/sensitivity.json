@@ -1,5 +1,8 @@
 {
  "what": "A test with changes put in by tools/detect.py, not a measurement: a square patch of cells in a real NISAR pass is raised or lowered by a set amount in both channels, and the detector is run on it.",
+ "evaluationKind": "synthetic_injection",
+ "aggregation": "Micro: confusion counts pooled over valid cells and injection trials within each group, patch size and amplitude; repeated cells are not independent samples.",
+ "metricNotes": "FPR is FP/(FP+TN) on assumed-negative cells outside the injected patch; IoU is TP/(TP+FP+FN) against the injected mask. Neither is independently validated disaster accuracy. flaggedWithNothingPutIn is an unlabeled background flag rate, not a ground-truth false-positive rate. Undefined denominators are null; a complete miss has F1 and IoU zero.",
  "trialsEach": 12,
  "falseAlarm": 0.01,
  "groups": {
@@ -7,24 +10,160 @@
    "what": "Places where the long baseline, with nothing put in, flags no more than the false-alarm rate (1%) of the cells",
    "places": [
     "Aletsch Glacier (Konkordiaplatz)",
+    "Wildfire Wild River, Coos, New Hampshire",
     "Prescribed Fire Cold Springs RX, Wasatch, Utah",
+    "Wildfire Red Hill, Perry, Mississippi",
+    "Prescribed Fire Bienville CPT 29 Sub 2 RX, Scott, Mississippi",
+    "Prescribed Fire Holly Springs 119-1 &amp; 84-2 RX, Lafayette, Mississippi",
+    "Prescribed Fire rx-Northern Scuppernong, Waukesha, Wisconsin",
+    "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
+    "Prescribed Fire OAK Compartment 29 RX, Bibb, Alabama",
+    "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin",
+    "Prescribed Fire STEELY MILL RX, El Dorado, California",
+    "Prescribed Fire Elk/Clark Piles RX, Coconino, Arizona",
+    "Prescribed Fire TSK Compartment 6 RX, Macon, Alabama",
+    "Wildfire Little Ridge, Highland, Virginia",
+    "Wildfire White Oak Flat, Alleghany, Virginia",
+    "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana",
+    "Wildfire Bagley, Lafayette, Mississippi",
+    "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+    "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+    "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+    "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+    "Karangtang Volcano, Indonesia",
+    "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+    "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+    "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+    "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+    "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+    "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+    "Prescribed Fire Rx Newton 0510, Newton, Texas",
+    "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+    "M 7.7 - 10 km WSW of Pitaloza Arriba, Panama",
     "Flood in Italy",
+    "Flood in Malaysia",
     "Flood in Indonesia",
+    "Flood in Peru",
+    "Flood in Argentina",
+    "Flood in Dominican Republic",
+    "Flood in Ireland",
+    "Flood in Portugal",
+    "Flood in Slovenia",
+    "Flood in Indonesia",
+    "Flood in Paraguay",
+    "Flood in Italy",
+    "Flood in Democratic Republic of Congo",
+    "Eruption  Taal",
     "Eruption  Kanlaon",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Nigeria",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in India",
+    "Forest fires in Botswana",
+    "Forest fires in Sudan",
+    "Forest fires in Benin, Burkina Faso",
+    "Forest fires in Sudan",
+    "Forest fires in South Africa",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan, Sudan",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Australia",
+    "Forest fires in Sudan, South Sudan",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Africa",
+    "Forest fires in Mali",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic",
+    "Forest fires in Chad",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic, South Sudan, Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Chad, Nigeria, Cameroon",
+    "Forest fires in South Sudan",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in Australia",
+    "Forest fires in Central African Republic",
+    "Forest fires in Benin",
+    "Forest fires in Central African Republic",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Ghana",
+    "Forest fires in Central African Republic, Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic, Sudan",
+    "Forest fires in Central African Republic, Sudan",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Central African Republic",
+    "Forest fires in Chad",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Central African Republic",
+    "Forest fires in Senegal",
+    "Forest fires in Central African Republic",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in Chad",
+    "Forest fires in Central African Republic",
+    "Forest fires in Central African Republic",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in Togo",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic, Chad",
+    "Forest fires in Cameroon",
+    "Forest fires in South Sudan",
+    "Forest fires in Ethiopia",
+    "Forest fires in Central African Republic, Chad",
+    "Forest fires in C\u00f4te d'Ivoire",
+    "Forest fires in South Sudan",
+    "Forest fires in Senegal",
+    "Forest fires in Chad",
+    "Forest fires in Australia",
     "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
-    "M 6.1 - 15 km W of R\u00edo Grande, Panama",
     "M 5.7 - 47 km WNW of Khuzdar, Pakistan",
     "M 7.0 - 189 km ENE of Nagqu, China",
+    "M 6.7 - 62 km NNW of Yelizovo, Russia",
+    "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+    "M 6.0 - 58 km SSE of Shima, Japan",
+    "M 7.1 - East of Hokkaido, Japan",
     "Mekong Delta",
-    "Rond\u00f4nia"
+    "Rond\u00f4nia",
+    "Rice fields of Bardhaman"
    ],
-   "passes": 30,
+   "passes": 187,
    "flaggedWithNothingPutIn": {
-    "new": 0.0006,
-    "recent": 0.0073,
-    "long": 0.0035,
-    "pair": 0.0718,
-    "old": 0.1175
+    "new": 0.0003,
+    "recent": 0.0194,
+    "long": 0.0009,
+    "pair": 0.0479,
+    "old": 0.0896
    },
    "rows": [
     {
@@ -32,29 +171,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.977,
-      "precision": 0.904,
-      "f1": 0.939
+      "tp": 17811,
+      "fp": 729,
+      "fn": 1152,
+      "tn": 1446769,
+      "evaluated": 1466461,
+      "precision": 0.961,
+      "recall": 0.939,
+      "f1": 0.95,
+      "fpr": 0.001,
+      "iou": 0.904
      },
      "recent": {
-      "recall": 1.0,
-      "precision": 0.522,
-      "f1": 0.686
+      "tp": 18856,
+      "fp": 26627,
+      "fn": 107,
+      "tn": 1420871,
+      "evaluated": 1466461,
+      "precision": 0.415,
+      "recall": 0.994,
+      "f1": 0.585,
+      "fpr": 0.018,
+      "iou": 0.414
      },
      "long": {
-      "recall": 0.977,
-      "precision": 0.563,
-      "f1": 0.715
+      "tp": 17812,
+      "fp": 3190,
+      "fn": 1151,
+      "tn": 1444308,
+      "evaluated": 1466461,
+      "precision": 0.848,
+      "recall": 0.939,
+      "f1": 0.891,
+      "fpr": 0.002,
+      "iou": 0.804
      },
      "pair": {
-      "recall": 0.997,
-      "precision": 0.114,
-      "f1": 0.205
+      "tp": 18947,
+      "fp": 73190,
+      "fn": 16,
+      "tn": 1374308,
+      "evaluated": 1466461,
+      "precision": 0.206,
+      "recall": 0.999,
+      "f1": 0.341,
+      "fpr": 0.051,
+      "iou": 0.206
      },
      "old": {
-      "recall": 0.997,
-      "precision": 0.064,
-      "f1": 0.12
+      "tp": 18944,
+      "fp": 134344,
+      "fn": 19,
+      "tn": 1313154,
+      "evaluated": 1466461,
+      "precision": 0.124,
+      "recall": 0.999,
+      "f1": 0.22,
+      "fpr": 0.093,
+      "iou": 0.124
      }
     },
     {
@@ -62,29 +236,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.816,
-      "precision": 0.888,
-      "f1": 0.851
+      "tp": 14841,
+      "fp": 716,
+      "fn": 4122,
+      "tn": 1446782,
+      "evaluated": 1466461,
+      "precision": 0.954,
+      "recall": 0.783,
+      "f1": 0.86,
+      "fpr": 0.0,
+      "iou": 0.754
      },
      "recent": {
-      "recall": 0.909,
-      "precision": 0.499,
-      "f1": 0.644
+      "tp": 17792,
+      "fp": 26602,
+      "fn": 1171,
+      "tn": 1420896,
+      "evaluated": 1466461,
+      "precision": 0.401,
+      "recall": 0.938,
+      "f1": 0.562,
+      "fpr": 0.018,
+      "iou": 0.39
      },
      "long": {
-      "recall": 0.864,
-      "precision": 0.635,
-      "f1": 0.732
+      "tp": 15164,
+      "fp": 2368,
+      "fn": 3799,
+      "tn": 1445130,
+      "evaluated": 1466461,
+      "precision": 0.865,
+      "recall": 0.8,
+      "f1": 0.831,
+      "fpr": 0.002,
+      "iou": 0.711
      },
      "pair": {
+      "tp": 18712,
+      "fp": 73185,
+      "fn": 251,
+      "tn": 1374313,
+      "evaluated": 1466461,
+      "precision": 0.204,
       "recall": 0.987,
-      "precision": 0.113,
-      "f1": 0.203
+      "f1": 0.338,
+      "fpr": 0.051,
+      "iou": 0.203
      },
      "old": {
-      "recall": 0.971,
-      "precision": 0.062,
-      "f1": 0.117
+      "tp": 18515,
+      "fp": 134348,
+      "fn": 448,
+      "tn": 1313150,
+      "evaluated": 1466461,
+      "precision": 0.121,
+      "recall": 0.976,
+      "f1": 0.216,
+      "fpr": 0.093,
+      "iou": 0.121
      }
     },
     {
@@ -92,29 +301,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.459,
-      "precision": 0.82,
-      "f1": 0.588
+      "tp": 11537,
+      "fp": 701,
+      "fn": 7426,
+      "tn": 1446797,
+      "evaluated": 1466461,
+      "precision": 0.943,
+      "recall": 0.608,
+      "f1": 0.74,
+      "fpr": 0.0,
+      "iou": 0.587
      },
      "recent": {
-      "recall": 0.543,
-      "precision": 0.375,
-      "f1": 0.443
+      "tp": 15354,
+      "fp": 26564,
+      "fn": 3609,
+      "tn": 1420934,
+      "evaluated": 1466461,
+      "precision": 0.366,
+      "recall": 0.81,
+      "f1": 0.504,
+      "fpr": 0.018,
+      "iou": 0.337
      },
      "long": {
-      "recall": 0.711,
-      "precision": 0.593,
-      "f1": 0.647
+      "tp": 12525,
+      "fp": 2325,
+      "fn": 6438,
+      "tn": 1445173,
+      "evaluated": 1466461,
+      "precision": 0.843,
+      "recall": 0.66,
+      "f1": 0.741,
+      "fpr": 0.002,
+      "iou": 0.588
      },
      "pair": {
-      "recall": 0.943,
-      "precision": 0.108,
-      "f1": 0.195
+      "tp": 17973,
+      "fp": 73159,
+      "fn": 990,
+      "tn": 1374339,
+      "evaluated": 1466461,
+      "precision": 0.197,
+      "recall": 0.948,
+      "f1": 0.326,
+      "fpr": 0.051,
+      "iou": 0.195
      },
      "old": {
-      "recall": 0.907,
-      "precision": 0.059,
-      "f1": 0.11
+      "tp": 17485,
+      "fp": 134347,
+      "fn": 1478,
+      "tn": 1313151,
+      "evaluated": 1466461,
+      "precision": 0.115,
+      "recall": 0.922,
+      "f1": 0.205,
+      "fpr": 0.093,
+      "iou": 0.114
      }
     },
     {
@@ -122,29 +366,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.068,
-      "precision": 0.406,
-      "f1": 0.117
+      "tp": 5684,
+      "fp": 680,
+      "fn": 13279,
+      "tn": 1446818,
+      "evaluated": 1466461,
+      "precision": 0.893,
+      "recall": 0.3,
+      "f1": 0.449,
+      "fpr": 0.0,
+      "iou": 0.289
      },
      "recent": {
-      "recall": 0.13,
-      "precision": 0.126,
-      "f1": 0.128
+      "tp": 10100,
+      "fp": 26496,
+      "fn": 8863,
+      "tn": 1421002,
+      "evaluated": 1466461,
+      "precision": 0.276,
+      "recall": 0.533,
+      "f1": 0.364,
+      "fpr": 0.018,
+      "iou": 0.222
      },
      "long": {
-      "recall": 0.31,
-      "precision": 0.391,
-      "f1": 0.346
+      "tp": 7058,
+      "fp": 2297,
+      "fn": 11905,
+      "tn": 1445201,
+      "evaluated": 1466461,
+      "precision": 0.754,
+      "recall": 0.372,
+      "f1": 0.498,
+      "fpr": 0.002,
+      "iou": 0.332
      },
      "pair": {
-      "recall": 0.629,
-      "precision": 0.075,
-      "f1": 0.134
+      "tp": 14861,
+      "fp": 73208,
+      "fn": 4102,
+      "tn": 1374290,
+      "evaluated": 1466461,
+      "precision": 0.169,
+      "recall": 0.784,
+      "f1": 0.278,
+      "fpr": 0.051,
+      "iou": 0.161
      },
      "old": {
-      "recall": 0.591,
-      "precision": 0.039,
-      "f1": 0.073
+      "tp": 13092,
+      "fp": 134353,
+      "fn": 5871,
+      "tn": 1313145,
+      "evaluated": 1466461,
+      "precision": 0.089,
+      "recall": 0.69,
+      "f1": 0.157,
+      "fpr": 0.093,
+      "iou": 0.085
      }
     },
     {
@@ -152,29 +431,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.086,
-      "precision": 0.462,
-      "f1": 0.145
+      "tp": 5541,
+      "fp": 678,
+      "fn": 13422,
+      "tn": 1446820,
+      "evaluated": 1466461,
+      "precision": 0.891,
+      "recall": 0.292,
+      "f1": 0.44,
+      "fpr": 0.0,
+      "iou": 0.282
      },
      "recent": {
-      "recall": 0.134,
-      "precision": 0.131,
-      "f1": 0.132
+      "tp": 10176,
+      "fp": 26349,
+      "fn": 8787,
+      "tn": 1421149,
+      "evaluated": 1466461,
+      "precision": 0.279,
+      "recall": 0.537,
+      "f1": 0.367,
+      "fpr": 0.018,
+      "iou": 0.225
      },
      "long": {
-      "recall": 0.285,
-      "precision": 0.376,
-      "f1": 0.324
+      "tp": 6586,
+      "fp": 2294,
+      "fn": 12377,
+      "tn": 1445204,
+      "evaluated": 1466461,
+      "precision": 0.742,
+      "recall": 0.347,
+      "f1": 0.473,
+      "fpr": 0.002,
+      "iou": 0.31
      },
      "pair": {
-      "recall": 0.636,
-      "precision": 0.077,
-      "f1": 0.137
+      "tp": 15034,
+      "fp": 73036,
+      "fn": 3929,
+      "tn": 1374462,
+      "evaluated": 1466461,
+      "precision": 0.171,
+      "recall": 0.793,
+      "f1": 0.281,
+      "fpr": 0.05,
+      "iou": 0.163
      },
      "old": {
-      "recall": 0.613,
-      "precision": 0.04,
-      "f1": 0.075
+      "tp": 13105,
+      "fp": 134486,
+      "fn": 5858,
+      "tn": 1313012,
+      "evaluated": 1466461,
+      "precision": 0.089,
+      "recall": 0.691,
+      "f1": 0.157,
+      "fpr": 0.093,
+      "iou": 0.085
      }
     },
     {
@@ -182,29 +496,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.452,
-      "precision": 0.815,
-      "f1": 0.581
+      "tp": 11632,
+      "fp": 698,
+      "fn": 7331,
+      "tn": 1446800,
+      "evaluated": 1466461,
+      "precision": 0.943,
+      "recall": 0.613,
+      "f1": 0.743,
+      "fpr": 0.0,
+      "iou": 0.592
      },
      "recent": {
-      "recall": 0.561,
-      "precision": 0.382,
-      "f1": 0.455
+      "tp": 15506,
+      "fp": 26400,
+      "fn": 3457,
+      "tn": 1421098,
+      "evaluated": 1466461,
+      "precision": 0.37,
+      "recall": 0.818,
+      "f1": 0.509,
+      "fpr": 0.018,
+      "iou": 0.342
      },
      "long": {
-      "recall": 0.662,
-      "precision": 0.581,
-      "f1": 0.619
+      "tp": 12443,
+      "fp": 2310,
+      "fn": 6520,
+      "tn": 1445188,
+      "evaluated": 1466461,
+      "precision": 0.843,
+      "recall": 0.656,
+      "f1": 0.738,
+      "fpr": 0.002,
+      "iou": 0.585
      },
      "pair": {
-      "recall": 0.935,
-      "precision": 0.109,
-      "f1": 0.195
+      "tp": 18171,
+      "fp": 72948,
+      "fn": 792,
+      "tn": 1374550,
+      "evaluated": 1466461,
+      "precision": 0.199,
+      "recall": 0.958,
+      "f1": 0.33,
+      "fpr": 0.05,
+      "iou": 0.198
      },
      "old": {
-      "recall": 0.912,
-      "precision": 0.059,
-      "f1": 0.11
+      "tp": 17573,
+      "fp": 134494,
+      "fn": 1390,
+      "tn": 1313004,
+      "evaluated": 1466461,
+      "precision": 0.116,
+      "recall": 0.927,
+      "f1": 0.205,
+      "fpr": 0.093,
+      "iou": 0.115
      }
     },
     {
@@ -212,29 +561,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.818,
-      "precision": 0.887,
-      "f1": 0.851
+      "tp": 14900,
+      "fp": 702,
+      "fn": 4063,
+      "tn": 1446796,
+      "evaluated": 1466461,
+      "precision": 0.955,
+      "recall": 0.786,
+      "f1": 0.862,
+      "fpr": 0.0,
+      "iou": 0.758
      },
      "recent": {
-      "recall": 0.909,
-      "precision": 0.5,
-      "f1": 0.645
+      "tp": 17983,
+      "fp": 26418,
+      "fn": 980,
+      "tn": 1421080,
+      "evaluated": 1466461,
+      "precision": 0.405,
+      "recall": 0.948,
+      "f1": 0.568,
+      "fpr": 0.018,
+      "iou": 0.396
      },
      "long": {
-      "recall": 0.886,
-      "precision": 0.649,
-      "f1": 0.749
+      "tp": 15271,
+      "fp": 2301,
+      "fn": 3692,
+      "tn": 1445197,
+      "evaluated": 1466461,
+      "precision": 0.869,
+      "recall": 0.805,
+      "f1": 0.836,
+      "fpr": 0.002,
+      "iou": 0.718
      },
      "pair": {
-      "recall": 0.99,
-      "precision": 0.115,
-      "f1": 0.205
+      "tp": 18698,
+      "fp": 72989,
+      "fn": 265,
+      "tn": 1374509,
+      "evaluated": 1466461,
+      "precision": 0.204,
+      "recall": 0.986,
+      "f1": 0.338,
+      "fpr": 0.05,
+      "iou": 0.203
      },
      "old": {
-      "recall": 0.965,
-      "precision": 0.062,
-      "f1": 0.116
+      "tp": 18502,
+      "fp": 134505,
+      "fn": 461,
+      "tn": 1312993,
+      "evaluated": 1466461,
+      "precision": 0.121,
+      "recall": 0.976,
+      "f1": 0.215,
+      "fpr": 0.093,
+      "iou": 0.121
      }
     },
     {
@@ -242,29 +626,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.976,
-      "precision": 0.963,
-      "f1": 0.969
+      "tp": 49134,
+      "fp": 842,
+      "fn": 2766,
+      "tn": 1396666,
+      "evaluated": 1449408,
+      "precision": 0.983,
+      "recall": 0.947,
+      "f1": 0.965,
+      "fpr": 0.001,
+      "iou": 0.932
      },
      "recent": {
-      "recall": 0.999,
-      "precision": 0.747,
-      "f1": 0.855
+      "tp": 51601,
+      "fp": 26672,
+      "fn": 299,
+      "tn": 1370836,
+      "evaluated": 1449408,
+      "precision": 0.659,
+      "recall": 0.994,
+      "f1": 0.793,
+      "fpr": 0.019,
+      "iou": 0.657
      },
      "long": {
-      "recall": 0.976,
-      "precision": 0.669,
-      "f1": 0.793
+      "tp": 49134,
+      "fp": 5008,
+      "fn": 2766,
+      "tn": 1392500,
+      "evaluated": 1449408,
+      "precision": 0.908,
+      "recall": 0.947,
+      "f1": 0.927,
+      "fpr": 0.004,
+      "iou": 0.863
      },
      "pair": {
-      "recall": 0.994,
-      "precision": 0.274,
-      "f1": 0.429
+      "tp": 51864,
+      "fp": 66407,
+      "fn": 36,
+      "tn": 1331101,
+      "evaluated": 1449408,
+      "precision": 0.439,
+      "recall": 0.999,
+      "f1": 0.61,
+      "fpr": 0.048,
+      "iou": 0.438
      },
      "old": {
-      "recall": 0.992,
-      "precision": 0.159,
-      "f1": 0.274
+      "tp": 51830,
+      "fp": 129287,
+      "fn": 70,
+      "tn": 1268221,
+      "evaluated": 1449408,
+      "precision": 0.286,
+      "recall": 0.999,
+      "f1": 0.445,
+      "fpr": 0.093,
+      "iou": 0.286
      }
     },
     {
@@ -272,29 +691,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.79,
-      "precision": 0.956,
-      "f1": 0.865
+      "tp": 41315,
+      "fp": 815,
+      "fn": 10585,
+      "tn": 1396693,
+      "evaluated": 1449408,
+      "precision": 0.981,
+      "recall": 0.796,
+      "f1": 0.879,
+      "fpr": 0.001,
+      "iou": 0.784
      },
      "recent": {
-      "recall": 0.906,
-      "precision": 0.729,
-      "f1": 0.808
+      "tp": 48946,
+      "fp": 26610,
+      "fn": 2954,
+      "tn": 1370898,
+      "evaluated": 1449408,
+      "precision": 0.648,
+      "recall": 0.943,
+      "f1": 0.768,
+      "fpr": 0.019,
+      "iou": 0.623
      },
      "long": {
-      "recall": 0.848,
-      "precision": 0.812,
-      "f1": 0.83
+      "tp": 42244,
+      "fp": 2965,
+      "fn": 9656,
+      "tn": 1394543,
+      "evaluated": 1449408,
+      "precision": 0.934,
+      "recall": 0.814,
+      "f1": 0.87,
+      "fpr": 0.002,
+      "iou": 0.77
      },
      "pair": {
-      "recall": 0.982,
-      "precision": 0.271,
-      "f1": 0.425
+      "tp": 51259,
+      "fp": 66429,
+      "fn": 641,
+      "tn": 1331079,
+      "evaluated": 1449408,
+      "precision": 0.436,
+      "recall": 0.988,
+      "f1": 0.605,
+      "fpr": 0.048,
+      "iou": 0.433
      },
      "old": {
-      "recall": 0.973,
-      "precision": 0.156,
-      "f1": 0.269
+      "tp": 50632,
+      "fp": 129269,
+      "fn": 1268,
+      "tn": 1268239,
+      "evaluated": 1449408,
+      "precision": 0.281,
+      "recall": 0.976,
+      "f1": 0.437,
+      "fpr": 0.092,
+      "iou": 0.279
      }
     },
     {
@@ -302,29 +756,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.46,
-      "precision": 0.927,
-      "f1": 0.615
+      "tp": 32287,
+      "fp": 781,
+      "fn": 19613,
+      "tn": 1396727,
+      "evaluated": 1449408,
+      "precision": 0.976,
+      "recall": 0.622,
+      "f1": 0.76,
+      "fpr": 0.001,
+      "iou": 0.613
      },
      "recent": {
-      "recall": 0.556,
-      "precision": 0.625,
-      "f1": 0.588
+      "tp": 42522,
+      "fp": 26536,
+      "fn": 9378,
+      "tn": 1370972,
+      "evaluated": 1449408,
+      "precision": 0.616,
+      "recall": 0.819,
+      "f1": 0.703,
+      "fpr": 0.019,
+      "iou": 0.542
      },
      "long": {
-      "recall": 0.679,
-      "precision": 0.782,
-      "f1": 0.727
+      "tp": 34785,
+      "fp": 2610,
+      "fn": 17115,
+      "tn": 1394898,
+      "evaluated": 1449408,
+      "precision": 0.93,
+      "recall": 0.67,
+      "f1": 0.779,
+      "fpr": 0.002,
+      "iou": 0.638
      },
      "pair": {
-      "recall": 0.932,
-      "precision": 0.261,
-      "f1": 0.408
+      "tp": 49340,
+      "fp": 66501,
+      "fn": 2560,
+      "tn": 1331007,
+      "evaluated": 1449408,
+      "precision": 0.426,
+      "recall": 0.951,
+      "f1": 0.588,
+      "fpr": 0.048,
+      "iou": 0.417
      },
      "old": {
-      "recall": 0.915,
-      "precision": 0.148,
-      "f1": 0.255
+      "tp": 47936,
+      "fp": 129258,
+      "fn": 3964,
+      "tn": 1268250,
+      "evaluated": 1449408,
+      "precision": 0.271,
+      "recall": 0.924,
+      "f1": 0.418,
+      "fpr": 0.092,
+      "iou": 0.265
      }
     },
     {
@@ -332,29 +821,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.08,
-      "precision": 0.692,
-      "f1": 0.144
+      "tp": 15486,
+      "fp": 728,
+      "fn": 36414,
+      "tn": 1396780,
+      "evaluated": 1449408,
+      "precision": 0.955,
+      "recall": 0.298,
+      "f1": 0.455,
+      "fpr": 0.001,
+      "iou": 0.294
      },
      "recent": {
-      "recall": 0.126,
-      "precision": 0.278,
-      "f1": 0.174
+      "tp": 28135,
+      "fp": 26387,
+      "fn": 23765,
+      "tn": 1371121,
+      "evaluated": 1449408,
+      "precision": 0.516,
+      "recall": 0.542,
+      "f1": 0.529,
+      "fpr": 0.019,
+      "iou": 0.359
      },
      "long": {
-      "recall": 0.313,
-      "precision": 0.641,
-      "f1": 0.42
+      "tp": 19408,
+      "fp": 2331,
+      "fn": 32492,
+      "tn": 1395177,
+      "evaluated": 1449408,
+      "precision": 0.893,
+      "recall": 0.374,
+      "f1": 0.527,
+      "fpr": 0.002,
+      "iou": 0.358
      },
      "pair": {
-      "recall": 0.62,
-      "precision": 0.19,
-      "f1": 0.291
+      "tp": 41171,
+      "fp": 66852,
+      "fn": 10729,
+      "tn": 1330656,
+      "evaluated": 1449408,
+      "precision": 0.381,
+      "recall": 0.793,
+      "f1": 0.515,
+      "fpr": 0.048,
+      "iou": 0.347
      },
      "old": {
-      "recall": 0.605,
-      "precision": 0.103,
-      "f1": 0.176
+      "tp": 36201,
+      "fp": 129380,
+      "fn": 15699,
+      "tn": 1268128,
+      "evaluated": 1449408,
+      "precision": 0.219,
+      "recall": 0.698,
+      "f1": 0.333,
+      "fpr": 0.093,
+      "iou": 0.2
      }
     },
     {
@@ -362,29 +886,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.097,
-      "precision": 0.732,
-      "f1": 0.171
+      "tp": 15020,
+      "fp": 696,
+      "fn": 36880,
+      "tn": 1396812,
+      "evaluated": 1449408,
+      "precision": 0.956,
+      "recall": 0.289,
+      "f1": 0.444,
+      "fpr": 0.0,
+      "iou": 0.286
      },
      "recent": {
-      "recall": 0.161,
-      "precision": 0.33,
-      "f1": 0.216
+      "tp": 27553,
+      "fp": 25975,
+      "fn": 24347,
+      "tn": 1371533,
+      "evaluated": 1449408,
+      "precision": 0.515,
+      "recall": 0.531,
+      "f1": 0.523,
+      "fpr": 0.019,
+      "iou": 0.354
      },
      "long": {
-      "recall": 0.295,
-      "precision": 0.635,
-      "f1": 0.403
+      "tp": 18150,
+      "fp": 2315,
+      "fn": 33750,
+      "tn": 1395193,
+      "evaluated": 1449408,
+      "precision": 0.887,
+      "recall": 0.35,
+      "f1": 0.502,
+      "fpr": 0.002,
+      "iou": 0.335
      },
      "pair": {
-      "recall": 0.64,
-      "precision": 0.197,
-      "f1": 0.301
+      "tp": 40333,
+      "fp": 66551,
+      "fn": 11567,
+      "tn": 1330957,
+      "evaluated": 1449408,
+      "precision": 0.377,
+      "recall": 0.777,
+      "f1": 0.508,
+      "fpr": 0.048,
+      "iou": 0.341
      },
      "old": {
-      "recall": 0.613,
-      "precision": 0.104,
-      "f1": 0.177
+      "tp": 35413,
+      "fp": 129949,
+      "fn": 16487,
+      "tn": 1267559,
+      "evaluated": 1449408,
+      "precision": 0.214,
+      "recall": 0.682,
+      "f1": 0.326,
+      "fpr": 0.093,
+      "iou": 0.195
      }
     },
     {
@@ -392,29 +951,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.455,
-      "precision": 0.924,
-      "f1": 0.61
+      "tp": 31892,
+      "fp": 737,
+      "fn": 20008,
+      "tn": 1396771,
+      "evaluated": 1449408,
+      "precision": 0.977,
+      "recall": 0.614,
+      "f1": 0.755,
+      "fpr": 0.001,
+      "iou": 0.606
      },
      "recent": {
-      "recall": 0.588,
-      "precision": 0.64,
-      "f1": 0.613
+      "tp": 42559,
+      "fp": 26050,
+      "fn": 9341,
+      "tn": 1371458,
+      "evaluated": 1449408,
+      "precision": 0.62,
+      "recall": 0.82,
+      "f1": 0.706,
+      "fpr": 0.019,
+      "iou": 0.546
      },
      "long": {
-      "recall": 0.665,
-      "precision": 0.8,
-      "f1": 0.726
+      "tp": 34204,
+      "fp": 2416,
+      "fn": 17696,
+      "tn": 1395092,
+      "evaluated": 1449408,
+      "precision": 0.934,
+      "recall": 0.659,
+      "f1": 0.773,
+      "fpr": 0.002,
+      "iou": 0.63
      },
      "pair": {
-      "recall": 0.938,
-      "precision": 0.266,
-      "f1": 0.414
+      "tp": 49557,
+      "fp": 66079,
+      "fn": 2343,
+      "tn": 1331429,
+      "evaluated": 1449408,
+      "precision": 0.429,
+      "recall": 0.955,
+      "f1": 0.592,
+      "fpr": 0.047,
+      "iou": 0.42
      },
      "old": {
-      "recall": 0.915,
-      "precision": 0.147,
-      "f1": 0.254
+      "tp": 47728,
+      "fp": 130026,
+      "fn": 4172,
+      "tn": 1267482,
+      "evaluated": 1449408,
+      "precision": 0.269,
+      "recall": 0.92,
+      "f1": 0.416,
+      "fpr": 0.093,
+      "iou": 0.262
      }
     },
     {
@@ -422,29 +1016,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.819,
-      "precision": 0.954,
-      "f1": 0.881
+      "tp": 41017,
+      "fp": 757,
+      "fn": 10883,
+      "tn": 1396751,
+      "evaluated": 1449408,
+      "precision": 0.982,
+      "recall": 0.79,
+      "f1": 0.876,
+      "fpr": 0.001,
+      "iou": 0.779
      },
      "recent": {
-      "recall": 0.917,
-      "precision": 0.734,
-      "f1": 0.815
+      "tp": 49001,
+      "fp": 26084,
+      "fn": 2899,
+      "tn": 1371424,
+      "evaluated": 1449408,
+      "precision": 0.653,
+      "recall": 0.944,
+      "f1": 0.772,
+      "fpr": 0.019,
+      "iou": 0.628
      },
      "long": {
-      "recall": 0.878,
-      "precision": 0.842,
-      "f1": 0.86
+      "tp": 42037,
+      "fp": 2518,
+      "fn": 9863,
+      "tn": 1394990,
+      "evaluated": 1449408,
+      "precision": 0.943,
+      "recall": 0.81,
+      "f1": 0.872,
+      "fpr": 0.002,
+      "iou": 0.772
      },
      "pair": {
-      "recall": 0.982,
-      "precision": 0.275,
-      "f1": 0.43
+      "tp": 51198,
+      "fp": 66043,
+      "fn": 702,
+      "tn": 1331465,
+      "evaluated": 1449408,
+      "precision": 0.437,
+      "recall": 0.986,
+      "f1": 0.605,
+      "fpr": 0.047,
+      "iou": 0.434
      },
      "old": {
-      "recall": 0.974,
-      "precision": 0.155,
-      "f1": 0.268
+      "tp": 50379,
+      "fp": 130024,
+      "fn": 1521,
+      "tn": 1267484,
+      "evaluated": 1449408,
+      "precision": 0.279,
+      "recall": 0.971,
+      "f1": 0.434,
+      "fpr": 0.093,
+      "iou": 0.277
      }
     }
    ]
@@ -452,19 +1081,43 @@
   "changing": {
    "what": "Places that are themselves changing from pass to pass (the long baseline flags more than that with nothing put in)",
    "places": [
+    "Wildfire Range 47, Forrest, Mississippi",
+    "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
+    "Prescribed Fire Strawberry RX, Wasatch, Utah",
+    "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+    "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+    "Forest fires in Australia",
+    "Forest fires in Benin",
+    "Forest fires in Benin, Niger, Burkina Faso",
+    "Forest fires in Benin, Burkina Faso",
+    "Forest fires in Australia",
+    "Forest fires in Botswana",
+    "Forest fires in Australia",
+    "Forest fires in Benin, Burkina Faso",
+    "Forest fires in Australia",
+    "Forest fires in Brazil",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in Australia",
+    "Forest fires in Benin",
+    "Forest fires in South Africa",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Australia",
+    "Forest fires in Benin",
     "Grand Ethiopian Renaissance Dam reservoir",
     "Sermeq Kujalleq (Jakobshavn)",
     "Okavango Delta",
-    "Sacramento Valley rice",
-    "Rice fields of Bardhaman"
+    "Perito Moreno Glacier",
+    "Sacramento Valley rice"
    ],
-   "passes": 58,
+   "passes": 112,
    "flaggedWithNothingPutIn": {
-    "new": 0.0129,
-    "recent": 0.043,
-    "long": 0.0374,
-    "pair": 0.0988,
-    "old": 0.1086
+    "new": 0.0421,
+    "recent": 0.0869,
+    "long": 0.0665,
+    "pair": 0.0916,
+    "old": 0.1592
    },
    "rows": [
     {
@@ -472,29 +1125,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.779,
-      "precision": 0.243,
-      "f1": 0.371
+      "tp": 9779,
+      "fp": 36586,
+      "fn": 1687,
+      "tn": 1984335,
+      "evaluated": 2032387,
+      "precision": 0.211,
+      "recall": 0.853,
+      "f1": 0.338,
+      "fpr": 0.018,
+      "iou": 0.204
      },
      "recent": {
-      "recall": 0.987,
-      "precision": 0.116,
-      "f1": 0.208
+      "tp": 10982,
+      "fp": 89422,
+      "fn": 484,
+      "tn": 1931499,
+      "evaluated": 2032387,
+      "precision": 0.109,
+      "recall": 0.958,
+      "f1": 0.196,
+      "fpr": 0.044,
+      "iou": 0.109
      },
      "long": {
-      "recall": 0.785,
-      "precision": 0.073,
-      "f1": 0.133
+      "tp": 10026,
+      "fp": 96151,
+      "fn": 1440,
+      "tn": 1924770,
+      "evaluated": 2032387,
+      "precision": 0.094,
+      "recall": 0.874,
+      "f1": 0.17,
+      "fpr": 0.048,
+      "iou": 0.093
      },
      "pair": {
-      "recall": 0.997,
-      "precision": 0.05,
-      "f1": 0.096
+      "tp": 11269,
+      "fp": 189446,
+      "fn": 197,
+      "tn": 1831475,
+      "evaluated": 2032387,
+      "precision": 0.056,
+      "recall": 0.983,
+      "f1": 0.106,
+      "fpr": 0.094,
+      "iou": 0.056
      },
      "old": {
-      "recall": 0.994,
-      "precision": 0.044,
-      "f1": 0.085
+      "tp": 11260,
+      "fp": 236016,
+      "fn": 206,
+      "tn": 1784905,
+      "evaluated": 2032387,
+      "precision": 0.046,
+      "recall": 0.982,
+      "f1": 0.087,
+      "fpr": 0.117,
+      "iou": 0.045
      }
     },
     {
@@ -502,29 +1190,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.339,
-      "precision": 0.123,
-      "f1": 0.181
+      "tp": 5921,
+      "fp": 36529,
+      "fn": 5545,
+      "tn": 1984392,
+      "evaluated": 2032387,
+      "precision": 0.139,
+      "recall": 0.516,
+      "f1": 0.22,
+      "fpr": 0.018,
+      "iou": 0.123
      },
      "recent": {
-      "recall": 0.654,
-      "precision": 0.08,
-      "f1": 0.143
+      "tp": 8466,
+      "fp": 89394,
+      "fn": 3000,
+      "tn": 1931527,
+      "evaluated": 2032387,
+      "precision": 0.087,
+      "recall": 0.738,
+      "f1": 0.155,
+      "fpr": 0.044,
+      "iou": 0.084
      },
      "long": {
-      "recall": 0.447,
-      "precision": 0.043,
-      "f1": 0.079
+      "tp": 6719,
+      "fp": 95593,
+      "fn": 4747,
+      "tn": 1925328,
+      "evaluated": 2032387,
+      "precision": 0.066,
+      "recall": 0.586,
+      "f1": 0.118,
+      "fpr": 0.047,
+      "iou": 0.063
      },
      "pair": {
-      "recall": 0.939,
-      "precision": 0.048,
-      "f1": 0.091
+      "tp": 10929,
+      "fp": 189482,
+      "fn": 537,
+      "tn": 1831439,
+      "evaluated": 2032387,
+      "precision": 0.055,
+      "recall": 0.953,
+      "f1": 0.103,
+      "fpr": 0.094,
+      "iou": 0.054
      },
      "old": {
-      "recall": 0.91,
-      "precision": 0.041,
-      "f1": 0.078
+      "tp": 10758,
+      "fp": 236019,
+      "fn": 708,
+      "tn": 1784902,
+      "evaluated": 2032387,
+      "precision": 0.044,
+      "recall": 0.938,
+      "f1": 0.083,
+      "fpr": 0.117,
+      "iou": 0.043
      }
     },
     {
@@ -532,29 +1255,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.153,
-      "precision": 0.06,
-      "f1": 0.086
+      "tp": 4206,
+      "fp": 36417,
+      "fn": 7260,
+      "tn": 1984504,
+      "evaluated": 2032387,
+      "precision": 0.104,
+      "recall": 0.367,
+      "f1": 0.161,
+      "fpr": 0.018,
+      "iou": 0.088
      },
      "recent": {
-      "recall": 0.357,
-      "precision": 0.045,
-      "f1": 0.081
+      "tp": 6291,
+      "fp": 89365,
+      "fn": 5175,
+      "tn": 1931556,
+      "evaluated": 2032387,
+      "precision": 0.066,
+      "recall": 0.549,
+      "f1": 0.117,
+      "fpr": 0.044,
+      "iou": 0.062
      },
      "long": {
-      "recall": 0.244,
-      "precision": 0.024,
-      "f1": 0.044
+      "tp": 4854,
+      "fp": 95131,
+      "fn": 6612,
+      "tn": 1925790,
+      "evaluated": 2032387,
+      "precision": 0.049,
+      "recall": 0.423,
+      "f1": 0.087,
+      "fpr": 0.047,
+      "iou": 0.046
      },
      "pair": {
-      "recall": 0.84,
-      "precision": 0.043,
-      "f1": 0.082
+      "tp": 10163,
+      "fp": 189499,
+      "fn": 1303,
+      "tn": 1831422,
+      "evaluated": 2032387,
+      "precision": 0.051,
+      "recall": 0.886,
+      "f1": 0.096,
+      "fpr": 0.094,
+      "iou": 0.051
      },
      "old": {
-      "recall": 0.702,
-      "precision": 0.032,
-      "f1": 0.061
+      "tp": 9143,
+      "fp": 236002,
+      "fn": 2323,
+      "tn": 1784919,
+      "evaluated": 2032387,
+      "precision": 0.037,
+      "recall": 0.797,
+      "f1": 0.071,
+      "fpr": 0.117,
+      "iou": 0.037
      }
     },
     {
@@ -562,29 +1320,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.042,
-      "precision": 0.017,
-      "f1": 0.025
+      "tp": 2313,
+      "fp": 36327,
+      "fn": 9153,
+      "tn": 1984594,
+      "evaluated": 2032387,
+      "precision": 0.06,
+      "recall": 0.202,
+      "f1": 0.092,
+      "fpr": 0.018,
+      "iou": 0.048
      },
      "recent": {
-      "recall": 0.099,
-      "precision": 0.013,
-      "f1": 0.023
+      "tp": 3560,
+      "fp": 89372,
+      "fn": 7906,
+      "tn": 1931549,
+      "evaluated": 2032387,
+      "precision": 0.038,
+      "recall": 0.31,
+      "f1": 0.068,
+      "fpr": 0.044,
+      "iou": 0.035
      },
      "long": {
-      "recall": 0.102,
-      "precision": 0.01,
-      "f1": 0.019
+      "tp": 2719,
+      "fp": 94917,
+      "fn": 8747,
+      "tn": 1926004,
+      "evaluated": 2032387,
+      "precision": 0.028,
+      "recall": 0.237,
+      "f1": 0.05,
+      "fpr": 0.047,
+      "iou": 0.026
      },
      "pair": {
-      "recall": 0.47,
-      "precision": 0.024,
-      "f1": 0.046
+      "tp": 6585,
+      "fp": 189791,
+      "fn": 4881,
+      "tn": 1831130,
+      "evaluated": 2032387,
+      "precision": 0.034,
+      "recall": 0.574,
+      "f1": 0.063,
+      "fpr": 0.094,
+      "iou": 0.033
      },
      "old": {
-      "recall": 0.254,
-      "precision": 0.012,
-      "f1": 0.022
+      "tp": 5286,
+      "fp": 236013,
+      "fn": 6180,
+      "tn": 1784908,
+      "evaluated": 2032387,
+      "precision": 0.022,
+      "recall": 0.461,
+      "f1": 0.042,
+      "fpr": 0.117,
+      "iou": 0.021
      }
     },
     {
@@ -592,29 +1385,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.048,
-      "precision": 0.02,
-      "f1": 0.028
+      "tp": 2517,
+      "fp": 36264,
+      "fn": 8949,
+      "tn": 1984657,
+      "evaluated": 2032387,
+      "precision": 0.065,
+      "recall": 0.22,
+      "f1": 0.1,
+      "fpr": 0.018,
+      "iou": 0.053
      },
      "recent": {
-      "recall": 0.094,
-      "precision": 0.012,
-      "f1": 0.022
+      "tp": 3666,
+      "fp": 89940,
+      "fn": 7800,
+      "tn": 1930981,
+      "evaluated": 2032387,
+      "precision": 0.039,
+      "recall": 0.32,
+      "f1": 0.07,
+      "fpr": 0.045,
+      "iou": 0.036
      },
      "long": {
-      "recall": 0.111,
-      "precision": 0.011,
-      "f1": 0.02
+      "tp": 3003,
+      "fp": 94562,
+      "fn": 8463,
+      "tn": 1926359,
+      "evaluated": 2032387,
+      "precision": 0.031,
+      "recall": 0.262,
+      "f1": 0.055,
+      "fpr": 0.047,
+      "iou": 0.028
      },
      "pair": {
-      "recall": 0.492,
-      "precision": 0.026,
-      "f1": 0.049
+      "tp": 6753,
+      "fp": 189423,
+      "fn": 4713,
+      "tn": 1831498,
+      "evaluated": 2032387,
+      "precision": 0.034,
+      "recall": 0.589,
+      "f1": 0.065,
+      "fpr": 0.094,
+      "iou": 0.034
      },
      "old": {
-      "recall": 0.288,
-      "precision": 0.013,
-      "f1": 0.025
+      "tp": 5321,
+      "fp": 236103,
+      "fn": 6145,
+      "tn": 1784818,
+      "evaluated": 2032387,
+      "precision": 0.022,
+      "recall": 0.464,
+      "f1": 0.042,
+      "fpr": 0.117,
+      "iou": 0.021
      }
     },
     {
@@ -622,29 +1450,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.248,
-      "precision": 0.095,
-      "f1": 0.137
+      "tp": 4701,
+      "fp": 36145,
+      "fn": 6765,
+      "tn": 1984776,
+      "evaluated": 2032387,
+      "precision": 0.115,
+      "recall": 0.41,
+      "f1": 0.18,
+      "fpr": 0.018,
+      "iou": 0.099
      },
      "recent": {
-      "recall": 0.416,
-      "precision": 0.052,
-      "f1": 0.093
+      "tp": 6547,
+      "fp": 89973,
+      "fn": 4919,
+      "tn": 1930948,
+      "evaluated": 2032387,
+      "precision": 0.068,
+      "recall": 0.571,
+      "f1": 0.121,
+      "fpr": 0.045,
+      "iou": 0.065
      },
      "long": {
-      "recall": 0.349,
-      "precision": 0.035,
-      "f1": 0.063
+      "tp": 5491,
+      "fp": 93783,
+      "fn": 5975,
+      "tn": 1927138,
+      "evaluated": 2032387,
+      "precision": 0.055,
+      "recall": 0.479,
+      "f1": 0.099,
+      "fpr": 0.046,
+      "iou": 0.052
      },
      "pair": {
-      "recall": 0.863,
-      "precision": 0.044,
-      "f1": 0.084
+      "tp": 10128,
+      "fp": 189124,
+      "fn": 1338,
+      "tn": 1831797,
+      "evaluated": 2032387,
+      "precision": 0.051,
+      "recall": 0.883,
+      "f1": 0.096,
+      "fpr": 0.094,
+      "iou": 0.05
      },
      "old": {
-      "recall": 0.731,
-      "precision": 0.033,
-      "f1": 0.063
+      "tp": 9179,
+      "fp": 236112,
+      "fn": 2287,
+      "tn": 1784809,
+      "evaluated": 2032387,
+      "precision": 0.037,
+      "recall": 0.801,
+      "f1": 0.071,
+      "fpr": 0.117,
+      "iou": 0.037
      }
     },
     {
@@ -652,29 +1515,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.471,
-      "precision": 0.167,
-      "f1": 0.246
+      "tp": 6757,
+      "fp": 36128,
+      "fn": 4709,
+      "tn": 1984793,
+      "evaluated": 2032387,
+      "precision": 0.158,
+      "recall": 0.589,
+      "f1": 0.249,
+      "fpr": 0.018,
+      "iou": 0.142
      },
      "recent": {
-      "recall": 0.672,
-      "precision": 0.082,
-      "f1": 0.146
+      "tp": 8464,
+      "fp": 90007,
+      "fn": 3002,
+      "tn": 1930914,
+      "evaluated": 2032387,
+      "precision": 0.086,
+      "recall": 0.738,
+      "f1": 0.154,
+      "fpr": 0.045,
+      "iou": 0.083
      },
      "long": {
-      "recall": 0.594,
-      "precision": 0.059,
-      "f1": 0.107
+      "tp": 7756,
+      "fp": 91927,
+      "fn": 3710,
+      "tn": 1928994,
+      "evaluated": 2032387,
+      "precision": 0.078,
+      "recall": 0.676,
+      "f1": 0.14,
+      "fpr": 0.045,
+      "iou": 0.075
      },
      "pair": {
-      "recall": 0.94,
-      "precision": 0.048,
-      "f1": 0.091
+      "tp": 10917,
+      "fp": 188999,
+      "fn": 549,
+      "tn": 1831922,
+      "evaluated": 2032387,
+      "precision": 0.055,
+      "recall": 0.952,
+      "f1": 0.103,
+      "fpr": 0.094,
+      "iou": 0.054
      },
      "old": {
-      "recall": 0.922,
-      "precision": 0.041,
-      "f1": 0.079
+      "tp": 10748,
+      "fp": 236116,
+      "fn": 718,
+      "tn": 1784805,
+      "evaluated": 2032387,
+      "precision": 0.044,
+      "recall": 0.937,
+      "f1": 0.083,
+      "fpr": 0.117,
+      "iou": 0.043
      }
     },
     {
@@ -682,29 +1580,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.801,
-      "precision": 0.466,
-      "f1": 0.589
+      "tp": 26354,
+      "fp": 35529,
+      "fn": 4396,
+      "tn": 1902084,
+      "evaluated": 1968363,
+      "precision": 0.426,
+      "recall": 0.857,
+      "f1": 0.569,
+      "fpr": 0.018,
+      "iou": 0.398
      },
      "recent": {
-      "recall": 0.986,
-      "precision": 0.271,
-      "f1": 0.425
+      "tp": 29471,
+      "fp": 85939,
+      "fn": 1279,
+      "tn": 1851674,
+      "evaluated": 1968363,
+      "precision": 0.255,
+      "recall": 0.958,
+      "f1": 0.403,
+      "fpr": 0.044,
+      "iou": 0.253
      },
      "long": {
-      "recall": 0.805,
-      "precision": 0.194,
-      "f1": 0.313
+      "tp": 27072,
+      "fp": 95004,
+      "fn": 3678,
+      "tn": 1842609,
+      "evaluated": 1968363,
+      "precision": 0.222,
+      "recall": 0.88,
+      "f1": 0.354,
+      "fpr": 0.049,
+      "iou": 0.215
      },
      "pair": {
-      "recall": 0.996,
-      "precision": 0.138,
-      "f1": 0.242
+      "tp": 30391,
+      "fp": 175326,
+      "fn": 359,
+      "tn": 1762287,
+      "evaluated": 1968363,
+      "precision": 0.148,
+      "recall": 0.988,
+      "f1": 0.257,
+      "fpr": 0.09,
+      "iou": 0.147
      },
      "old": {
-      "recall": 0.995,
-      "precision": 0.117,
-      "f1": 0.21
+      "tp": 30381,
+      "fp": 226778,
+      "fn": 369,
+      "tn": 1710835,
+      "evaluated": 1968363,
+      "precision": 0.118,
+      "recall": 0.988,
+      "f1": 0.211,
+      "fpr": 0.117,
+      "iou": 0.118
      }
     },
     {
@@ -712,29 +1645,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.333,
-      "precision": 0.27,
-      "f1": 0.298
+      "tp": 16120,
+      "fp": 35484,
+      "fn": 14630,
+      "tn": 1902129,
+      "evaluated": 1968363,
+      "precision": 0.312,
+      "recall": 0.524,
+      "f1": 0.391,
+      "fpr": 0.018,
+      "iou": 0.243
      },
      "recent": {
-      "recall": 0.662,
-      "precision": 0.2,
-      "f1": 0.307
+      "tp": 22793,
+      "fp": 85877,
+      "fn": 7957,
+      "tn": 1851736,
+      "evaluated": 1968363,
+      "precision": 0.21,
+      "recall": 0.741,
+      "f1": 0.327,
+      "fpr": 0.044,
+      "iou": 0.195
      },
      "long": {
-      "recall": 0.446,
-      "precision": 0.122,
-      "f1": 0.191
+      "tp": 18549,
+      "fp": 93466,
+      "fn": 12201,
+      "tn": 1844147,
+      "evaluated": 1968363,
+      "precision": 0.166,
+      "recall": 0.603,
+      "f1": 0.26,
+      "fpr": 0.048,
+      "iou": 0.149
      },
      "pair": {
-      "recall": 0.934,
-      "precision": 0.13,
-      "f1": 0.228
+      "tp": 29501,
+      "fp": 175361,
+      "fn": 1249,
+      "tn": 1762252,
+      "evaluated": 1968363,
+      "precision": 0.144,
+      "recall": 0.959,
+      "f1": 0.25,
+      "fpr": 0.091,
+      "iou": 0.143
      },
      "old": {
-      "recall": 0.911,
-      "precision": 0.109,
-      "f1": 0.194
+      "tp": 29214,
+      "fp": 226768,
+      "fn": 1536,
+      "tn": 1710845,
+      "evaluated": 1968363,
+      "precision": 0.114,
+      "recall": 0.95,
+      "f1": 0.204,
+      "fpr": 0.117,
+      "iou": 0.113
      }
     },
     {
@@ -742,29 +1710,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.154,
-      "precision": 0.147,
-      "f1": 0.15
+      "tp": 11417,
+      "fp": 35297,
+      "fn": 19333,
+      "tn": 1902316,
+      "evaluated": 1968363,
+      "precision": 0.244,
+      "recall": 0.371,
+      "f1": 0.295,
+      "fpr": 0.018,
+      "iou": 0.173
      },
      "recent": {
-      "recall": 0.379,
-      "precision": 0.125,
-      "f1": 0.188
+      "tp": 17565,
+      "fp": 85826,
+      "fn": 13185,
+      "tn": 1851787,
+      "evaluated": 1968363,
+      "precision": 0.17,
+      "recall": 0.571,
+      "f1": 0.262,
+      "fpr": 0.044,
+      "iou": 0.151
      },
      "long": {
-      "recall": 0.256,
-      "precision": 0.074,
-      "f1": 0.115
+      "tp": 13296,
+      "fp": 92648,
+      "fn": 17454,
+      "tn": 1844965,
+      "evaluated": 1968363,
+      "precision": 0.126,
+      "recall": 0.432,
+      "f1": 0.195,
+      "fpr": 0.048,
+      "iou": 0.108
      },
      "pair": {
-      "recall": 0.847,
-      "precision": 0.119,
-      "f1": 0.209
+      "tp": 27290,
+      "fp": 175548,
+      "fn": 3460,
+      "tn": 1762065,
+      "evaluated": 1968363,
+      "precision": 0.135,
+      "recall": 0.887,
+      "f1": 0.234,
+      "fpr": 0.091,
+      "iou": 0.132
      },
      "old": {
-      "recall": 0.712,
-      "precision": 0.087,
-      "f1": 0.155
+      "tp": 24794,
+      "fp": 226746,
+      "fn": 5956,
+      "tn": 1710867,
+      "evaluated": 1968363,
+      "precision": 0.099,
+      "recall": 0.806,
+      "f1": 0.176,
+      "fpr": 0.117,
+      "iou": 0.096
      }
     },
     {
@@ -772,29 +1775,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.043,
-      "precision": 0.047,
-      "f1": 0.045
+      "tp": 6242,
+      "fp": 34797,
+      "fn": 24508,
+      "tn": 1902816,
+      "evaluated": 1968363,
+      "precision": 0.152,
+      "recall": 0.203,
+      "f1": 0.174,
+      "fpr": 0.018,
+      "iou": 0.095
      },
      "recent": {
-      "recall": 0.105,
-      "precision": 0.038,
-      "f1": 0.056
+      "tp": 10068,
+      "fp": 85825,
+      "fn": 20682,
+      "tn": 1851788,
+      "evaluated": 1968363,
+      "precision": 0.105,
+      "recall": 0.327,
+      "f1": 0.159,
+      "fpr": 0.044,
+      "iou": 0.086
      },
      "long": {
-      "recall": 0.105,
-      "precision": 0.032,
-      "f1": 0.049
+      "tp": 7299,
+      "fp": 91856,
+      "fn": 23451,
+      "tn": 1845757,
+      "evaluated": 1968363,
+      "precision": 0.074,
+      "recall": 0.237,
+      "f1": 0.112,
+      "fpr": 0.047,
+      "iou": 0.06
      },
      "pair": {
-      "recall": 0.463,
-      "precision": 0.069,
-      "f1": 0.12
+      "tp": 18016,
+      "fp": 176166,
+      "fn": 12734,
+      "tn": 1761447,
+      "evaluated": 1968363,
+      "precision": 0.093,
+      "recall": 0.586,
+      "f1": 0.16,
+      "fpr": 0.091,
+      "iou": 0.087
      },
      "old": {
-      "recall": 0.266,
-      "precision": 0.034,
-      "f1": 0.061
+      "tp": 14249,
+      "fp": 226852,
+      "fn": 16501,
+      "tn": 1710761,
+      "evaluated": 1968363,
+      "precision": 0.059,
+      "recall": 0.463,
+      "f1": 0.105,
+      "fpr": 0.117,
+      "iou": 0.055
      }
     },
     {
@@ -802,29 +1840,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.058,
-      "precision": 0.063,
-      "f1": 0.06
+      "tp": 6775,
+      "fp": 35186,
+      "fn": 23975,
+      "tn": 1902427,
+      "evaluated": 1968363,
+      "precision": 0.161,
+      "recall": 0.22,
+      "f1": 0.186,
+      "fpr": 0.018,
+      "iou": 0.103
      },
      "recent": {
-      "recall": 0.119,
-      "precision": 0.043,
-      "f1": 0.064
+      "tp": 10205,
+      "fp": 87313,
+      "fn": 20545,
+      "tn": 1850300,
+      "evaluated": 1968363,
+      "precision": 0.105,
+      "recall": 0.332,
+      "f1": 0.159,
+      "fpr": 0.045,
+      "iou": 0.086
      },
      "long": {
-      "recall": 0.112,
-      "precision": 0.035,
-      "f1": 0.053
+      "tp": 8210,
+      "fp": 92308,
+      "fn": 22540,
+      "tn": 1845305,
+      "evaluated": 1968363,
+      "precision": 0.082,
+      "recall": 0.267,
+      "f1": 0.125,
+      "fpr": 0.048,
+      "iou": 0.067
      },
      "pair": {
-      "recall": 0.455,
-      "precision": 0.068,
-      "f1": 0.118
+      "tp": 17686,
+      "fp": 174889,
+      "fn": 13064,
+      "tn": 1762724,
+      "evaluated": 1968363,
+      "precision": 0.092,
+      "recall": 0.575,
+      "f1": 0.158,
+      "fpr": 0.09,
+      "iou": 0.086
      },
      "old": {
-      "recall": 0.268,
-      "precision": 0.035,
-      "f1": 0.061
+      "tp": 14165,
+      "fp": 227075,
+      "fn": 16585,
+      "tn": 1710538,
+      "evaluated": 1968363,
+      "precision": 0.059,
+      "recall": 0.461,
+      "f1": 0.104,
+      "fpr": 0.117,
+      "iou": 0.055
      }
     },
     {
@@ -832,29 +1905,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.242,
-      "precision": 0.222,
-      "f1": 0.231
+      "tp": 12646,
+      "fp": 35345,
+      "fn": 18104,
+      "tn": 1902268,
+      "evaluated": 1968363,
+      "precision": 0.264,
+      "recall": 0.411,
+      "f1": 0.321,
+      "fpr": 0.018,
+      "iou": 0.191
      },
      "recent": {
-      "recall": 0.408,
-      "precision": 0.134,
-      "f1": 0.202
+      "tp": 17505,
+      "fp": 87370,
+      "fn": 13245,
+      "tn": 1850243,
+      "evaluated": 1968363,
+      "precision": 0.167,
+      "recall": 0.569,
+      "f1": 0.258,
+      "fpr": 0.045,
+      "iou": 0.148
      },
      "long": {
-      "recall": 0.345,
-      "precision": 0.101,
-      "f1": 0.156
+      "tp": 15097,
+      "fp": 92316,
+      "fn": 15653,
+      "tn": 1845297,
+      "evaluated": 1968363,
+      "precision": 0.141,
+      "recall": 0.491,
+      "f1": 0.219,
+      "fpr": 0.048,
+      "iou": 0.123
      },
      "pair": {
-      "recall": 0.851,
-      "precision": 0.12,
-      "f1": 0.211
+      "tp": 27195,
+      "fp": 174112,
+      "fn": 3555,
+      "tn": 1763501,
+      "evaluated": 1968363,
+      "precision": 0.135,
+      "recall": 0.884,
+      "f1": 0.234,
+      "fpr": 0.09,
+      "iou": 0.133
      },
      "old": {
-      "recall": 0.721,
-      "precision": 0.088,
-      "f1": 0.157
+      "tp": 24826,
+      "fp": 227045,
+      "fn": 5924,
+      "tn": 1710568,
+      "evaluated": 1968363,
+      "precision": 0.099,
+      "recall": 0.807,
+      "f1": 0.176,
+      "fpr": 0.117,
+      "iou": 0.096
      }
     },
     {
@@ -862,29 +1970,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.464,
-      "precision": 0.355,
-      "f1": 0.402
+      "tp": 18575,
+      "fp": 35351,
+      "fn": 12175,
+      "tn": 1902262,
+      "evaluated": 1968363,
+      "precision": 0.344,
+      "recall": 0.604,
+      "f1": 0.439,
+      "fpr": 0.018,
+      "iou": 0.281
      },
      "recent": {
-      "recall": 0.669,
-      "precision": 0.203,
-      "f1": 0.311
+      "tp": 22858,
+      "fp": 87418,
+      "fn": 7892,
+      "tn": 1850195,
+      "evaluated": 1968363,
+      "precision": 0.207,
+      "recall": 0.743,
+      "f1": 0.324,
+      "fpr": 0.045,
+      "iou": 0.193
      },
      "long": {
-      "recall": 0.59,
-      "precision": 0.163,
-      "f1": 0.255
+      "tp": 21311,
+      "fp": 89894,
+      "fn": 9439,
+      "tn": 1847719,
+      "evaluated": 1968363,
+      "precision": 0.192,
+      "recall": 0.693,
+      "f1": 0.3,
+      "fpr": 0.046,
+      "iou": 0.177
      },
      "pair": {
-      "recall": 0.942,
-      "precision": 0.132,
-      "f1": 0.231
+      "tp": 29427,
+      "fp": 173842,
+      "fn": 1323,
+      "tn": 1763771,
+      "evaluated": 1968363,
+      "precision": 0.145,
+      "recall": 0.957,
+      "f1": 0.251,
+      "fpr": 0.09,
+      "iou": 0.144
      },
      "old": {
-      "recall": 0.921,
-      "precision": 0.11,
-      "f1": 0.197
+      "tp": 29236,
+      "fp": 227066,
+      "fn": 1514,
+      "tn": 1710547,
+      "evaluated": 1968363,
+      "precision": 0.114,
+      "recall": 0.951,
+      "f1": 0.204,
+      "fpr": 0.117,
+      "iou": 0.113
      }
     }
    ]
@@ -893,29 +2036,189 @@
    "what": "All places",
    "places": [
     "Aletsch Glacier (Konkordiaplatz)",
+    "Wildfire Wild River, Coos, New Hampshire",
     "Prescribed Fire Cold Springs RX, Wasatch, Utah",
+    "Wildfire Red Hill, Perry, Mississippi",
+    "Prescribed Fire Bienville CPT 29 Sub 2 RX, Scott, Mississippi",
+    "Wildfire Range 47, Forrest, Mississippi",
+    "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
+    "Prescribed Fire Holly Springs 119-1 &amp; 84-2 RX, Lafayette, Mississippi",
+    "Prescribed Fire rx-Northern Scuppernong, Waukesha, Wisconsin",
+    "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
+    "Prescribed Fire OAK Compartment 29 RX, Bibb, Alabama",
+    "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin",
+    "Prescribed Fire STEELY MILL RX, El Dorado, California",
+    "Prescribed Fire Elk/Clark Piles RX, Coconino, Arizona",
+    "Prescribed Fire TSK Compartment 6 RX, Macon, Alabama",
+    "Prescribed Fire Strawberry RX, Wasatch, Utah",
+    "Wildfire Little Ridge, Highland, Virginia",
+    "Wildfire White Oak Flat, Alleghany, Virginia",
+    "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana",
+    "Wildfire Bagley, Lafayette, Mississippi",
+    "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+    "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+    "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+    "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+    "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+    "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+    "Karangtang Volcano, Indonesia",
+    "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+    "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+    "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+    "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+    "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+    "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+    "Prescribed Fire Rx Newton 0510, Newton, Texas",
+    "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+    "M 7.7 - 10 km WSW of Pitaloza Arriba, Panama",
     "Flood in Italy",
+    "Flood in Malaysia",
     "Flood in Indonesia",
+    "Flood in Peru",
+    "Flood in Argentina",
+    "Flood in Dominican Republic",
+    "Flood in Ireland",
+    "Flood in Portugal",
+    "Flood in Slovenia",
+    "Flood in Indonesia",
+    "Flood in Paraguay",
+    "Flood in Italy",
+    "Flood in Democratic Republic of Congo",
+    "Eruption  Taal",
     "Eruption  Kanlaon",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Nigeria",
+    "Forest fires in Australia",
+    "Forest fires in Benin",
+    "Forest fires in Benin, Niger, Burkina Faso",
+    "Forest fires in South Sudan",
+    "Forest fires in Benin, Burkina Faso",
+    "Forest fires in India",
+    "Forest fires in Botswana",
+    "Forest fires in Sudan",
+    "Forest fires in Australia",
+    "Forest fires in Benin, Burkina Faso",
+    "Forest fires in Sudan",
+    "Forest fires in Botswana",
+    "Forest fires in South Africa",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan, Sudan",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Sudan, South Sudan",
+    "Forest fires in Benin, Burkina Faso",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Africa",
+    "Forest fires in Mali",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic",
+    "Forest fires in Brazil",
+    "Forest fires in Chad",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic, South Sudan, Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Chad, Nigeria, Cameroon",
+    "Forest fires in South Sudan",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Central African Republic",
+    "Forest fires in Benin",
+    "Forest fires in Central African Republic",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in Benin",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Africa",
+    "Forest fires in Ghana",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Central African Republic, Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic, Sudan",
+    "Forest fires in Central African Republic, Sudan",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Central African Republic",
+    "Forest fires in Australia",
+    "Forest fires in Chad",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in Australia",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in South Sudan, Central African Republic",
+    "Forest fires in Central African Republic",
+    "Forest fires in Senegal",
+    "Forest fires in Benin",
+    "Forest fires in Central African Republic",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in Chad",
+    "Forest fires in Central African Republic",
+    "Forest fires in Central African Republic",
+    "Forest fires in South Sudan",
+    "Forest fires in South Sudan",
+    "Forest fires in Togo",
+    "Forest fires in South Sudan",
+    "Forest fires in Central African Republic, Chad",
+    "Forest fires in Cameroon",
+    "Forest fires in South Sudan",
+    "Forest fires in Ethiopia",
+    "Forest fires in Central African Republic, Chad",
+    "Forest fires in C\u00f4te d'Ivoire",
+    "Forest fires in South Sudan",
+    "Forest fires in Senegal",
+    "Forest fires in Chad",
+    "Forest fires in Australia",
     "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
-    "M 6.1 - 15 km W of R\u00edo Grande, Panama",
     "M 5.7 - 47 km WNW of Khuzdar, Pakistan",
     "M 7.0 - 189 km ENE of Nagqu, China",
+    "M 6.7 - 62 km NNW of Yelizovo, Russia",
+    "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+    "M 6.0 - 58 km SSE of Shima, Japan",
+    "M 7.1 - East of Hokkaido, Japan",
     "Grand Ethiopian Renaissance Dam reservoir",
     "Sermeq Kujalleq (Jakobshavn)",
     "Mekong Delta",
     "Okavango Delta",
+    "Perito Moreno Glacier",
     "Rond\u00f4nia",
     "Sacramento Valley rice",
     "Rice fields of Bardhaman"
    ],
-   "passes": 88,
+   "passes": 299,
    "flaggedWithNothingPutIn": {
-    "new": 0.0087,
-    "recent": 0.0308,
-    "long": 0.0258,
-    "pair": 0.0896,
-    "old": 0.1116
+    "new": 0.0159,
+    "recent": 0.0447,
+    "long": 0.0255,
+    "pair": 0.0643,
+    "old": 0.1157
    },
    "rows": [
     {
@@ -923,29 +2226,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.846,
-      "precision": 0.341,
-      "f1": 0.486
+      "tp": 27590,
+      "fp": 37315,
+      "fn": 2839,
+      "tn": 3431104,
+      "evaluated": 3498848,
+      "precision": 0.425,
+      "recall": 0.907,
+      "f1": 0.579,
+      "fpr": 0.011,
+      "iou": 0.407
      },
      "recent": {
-      "recall": 0.991,
-      "precision": 0.158,
-      "f1": 0.273
+      "tp": 29838,
+      "fp": 116049,
+      "fn": 591,
+      "tn": 3352370,
+      "evaluated": 3498848,
+      "precision": 0.205,
+      "recall": 0.981,
+      "f1": 0.338,
+      "fpr": 0.033,
+      "iou": 0.204
      },
      "long": {
-      "recall": 0.85,
-      "precision": 0.11,
-      "f1": 0.195
+      "tp": 27838,
+      "fp": 99341,
+      "fn": 2591,
+      "tn": 3369078,
+      "evaluated": 3498848,
+      "precision": 0.219,
+      "recall": 0.915,
+      "f1": 0.353,
+      "fpr": 0.029,
+      "iou": 0.215
      },
      "pair": {
-      "recall": 0.997,
-      "precision": 0.062,
-      "f1": 0.117
+      "tp": 30216,
+      "fp": 262636,
+      "fn": 213,
+      "tn": 3205783,
+      "evaluated": 3498848,
+      "precision": 0.103,
+      "recall": 0.993,
+      "f1": 0.187,
+      "fpr": 0.076,
+      "iou": 0.103
      },
      "old": {
-      "recall": 0.995,
-      "precision": 0.049,
-      "f1": 0.094
+      "tp": 30204,
+      "fp": 370360,
+      "fn": 225,
+      "tn": 3098059,
+      "evaluated": 3498848,
+      "precision": 0.075,
+      "recall": 0.993,
+      "f1": 0.14,
+      "fpr": 0.107,
+      "iou": 0.075
      }
     },
     {
@@ -953,29 +2291,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.501,
-      "precision": 0.236,
-      "f1": 0.321
+      "tp": 20762,
+      "fp": 37245,
+      "fn": 9667,
+      "tn": 3431174,
+      "evaluated": 3498848,
+      "precision": 0.358,
+      "recall": 0.682,
+      "f1": 0.47,
+      "fpr": 0.011,
+      "iou": 0.307
      },
      "recent": {
-      "recall": 0.741,
-      "precision": 0.123,
-      "f1": 0.211
+      "tp": 26258,
+      "fp": 115996,
+      "fn": 4171,
+      "tn": 3352423,
+      "evaluated": 3498848,
+      "precision": 0.185,
+      "recall": 0.863,
+      "f1": 0.304,
+      "fpr": 0.033,
+      "iou": 0.179
      },
      "long": {
-      "recall": 0.589,
-      "precision": 0.081,
-      "f1": 0.142
+      "tp": 21883,
+      "fp": 97961,
+      "fn": 8546,
+      "tn": 3370458,
+      "evaluated": 3498848,
+      "precision": 0.183,
+      "recall": 0.719,
+      "f1": 0.291,
+      "fpr": 0.028,
+      "iou": 0.17
      },
      "pair": {
-      "recall": 0.955,
-      "precision": 0.06,
-      "f1": 0.113
+      "tp": 29641,
+      "fp": 262667,
+      "fn": 788,
+      "tn": 3205752,
+      "evaluated": 3498848,
+      "precision": 0.101,
+      "recall": 0.974,
+      "f1": 0.184,
+      "fpr": 0.076,
+      "iou": 0.101
      },
      "old": {
-      "recall": 0.931,
-      "precision": 0.046,
-      "f1": 0.088
+      "tp": 29273,
+      "fp": 370367,
+      "fn": 1156,
+      "tn": 3098052,
+      "evaluated": 3498848,
+      "precision": 0.073,
+      "recall": 0.962,
+      "f1": 0.136,
+      "fpr": 0.107,
+      "iou": 0.073
      }
     },
     {
@@ -983,29 +2356,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.257,
-      "precision": 0.137,
-      "f1": 0.178
+      "tp": 15743,
+      "fp": 37118,
+      "fn": 14686,
+      "tn": 3431301,
+      "evaluated": 3498848,
+      "precision": 0.298,
+      "recall": 0.517,
+      "f1": 0.378,
+      "fpr": 0.011,
+      "iou": 0.233
      },
      "recent": {
-      "recall": 0.42,
-      "precision": 0.074,
-      "f1": 0.126
+      "tp": 21645,
+      "fp": 115929,
+      "fn": 8784,
+      "tn": 3352490,
+      "evaluated": 3498848,
+      "precision": 0.157,
+      "recall": 0.711,
+      "f1": 0.258,
+      "fpr": 0.033,
+      "iou": 0.148
      },
      "long": {
-      "recall": 0.403,
-      "precision": 0.057,
-      "f1": 0.1
+      "tp": 17379,
+      "fp": 97456,
+      "fn": 13050,
+      "tn": 3370963,
+      "evaluated": 3498848,
+      "precision": 0.151,
+      "recall": 0.571,
+      "f1": 0.239,
+      "fpr": 0.028,
+      "iou": 0.136
      },
      "pair": {
-      "recall": 0.875,
-      "precision": 0.055,
-      "f1": 0.104
+      "tp": 28136,
+      "fp": 262658,
+      "fn": 2293,
+      "tn": 3205761,
+      "evaluated": 3498848,
+      "precision": 0.097,
+      "recall": 0.925,
+      "f1": 0.175,
+      "fpr": 0.076,
+      "iou": 0.096
      },
      "old": {
-      "recall": 0.772,
-      "precision": 0.039,
-      "f1": 0.074
+      "tp": 26628,
+      "fp": 370349,
+      "fn": 3801,
+      "tn": 3098070,
+      "evaluated": 3498848,
+      "precision": 0.067,
+      "recall": 0.875,
+      "f1": 0.125,
+      "fpr": 0.107,
+      "iou": 0.066
      }
     },
     {
@@ -1013,29 +2421,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.051,
-      "precision": 0.031,
-      "f1": 0.038
+      "tp": 7997,
+      "fp": 37007,
+      "fn": 22432,
+      "tn": 3431412,
+      "evaluated": 3498848,
+      "precision": 0.178,
+      "recall": 0.263,
+      "f1": 0.212,
+      "fpr": 0.011,
+      "iou": 0.119
      },
      "recent": {
-      "recall": 0.109,
-      "precision": 0.02,
-      "f1": 0.034
+      "tp": 13660,
+      "fp": 115868,
+      "fn": 16769,
+      "tn": 3352551,
+      "evaluated": 3498848,
+      "precision": 0.105,
+      "recall": 0.449,
+      "f1": 0.171,
+      "fpr": 0.033,
+      "iou": 0.093
      },
      "long": {
-      "recall": 0.173,
-      "precision": 0.025,
-      "f1": 0.044
+      "tp": 9777,
+      "fp": 97214,
+      "fn": 20652,
+      "tn": 3371205,
+      "evaluated": 3498848,
+      "precision": 0.091,
+      "recall": 0.321,
+      "f1": 0.142,
+      "fpr": 0.028,
+      "iou": 0.077
      },
      "pair": {
-      "recall": 0.524,
-      "precision": 0.034,
-      "f1": 0.063
+      "tp": 21446,
+      "fp": 262999,
+      "fn": 8983,
+      "tn": 3205420,
+      "evaluated": 3498848,
+      "precision": 0.075,
+      "recall": 0.705,
+      "f1": 0.136,
+      "fpr": 0.076,
+      "iou": 0.073
      },
      "old": {
-      "recall": 0.368,
-      "precision": 0.019,
-      "f1": 0.036
+      "tp": 18378,
+      "fp": 370366,
+      "fn": 12051,
+      "tn": 3098053,
+      "evaluated": 3498848,
+      "precision": 0.047,
+      "recall": 0.604,
+      "f1": 0.088,
+      "fpr": 0.107,
+      "iou": 0.046
      }
     },
     {
@@ -1043,29 +2486,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.061,
-      "precision": 0.037,
-      "f1": 0.046
+      "tp": 8058,
+      "fp": 36942,
+      "fn": 22371,
+      "tn": 3431477,
+      "evaluated": 3498848,
+      "precision": 0.179,
+      "recall": 0.265,
+      "f1": 0.214,
+      "fpr": 0.011,
+      "iou": 0.12
      },
      "recent": {
-      "recall": 0.108,
-      "precision": 0.02,
-      "f1": 0.034
+      "tp": 13842,
+      "fp": 116289,
+      "fn": 16587,
+      "tn": 3352130,
+      "evaluated": 3498848,
+      "precision": 0.106,
+      "recall": 0.455,
+      "f1": 0.172,
+      "fpr": 0.034,
+      "iou": 0.094
      },
      "long": {
-      "recall": 0.17,
-      "precision": 0.025,
-      "f1": 0.044
+      "tp": 9589,
+      "fp": 96856,
+      "fn": 20840,
+      "tn": 3371563,
+      "evaluated": 3498848,
+      "precision": 0.09,
+      "recall": 0.315,
+      "f1": 0.14,
+      "fpr": 0.028,
+      "iou": 0.075
      },
      "pair": {
-      "recall": 0.541,
-      "precision": 0.035,
-      "f1": 0.066
+      "tp": 21787,
+      "fp": 262459,
+      "fn": 8642,
+      "tn": 3205960,
+      "evaluated": 3498848,
+      "precision": 0.077,
+      "recall": 0.716,
+      "f1": 0.138,
+      "fpr": 0.076,
+      "iou": 0.074
      },
      "old": {
-      "recall": 0.398,
-      "precision": 0.02,
-      "f1": 0.039
+      "tp": 18426,
+      "fp": 370589,
+      "fn": 12003,
+      "tn": 3097830,
+      "evaluated": 3498848,
+      "precision": 0.047,
+      "recall": 0.606,
+      "f1": 0.088,
+      "fpr": 0.107,
+      "iou": 0.046
      }
     },
     {
@@ -1073,29 +2551,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.317,
-      "precision": 0.166,
-      "f1": 0.218
+      "tp": 16333,
+      "fp": 36843,
+      "fn": 14096,
+      "tn": 3431576,
+      "evaluated": 3498848,
+      "precision": 0.307,
+      "recall": 0.537,
+      "f1": 0.391,
+      "fpr": 0.011,
+      "iou": 0.243
      },
      "recent": {
-      "recall": 0.465,
-      "precision": 0.081,
-      "f1": 0.138
+      "tp": 22053,
+      "fp": 116373,
+      "fn": 8376,
+      "tn": 3352046,
+      "evaluated": 3498848,
+      "precision": 0.159,
+      "recall": 0.725,
+      "f1": 0.261,
+      "fpr": 0.034,
+      "iou": 0.15
      },
      "long": {
-      "recall": 0.455,
-      "precision": 0.065,
-      "f1": 0.114
+      "tp": 17934,
+      "fp": 96093,
+      "fn": 12495,
+      "tn": 3372326,
+      "evaluated": 3498848,
+      "precision": 0.157,
+      "recall": 0.589,
+      "f1": 0.248,
+      "fpr": 0.028,
+      "iou": 0.142
      },
      "pair": {
-      "recall": 0.888,
-      "precision": 0.056,
-      "f1": 0.105
+      "tp": 28299,
+      "fp": 262072,
+      "fn": 2130,
+      "tn": 3206347,
+      "evaluated": 3498848,
+      "precision": 0.097,
+      "recall": 0.93,
+      "f1": 0.176,
+      "fpr": 0.076,
+      "iou": 0.097
      },
      "old": {
-      "recall": 0.792,
-      "precision": 0.04,
-      "f1": 0.076
+      "tp": 26752,
+      "fp": 370606,
+      "fn": 3677,
+      "tn": 3097813,
+      "evaluated": 3498848,
+      "precision": 0.067,
+      "recall": 0.879,
+      "f1": 0.125,
+      "fpr": 0.107,
+      "iou": 0.067
      }
     },
     {
@@ -1103,29 +2616,64 @@
      "cells": 3,
      "km": 1.5,
      "new": {
-      "recall": 0.589,
-      "precision": 0.27,
-      "f1": 0.371
+      "tp": 21657,
+      "fp": 36830,
+      "fn": 8772,
+      "tn": 3431589,
+      "evaluated": 3498848,
+      "precision": 0.37,
+      "recall": 0.712,
+      "f1": 0.487,
+      "fpr": 0.011,
+      "iou": 0.322
      },
      "recent": {
-      "recall": 0.753,
-      "precision": 0.125,
-      "f1": 0.215
+      "tp": 26447,
+      "fp": 116425,
+      "fn": 3982,
+      "tn": 3351994,
+      "evaluated": 3498848,
+      "precision": 0.185,
+      "recall": 0.869,
+      "f1": 0.305,
+      "fpr": 0.034,
+      "iou": 0.18
      },
      "long": {
-      "recall": 0.693,
-      "precision": 0.097,
-      "f1": 0.17
+      "tp": 23027,
+      "fp": 94228,
+      "fn": 7402,
+      "tn": 3374191,
+      "evaluated": 3498848,
+      "precision": 0.196,
+      "recall": 0.757,
+      "f1": 0.312,
+      "fpr": 0.027,
+      "iou": 0.185
      },
      "pair": {
-      "recall": 0.957,
-      "precision": 0.06,
-      "f1": 0.113
+      "tp": 29615,
+      "fp": 261988,
+      "fn": 814,
+      "tn": 3206431,
+      "evaluated": 3498848,
+      "precision": 0.102,
+      "recall": 0.973,
+      "f1": 0.184,
+      "fpr": 0.076,
+      "iou": 0.101
      },
      "old": {
-      "recall": 0.937,
-      "precision": 0.047,
-      "f1": 0.089
+      "tp": 29250,
+      "fp": 370621,
+      "fn": 1179,
+      "tn": 3097798,
+      "evaluated": 3498848,
+      "precision": 0.073,
+      "recall": 0.961,
+      "f1": 0.136,
+      "fpr": 0.107,
+      "iou": 0.073
      }
     },
     {
@@ -1133,29 +2681,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.861,
-      "precision": 0.582,
-      "f1": 0.695
+      "tp": 75488,
+      "fp": 36371,
+      "fn": 7162,
+      "tn": 3298750,
+      "evaluated": 3417771,
+      "precision": 0.675,
+      "recall": 0.913,
+      "f1": 0.776,
+      "fpr": 0.011,
+      "iou": 0.634
      },
      "recent": {
-      "recall": 0.99,
-      "precision": 0.348,
-      "f1": 0.515
+      "tp": 81072,
+      "fp": 112611,
+      "fn": 1578,
+      "tn": 3222510,
+      "evaluated": 3417771,
+      "precision": 0.419,
+      "recall": 0.981,
+      "f1": 0.587,
+      "fpr": 0.034,
+      "iou": 0.415
      },
      "long": {
-      "recall": 0.864,
-      "precision": 0.267,
-      "f1": 0.408
+      "tp": 76206,
+      "fp": 100012,
+      "fn": 6444,
+      "tn": 3235109,
+      "evaluated": 3417771,
+      "precision": 0.432,
+      "recall": 0.922,
+      "f1": 0.589,
+      "fpr": 0.03,
+      "iou": 0.417
      },
      "pair": {
+      "tp": 82255,
+      "fp": 241733,
+      "fn": 395,
+      "tn": 3093388,
+      "evaluated": 3417771,
+      "precision": 0.254,
       "recall": 0.995,
-      "precision": 0.166,
-      "f1": 0.284
+      "f1": 0.405,
+      "fpr": 0.072,
+      "iou": 0.254
      },
      "old": {
-      "recall": 0.994,
-      "precision": 0.129,
-      "f1": 0.228
+      "tp": 82211,
+      "fp": 356065,
+      "fn": 439,
+      "tn": 2979056,
+      "evaluated": 3417771,
+      "precision": 0.188,
+      "recall": 0.995,
+      "f1": 0.316,
+      "fpr": 0.107,
+      "iou": 0.187
      }
     },
     {
@@ -1163,29 +2746,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.489,
-      "precision": 0.447,
-      "f1": 0.467
+      "tp": 57435,
+      "fp": 36299,
+      "fn": 25215,
+      "tn": 3298822,
+      "evaluated": 3417771,
+      "precision": 0.613,
+      "recall": 0.695,
+      "f1": 0.651,
+      "fpr": 0.011,
+      "iou": 0.483
      },
      "recent": {
-      "recall": 0.745,
-      "precision": 0.286,
-      "f1": 0.414
+      "tp": 71739,
+      "fp": 112487,
+      "fn": 10911,
+      "tn": 3222634,
+      "evaluated": 3417771,
+      "precision": 0.389,
+      "recall": 0.868,
+      "f1": 0.538,
+      "fpr": 0.034,
+      "iou": 0.368
      },
      "long": {
-      "recall": 0.583,
-      "precision": 0.21,
-      "f1": 0.309
+      "tp": 60793,
+      "fp": 96431,
+      "fn": 21857,
+      "tn": 3238690,
+      "evaluated": 3417771,
+      "precision": 0.387,
+      "recall": 0.736,
+      "f1": 0.507,
+      "fpr": 0.029,
+      "iou": 0.339
      },
      "pair": {
-      "recall": 0.95,
-      "precision": 0.159,
-      "f1": 0.273
+      "tp": 80760,
+      "fp": 241790,
+      "fn": 1890,
+      "tn": 3093331,
+      "evaluated": 3417771,
+      "precision": 0.25,
+      "recall": 0.977,
+      "f1": 0.399,
+      "fpr": 0.072,
+      "iou": 0.249
      },
      "old": {
-      "recall": 0.932,
-      "precision": 0.122,
-      "f1": 0.215
+      "tp": 79846,
+      "fp": 356037,
+      "fn": 2804,
+      "tn": 2979084,
+      "evaluated": 3417771,
+      "precision": 0.183,
+      "recall": 0.966,
+      "f1": 0.308,
+      "fpr": 0.107,
+      "iou": 0.182
      }
     },
     {
@@ -1193,29 +2811,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.259,
-      "precision": 0.3,
-      "f1": 0.278
+      "tp": 43704,
+      "fp": 36078,
+      "fn": 38946,
+      "tn": 3299043,
+      "evaluated": 3417771,
+      "precision": 0.548,
+      "recall": 0.529,
+      "f1": 0.538,
+      "fpr": 0.011,
+      "iou": 0.368
      },
      "recent": {
-      "recall": 0.439,
-      "precision": 0.191,
-      "f1": 0.267
+      "tp": 60087,
+      "fp": 112362,
+      "fn": 22563,
+      "tn": 3222759,
+      "evaluated": 3417771,
+      "precision": 0.348,
+      "recall": 0.727,
+      "f1": 0.471,
+      "fpr": 0.034,
+      "iou": 0.308
      },
      "long": {
-      "recall": 0.4,
-      "precision": 0.156,
-      "f1": 0.225
+      "tp": 48081,
+      "fp": 95258,
+      "fn": 34569,
+      "tn": 3239863,
+      "evaluated": 3417771,
+      "precision": 0.335,
+      "recall": 0.582,
+      "f1": 0.426,
+      "fpr": 0.029,
+      "iou": 0.27
      },
      "pair": {
-      "recall": 0.876,
-      "precision": 0.149,
-      "f1": 0.254
+      "tp": 76630,
+      "fp": 242049,
+      "fn": 6020,
+      "tn": 3093072,
+      "evaluated": 3417771,
+      "precision": 0.24,
+      "recall": 0.927,
+      "f1": 0.382,
+      "fpr": 0.073,
+      "iou": 0.236
      },
      "old": {
-      "recall": 0.781,
-      "precision": 0.104,
-      "f1": 0.184
+      "tp": 72730,
+      "fp": 356004,
+      "fn": 9920,
+      "tn": 2979117,
+      "evaluated": 3417771,
+      "precision": 0.17,
+      "recall": 0.88,
+      "f1": 0.284,
+      "fpr": 0.107,
+      "iou": 0.166
      }
     },
     {
@@ -1223,29 +2876,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.056,
-      "precision": 0.086,
-      "f1": 0.068
+      "tp": 21728,
+      "fp": 35525,
+      "fn": 60922,
+      "tn": 3299596,
+      "evaluated": 3417771,
+      "precision": 0.38,
+      "recall": 0.263,
+      "f1": 0.311,
+      "fpr": 0.011,
+      "iou": 0.184
      },
      "recent": {
-      "recall": 0.112,
-      "precision": 0.057,
-      "f1": 0.076
+      "tp": 38203,
+      "fp": 112212,
+      "fn": 44447,
+      "tn": 3222909,
+      "evaluated": 3417771,
+      "precision": 0.254,
+      "recall": 0.462,
+      "f1": 0.328,
+      "fpr": 0.034,
+      "iou": 0.196
      },
      "long": {
-      "recall": 0.176,
-      "precision": 0.076,
-      "f1": 0.106
+      "tp": 26707,
+      "fp": 94187,
+      "fn": 55943,
+      "tn": 3240934,
+      "evaluated": 3417771,
+      "precision": 0.221,
+      "recall": 0.323,
+      "f1": 0.262,
+      "fpr": 0.028,
+      "iou": 0.151
      },
      "pair": {
-      "recall": 0.516,
-      "precision": 0.093,
-      "f1": 0.158
+      "tp": 59187,
+      "fp": 243018,
+      "fn": 23463,
+      "tn": 3092103,
+      "evaluated": 3417771,
+      "precision": 0.196,
+      "recall": 0.716,
+      "f1": 0.308,
+      "fpr": 0.073,
+      "iou": 0.182
      },
      "old": {
-      "recall": 0.382,
-      "precision": 0.054,
-      "f1": 0.094
+      "tp": 50450,
+      "fp": 356232,
+      "fn": 32200,
+      "tn": 2978889,
+      "evaluated": 3417771,
+      "precision": 0.124,
+      "recall": 0.61,
+      "f1": 0.206,
+      "fpr": 0.107,
+      "iou": 0.115
      }
     },
     {
@@ -1253,29 +2941,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.071,
-      "precision": 0.11,
-      "f1": 0.086
+      "tp": 21795,
+      "fp": 35882,
+      "fn": 60855,
+      "tn": 3299239,
+      "evaluated": 3417771,
+      "precision": 0.378,
+      "recall": 0.264,
+      "f1": 0.311,
+      "fpr": 0.011,
+      "iou": 0.184
      },
      "recent": {
-      "recall": 0.133,
-      "precision": 0.068,
-      "f1": 0.09
+      "tp": 37758,
+      "fp": 113288,
+      "fn": 44892,
+      "tn": 3221833,
+      "evaluated": 3417771,
+      "precision": 0.25,
+      "recall": 0.457,
+      "f1": 0.323,
+      "fpr": 0.034,
+      "iou": 0.193
      },
      "long": {
-      "recall": 0.174,
-      "precision": 0.076,
-      "f1": 0.106
+      "tp": 26360,
+      "fp": 94623,
+      "fn": 56290,
+      "tn": 3240498,
+      "evaluated": 3417771,
+      "precision": 0.218,
+      "recall": 0.319,
+      "f1": 0.259,
+      "fpr": 0.028,
+      "iou": 0.149
      },
      "pair": {
-      "recall": 0.518,
-      "precision": 0.094,
-      "f1": 0.159
+      "tp": 58019,
+      "fp": 241440,
+      "fn": 24631,
+      "tn": 3093681,
+      "evaluated": 3417771,
+      "precision": 0.194,
+      "recall": 0.702,
+      "f1": 0.304,
+      "fpr": 0.072,
+      "iou": 0.179
      },
      "old": {
-      "recall": 0.385,
-      "precision": 0.054,
-      "f1": 0.095
+      "tp": 49578,
+      "fp": 357024,
+      "fn": 33072,
+      "tn": 2978097,
+      "evaluated": 3417771,
+      "precision": 0.122,
+      "recall": 0.6,
+      "f1": 0.203,
+      "fpr": 0.107,
+      "iou": 0.113
      }
     },
     {
@@ -1283,29 +3006,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.315,
-      "precision": 0.356,
-      "f1": 0.334
+      "tp": 44538,
+      "fp": 36082,
+      "fn": 38112,
+      "tn": 3299039,
+      "evaluated": 3417771,
+      "precision": 0.552,
+      "recall": 0.539,
+      "f1": 0.546,
+      "fpr": 0.011,
+      "iou": 0.375
      },
      "recent": {
-      "recall": 0.469,
-      "precision": 0.203,
-      "f1": 0.283
+      "tp": 60064,
+      "fp": 113420,
+      "fn": 22586,
+      "tn": 3221701,
+      "evaluated": 3417771,
+      "precision": 0.346,
+      "recall": 0.727,
+      "f1": 0.469,
+      "fpr": 0.034,
+      "iou": 0.306
      },
      "long": {
-      "recall": 0.454,
-      "precision": 0.179,
-      "f1": 0.256
+      "tp": 49301,
+      "fp": 94732,
+      "fn": 33349,
+      "tn": 3240389,
+      "evaluated": 3417771,
+      "precision": 0.342,
+      "recall": 0.597,
+      "f1": 0.435,
+      "fpr": 0.028,
+      "iou": 0.278
      },
      "pair": {
-      "recall": 0.881,
-      "precision": 0.15,
-      "f1": 0.256
+      "tp": 76752,
+      "fp": 240191,
+      "fn": 5898,
+      "tn": 3094930,
+      "evaluated": 3417771,
+      "precision": 0.242,
+      "recall": 0.929,
+      "f1": 0.384,
+      "fpr": 0.072,
+      "iou": 0.238
      },
      "old": {
-      "recall": 0.787,
-      "precision": 0.105,
-      "f1": 0.185
+      "tp": 72554,
+      "fp": 357071,
+      "fn": 10096,
+      "tn": 2978050,
+      "evaluated": 3417771,
+      "precision": 0.169,
+      "recall": 0.878,
+      "f1": 0.283,
+      "fpr": 0.107,
+      "iou": 0.165
      }
     },
     {
@@ -1313,29 +3071,64 @@
      "cells": 5,
      "km": 2.5,
      "new": {
-      "recall": 0.585,
-      "precision": 0.507,
-      "f1": 0.543
+      "tp": 59592,
+      "fp": 36108,
+      "fn": 23058,
+      "tn": 3299013,
+      "evaluated": 3417771,
+      "precision": 0.623,
+      "recall": 0.721,
+      "f1": 0.668,
+      "fpr": 0.011,
+      "iou": 0.502
      },
      "recent": {
-      "recall": 0.753,
-      "precision": 0.29,
-      "f1": 0.419
+      "tp": 71859,
+      "fp": 113502,
+      "fn": 10791,
+      "tn": 3221619,
+      "evaluated": 3417771,
+      "precision": 0.388,
+      "recall": 0.869,
+      "f1": 0.536,
+      "fpr": 0.034,
+      "iou": 0.366
      },
      "long": {
-      "recall": 0.688,
-      "precision": 0.251,
-      "f1": 0.368
+      "tp": 63348,
+      "fp": 92412,
+      "fn": 19302,
+      "tn": 3242709,
+      "evaluated": 3417771,
+      "precision": 0.407,
+      "recall": 0.766,
+      "f1": 0.531,
+      "fpr": 0.028,
+      "iou": 0.362
      },
      "pair": {
-      "recall": 0.956,
-      "precision": 0.161,
-      "f1": 0.276
+      "tp": 80625,
+      "fp": 239885,
+      "fn": 2025,
+      "tn": 3095236,
+      "evaluated": 3417771,
+      "precision": 0.252,
+      "recall": 0.975,
+      "f1": 0.4,
+      "fpr": 0.072,
+      "iou": 0.25
      },
      "old": {
-      "recall": 0.939,
-      "precision": 0.123,
-      "f1": 0.217
+      "tp": 79615,
+      "fp": 357090,
+      "fn": 3035,
+      "tn": 2978031,
+      "evaluated": 3417771,
+      "precision": 0.182,
+      "recall": 0.963,
+      "f1": 0.307,
+      "fpr": 0.107,
+      "iou": 0.181
      }
     }
    ]
@@ -1345,12 +3138,23 @@
   {
    "id": "aletsch",
    "name": "Aletsch Glacier (Konkordiaplatz)",
-   "passes": 8,
-   "new": 0.0009,
-   "recent": 0.0062,
-   "long": 0.0038,
-   "pair": 0.0576,
-   "old": 0.0857,
+   "passes": 12,
+   "new": 0.0006,
+   "recent": 0.0042,
+   "long": 0.0026,
+   "pair": 0.0688,
+   "old": 0.0723,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26057",
+   "name": "Wildfire Wild River, Coos, New Hampshire",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0104,
+   "long": 0.0,
+   "pair": 0.033,
+   "old": 0.3316,
    "group": "quiet"
   },
   {
@@ -1365,6 +3169,369 @@
    "group": "quiet"
   },
   {
+   "id": "event-eonet-eonet-26331",
+   "name": "Wildfire Red Hill, Perry, Mississippi",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0017,
+   "long": 0.0,
+   "pair": 0.0469,
+   "old": 0.2205,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26332",
+   "name": "Prescribed Fire Bienville CPT 29 Sub 2 RX, Scott, Mississippi",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0069,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26465",
+   "name": "Wildfire Range 47, Forrest, Mississippi",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0017,
+   "long": 0.0156,
+   "pair": 0.0226,
+   "old": 0.2656,
+   "group": "changing"
+  },
+  {
+   "id": "event-eonet-eonet-26467",
+   "name": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
+   "passes": 1,
+   "new": 0.0434,
+   "recent": 0.434,
+   "long": 0.0434,
+   "pair": 0.0365,
+   "old": 0.5243,
+   "group": "changing"
+  },
+  {
+   "id": "event-eonet-eonet-26468",
+   "name": "Prescribed Fire Holly Springs 119-1 &amp; 84-2 RX, Lafayette, Mississippi",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
+   "pair": 0.0503,
+   "old": 0.2552,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26469",
+   "name": "Prescribed Fire rx-Northern Scuppernong, Waukesha, Wisconsin",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.1354,
+   "old": 0.0851,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26569",
+   "name": "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0339,
+   "old": 0.0234,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26571",
+   "name": "Prescribed Fire OAK Compartment 29 RX, Bibb, Alabama",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0677,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.2969,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26572",
+   "name": "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.2339,
+   "old": 0.1187,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26573",
+   "name": "Prescribed Fire STEELY MILL RX, El Dorado, California",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0087,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26575",
+   "name": "Prescribed Fire Elk/Clark Piles RX, Coconino, Arizona",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
+   "pair": 0.0226,
+   "old": 0.0139,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26576",
+   "name": "Prescribed Fire TSK Compartment 6 RX, Macon, Alabama",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0174,
+   "long": 0.0,
+   "pair": 0.0208,
+   "old": 0.0799,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26577",
+   "name": "Prescribed Fire Strawberry RX, Wasatch, Utah",
+   "passes": 1,
+   "new": 0.0295,
+   "recent": 0.1267,
+   "long": 0.0608,
+   "pair": 0.0399,
+   "old": 0.0469,
+   "group": "changing"
+  },
+  {
+   "id": "event-eonet-eonet-26661",
+   "name": "Wildfire Little Ridge, Highland, Virginia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0104,
+   "old": 0.0226,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26662",
+   "name": "Wildfire White Oak Flat, Alleghany, Virginia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0087,
+   "long": 0.0,
+   "pair": 0.0174,
+   "old": 0.0243,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26665",
+   "name": "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0191,
+   "old": 0.0234,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26792",
+   "name": "Wildfire Bagley, Lafayette, Mississippi",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0243,
+   "old": 0.0781,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26793",
+   "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.217,
+   "old": 0.1753,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26865",
+   "name": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.493,
+   "long": 0.0,
+   "pair": 0.008,
+   "old": 0.3964,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26866",
+   "name": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0087,
+   "old": 0.1597,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-26867",
+   "name": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+   "passes": 1,
+   "new": 0.0122,
+   "recent": 0.0556,
+   "long": 0.0122,
+   "pair": 0.0781,
+   "old": 0.1076,
+   "group": "changing"
+  },
+  {
+   "id": "event-eonet-eonet-27008",
+   "name": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0955,
+   "old": 0.0503,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-27009",
+   "name": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+   "passes": 1,
+   "new": 0.0122,
+   "recent": 0.0278,
+   "long": 0.0139,
+   "pair": 0.0625,
+   "old": 0.1649,
+   "group": "changing"
+  },
+  {
+   "id": "event-eonet-eonet-27010",
+   "name": "Karangtang Volcano, Indonesia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0429,
+   "old": 0.0829,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-27141",
+   "name": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.1701,
+   "old": 0.0521,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-27142",
+   "name": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0122,
+   "long": 0.0,
+   "pair": 0.0972,
+   "old": 0.0365,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-27297",
+   "name": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0352,
+   "old": 0.0205,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-27298",
+   "name": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0295,
+   "long": 0.0,
+   "pair": 0.1319,
+   "old": 0.1406,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-27299",
+   "name": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0948,
+   "old": 0.0368,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-27300",
+   "name": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0069,
+   "long": 0.0,
+   "pair": 0.0347,
+   "old": 0.059,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-27375",
+   "name": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0434,
+   "old": 0.3628,
+   "group": "quiet"
+  },
+  {
+   "id": "event-eonet-eonet-27421",
+   "name": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0069,
+   "old": 0.0035,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-eq1570339",
+   "name": "M 7.7 - 10 km WSW of Pitaloza Arriba, Panama",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0208,
+   "old": 0.1215,
+   "group": "quiet"
+  },
+  {
    "id": "event-gdacs-fl1104220",
    "name": "Flood in Italy",
    "passes": 1,
@@ -1373,6 +3540,17 @@
    "long": 0.0,
    "pair": 0.0191,
    "old": 0.0312,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104239",
+   "name": "Flood in Malaysia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
+   "pair": 0.0799,
+   "old": 0.099,
    "group": "quiet"
   },
   {
@@ -1387,6 +3565,127 @@
    "group": "quiet"
   },
   {
+   "id": "event-gdacs-fl1104259",
+   "name": "Flood in Peru",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0069,
+   "old": 0.0729,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104277",
+   "name": "Flood in Argentina",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0538,
+   "old": 0.1024,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104281",
+   "name": "Flood in Dominican Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0208,
+   "old": 0.0312,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104295",
+   "name": "Flood in Ireland",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0139,
+   "long": 0.0,
+   "pair": 0.0451,
+   "old": 0.0608,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104298",
+   "name": "Flood in Portugal",
+   "passes": 1,
+   "new": 0.0017,
+   "recent": 0.5538,
+   "long": 0.0017,
+   "pair": 0.0139,
+   "old": 0.4809,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104304",
+   "name": "Flood in Slovenia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.1682,
+   "long": 0.0,
+   "pair": 0.1963,
+   "old": 0.1168,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104310",
+   "name": "Flood in Indonesia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0347,
+   "old": 0.0399,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104311",
+   "name": "Flood in Paraguay",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0018,
+   "long": 0.0,
+   "pair": 0.056,
+   "old": 0.1173,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104328",
+   "name": "Flood in Italy",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0087,
+   "long": 0.0,
+   "pair": 0.0451,
+   "old": 0.1094,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-fl1104329",
+   "name": "Flood in Democratic Republic of Congo",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.011,
+   "old": 0.055,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-vo1000151",
+   "name": "Eruption  Taal",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0116,
+   "long": 0.0,
+   "pair": 0.1156,
+   "old": 0.1869,
+   "group": "quiet"
+  },
+  {
    "id": "event-gdacs-vo1000152",
    "name": "Eruption  Kanlaon",
    "passes": 1,
@@ -1398,6 +3697,1216 @@
    "group": "quiet"
   },
   {
+   "id": "event-gdacs-wf1033825",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0122,
+   "long": 0.0,
+   "pair": 0.0122,
+   "old": 0.0976,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033859",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.636,
+   "recent": 0.7866,
+   "long": 0.6841,
+   "pair": 0.1025,
+   "old": 0.7971,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1033884",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0949,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033904",
+   "name": "Forest fires in Nigeria",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0799,
+   "long": 0.0,
+   "pair": 0.1215,
+   "old": 0.0382,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033910",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0122,
+   "long": 0.0,
+   "pair": 0.0052,
+   "old": 0.0909,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033925",
+   "name": "Forest fires in Benin",
+   "passes": 1,
+   "new": 0.1545,
+   "recent": 0.2899,
+   "long": 0.1545,
+   "pair": 0.1389,
+   "old": 0.1181,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1033927",
+   "name": "Forest fires in Benin, Niger, Burkina Faso",
+   "passes": 5,
+   "new": 0.084,
+   "recent": 0.234,
+   "long": 0.0844,
+   "pair": 0.008,
+   "old": 0.0806,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1033929",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.3663,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033940",
+   "name": "Forest fires in Benin, Burkina Faso",
+   "passes": 3,
+   "new": 0.1389,
+   "recent": 0.2616,
+   "long": 0.1505,
+   "pair": 0.0521,
+   "old": 0.3593,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1033944",
+   "name": "Forest fires in India",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0875,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033946",
+   "name": "Forest fires in Botswana",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0747,
+   "long": 0.0,
+   "pair": 0.0587,
+   "old": 0.0534,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033948",
+   "name": "Forest fires in Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0194,
+   "long": 0.0,
+   "pair": 0.0349,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033953",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0417,
+   "recent": 0.0521,
+   "long": 0.0486,
+   "pair": 0.0521,
+   "old": 0.217,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1033965",
+   "name": "Forest fires in Benin, Burkina Faso",
+   "passes": 3,
+   "new": 0.0,
+   "recent": 0.0255,
+   "long": 0.0,
+   "pair": 0.0394,
+   "old": 0.011,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033969",
+   "name": "Forest fires in Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033972",
+   "name": "Forest fires in Botswana",
+   "passes": 1,
+   "new": 0.0417,
+   "recent": 0.1198,
+   "long": 0.0417,
+   "pair": 0.0538,
+   "old": 0.1649,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1033985",
+   "name": "Forest fires in South Africa",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0055,
+   "old": 0.1785,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033991",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0069,
+   "long": 0.0,
+   "pair": 0.0382,
+   "old": 0.0747,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033992",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0139,
+   "old": 0.0156,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033996",
+   "name": "Forest fires in South Sudan, Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0052,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1033997",
+   "name": "Forest fires in South Sudan, Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0204,
+   "old": 0.068,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034001",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.8018,
+   "recent": 0.8846,
+   "long": 0.8047,
+   "pair": 0.0237,
+   "old": 0.8994,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034005",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.3802,
+   "old": 0.1962,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034011",
+   "name": "Forest fires in Sudan, South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0456,
+   "long": 0.0,
+   "pair": 0.1423,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034014",
+   "name": "Forest fires in Benin, Burkina Faso",
+   "passes": 2,
+   "new": 0.0599,
+   "recent": 0.2396,
+   "long": 0.0599,
+   "pair": 0.0804,
+   "old": 0.1362,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034046",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0139,
+   "old": 0.0661,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034048",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0208,
+   "old": 0.0955,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034064",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0469,
+   "recent": 0.0781,
+   "long": 0.0469,
+   "pair": 0.0,
+   "old": 0.4826,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034066",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.1337,
+   "old": 0.184,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034088",
+   "name": "Forest fires in South Africa",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0141,
+   "old": 0.0035,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034096",
+   "name": "Forest fires in Mali",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0082,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0795,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034099",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.1458,
+   "long": 0.0,
+   "pair": 0.0174,
+   "old": 0.0417,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034100",
+   "name": "Forest fires in Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0087,
+   "long": 0.0,
+   "pair": 0.0174,
+   "old": 0.0243,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034110",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0035,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0885,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034117",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0122,
+   "long": 0.0,
+   "pair": 0.0174,
+   "old": 0.0556,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034118",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.033,
+   "long": 0.0,
+   "pair": 0.0347,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034120",
+   "name": "Forest fires in Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
+   "pair": 0.0278,
+   "old": 0.0191,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034127",
+   "name": "Forest fires in Brazil",
+   "passes": 1,
+   "new": 0.0104,
+   "recent": 0.0399,
+   "long": 0.0104,
+   "pair": 0.0556,
+   "old": 0.1094,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034141",
+   "name": "Forest fires in Chad",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0104,
+   "long": 0.0,
+   "pair": 0.0295,
+   "old": 0.0365,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034161",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0031,
+   "recent": 0.0214,
+   "long": 0.0031,
+   "pair": 0.0122,
+   "old": 0.2599,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034199",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0996,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.5545,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034207",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.1012,
+   "old": 0.0436,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034210",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0317,
+   "old": 0.0334,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034214",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0156,
+   "long": 0.0,
+   "pair": 0.0312,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034229",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0868,
+   "recent": 0.0868,
+   "long": 0.349,
+   "pair": 0.125,
+   "old": 0.6198,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034231",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.3212,
+   "recent": 0.4444,
+   "long": 0.7969,
+   "pair": 0.1597,
+   "old": 0.8698,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034232",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.1024,
+   "old": 0.1024,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034234",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0503,
+   "old": 0.1875,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034238",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0492,
+   "long": 0.0,
+   "pair": 0.065,
+   "old": 0.0615,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034243",
+   "name": "Forest fires in Central African Republic, South Sudan, Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0226,
+   "long": 0.0,
+   "pair": 0.0087,
+   "old": 0.0087,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034252",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0017,
+   "old": 0.0035,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034253",
+   "name": "Forest fires in South Sudan, Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034254",
+   "name": "Forest fires in Chad, Nigeria, Cameroon",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0174,
+   "long": 0.0,
+   "pair": 0.1302,
+   "old": 0.0712,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034257",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0156,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0521,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034267",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0122,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034271",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.059,
+   "long": 0.0,
+   "pair": 0.1354,
+   "old": 0.1389,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034281",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.1215,
+   "recent": 0.2795,
+   "long": 0.1215,
+   "pair": 0.2587,
+   "old": 0.2847,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034288",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0077,
+   "old": 0.1426,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034294",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0435,
+   "recent": 0.1159,
+   "long": 0.0435,
+   "pair": 0.0145,
+   "old": 0.4155,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034322",
+   "name": "Forest fires in Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0239,
+   "long": 0.0,
+   "pair": 0.0405,
+   "old": 0.1158,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034324",
+   "name": "Forest fires in Benin",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0229,
+   "long": 0.0,
+   "pair": 0.0547,
+   "old": 0.0441,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034330",
+   "name": "Forest fires in Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0104,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034336",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0122,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0917,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034345",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0781,
+   "long": 0.0,
+   "pair": 0.0035,
+   "old": 0.0556,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034347",
+   "name": "Forest fires in Benin",
+   "passes": 4,
+   "new": 0.003,
+   "recent": 0.0087,
+   "long": 0.0122,
+   "pair": 0.0,
+   "old": 0.0546,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034351",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034353",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.1076,
+   "long": 0.0,
+   "pair": 0.0208,
+   "old": 0.0208,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034358",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.1354,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034387",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.1,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034411",
+   "name": "Forest fires in South Africa",
+   "passes": 1,
+   "new": 0.0149,
+   "recent": 0.039,
+   "long": 0.0149,
+   "pair": 0.0279,
+   "old": 0.0408,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034428",
+   "name": "Forest fires in Ghana",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0124,
+   "long": 0.0,
+   "pair": 0.0671,
+   "old": 0.0424,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034429",
+   "name": "Forest fires in South Sudan, Central African Republic",
+   "passes": 1,
+   "new": 0.5347,
+   "recent": 0.6545,
+   "long": 0.6719,
+   "pair": 0.1111,
+   "old": 0.809,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034439",
+   "name": "Forest fires in Central African Republic, Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0017,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0677,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034441",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.1927,
+   "old": 0.184,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034459",
+   "name": "Forest fires in Central African Republic, Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0156,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034462",
+   "name": "Forest fires in Central African Republic, Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0226,
+   "long": 0.0,
+   "pair": 0.0295,
+   "old": 0.0694,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034501",
+   "name": "Forest fires in South Sudan, Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0069,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.1719,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034506",
+   "name": "Forest fires in Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0017,
+   "long": 0.0,
+   "pair": 0.0017,
+   "old": 0.1233,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034509",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0226,
+   "recent": 0.7205,
+   "long": 0.0226,
+   "pair": 0.0156,
+   "old": 0.6181,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034539",
+   "name": "Forest fires in Chad",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0069,
+   "long": 0.0,
+   "pair": 0.0069,
+   "old": 0.0503,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034562",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.026,
+   "long": 0.0,
+   "pair": 0.0955,
+   "old": 0.1059,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034565",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.1406,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034570",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0295,
+   "old": 0.217,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034573",
+   "name": "Forest fires in South Sudan, Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0243,
+   "old": 0.0694,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034613",
+   "name": "Forest fires in South Sudan, Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.1562,
+   "old": 0.2014,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034616",
+   "name": "Forest fires in South Sudan, Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.1059,
+   "old": 0.1111,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034619",
+   "name": "Forest fires in Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0208,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034626",
+   "name": "Forest fires in Senegal",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0017,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.1406,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034627",
+   "name": "Forest fires in Benin",
+   "passes": 1,
+   "new": 0.1458,
+   "recent": 0.3698,
+   "long": 0.1493,
+   "pair": 0.0347,
+   "old": 0.0156,
+   "group": "changing"
+  },
+  {
+   "id": "event-gdacs-wf1034629",
+   "name": "Forest fires in Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0069,
+   "long": 0.0,
+   "pair": 0.0069,
+   "old": 0.0868,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034642",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0295,
+   "old": 0.0625,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034644",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0278,
+   "old": 0.1319,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034649",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.1128,
+   "long": 0.0,
+   "pair": 0.0191,
+   "old": 0.2188,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034677",
+   "name": "Forest fires in Chad",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0191,
+   "long": 0.0,
+   "pair": 0.0122,
+   "old": 0.0451,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034691",
+   "name": "Forest fires in Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0642,
+   "long": 0.0,
+   "pair": 0.0347,
+   "old": 0.1753,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034694",
+   "name": "Forest fires in Central African Republic",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0174,
+   "long": 0.0,
+   "pair": 0.0069,
+   "old": 0.0677,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034704",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.059,
+   "old": 0.033,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034705",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0451,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0347,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034708",
+   "name": "Forest fires in Togo",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0278,
+   "old": 0.0017,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034709",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.1076,
+   "old": 0.0451,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034717",
+   "name": "Forest fires in Central African Republic, Chad",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
+   "pair": 0.0017,
+   "old": 0.1406,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034718",
+   "name": "Forest fires in Cameroon",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0035,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0035,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034722",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0625,
+   "old": 0.0955,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034727",
+   "name": "Forest fires in Ethiopia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0278,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034730",
+   "name": "Forest fires in Central African Republic, Chad",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0104,
+   "old": 0.0781,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034733",
+   "name": "Forest fires in C\u00f4te d'Ivoire",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0122,
+   "old": 0.0,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034734",
+   "name": "Forest fires in South Sudan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0347,
+   "old": 0.0903,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034740",
+   "name": "Forest fires in Senegal",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
+   "pair": 0.0104,
+   "old": 0.092,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034741",
+   "name": "Forest fires in Chad",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0069,
+   "long": 0.0,
+   "pair": 0.0069,
+   "old": 0.1146,
+   "group": "quiet"
+  },
+  {
+   "id": "event-gdacs-wf1034760",
+   "name": "Forest fires in Australia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0174,
+   "old": 0.0139,
+   "group": "quiet"
+  },
+  {
    "id": "event-usgs-us6000u19w",
    "name": "M 6.6 - 13 km WSW of R\u00edo Grande, Panama",
    "passes": 1,
@@ -1406,17 +4915,6 @@
    "long": 0.0,
    "pair": 0.175,
    "old": 0.0306,
-   "group": "quiet"
-  },
-  {
-   "id": "event-usgs-us6000u1wn",
-   "name": "M 6.1 - 15 km W of R\u00edo Grande, Panama",
-   "passes": 1,
-   "new": 0.0,
-   "recent": 0.0295,
-   "long": 0.0,
-   "pair": 0.1128,
-   "old": 0.3108,
    "group": "quiet"
   },
   {
@@ -1442,81 +4940,136 @@
    "group": "quiet"
   },
   {
+   "id": "event-usgs-us6000ue3p",
+   "name": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0278,
+   "old": 0.0122,
+   "group": "quiet"
+  },
+  {
+   "id": "event-usgs-us6000uei4",
+   "name": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0069,
+   "long": 0.0,
+   "pair": 0.0712,
+   "old": 0.0625,
+   "group": "quiet"
+  },
+  {
+   "id": "event-usgs-us7000tuku",
+   "name": "M 6.0 - 58 km SSE of Shima, Japan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0087,
+   "old": 0.0122,
+   "group": "quiet"
+  },
+  {
+   "id": "event-usgs-us7000u727",
+   "name": "M 7.1 - East of Hokkaido, Japan",
+   "passes": 1,
+   "new": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "pair": 0.0,
+   "old": 0.0024,
+   "group": "quiet"
+  },
+  {
    "id": "gerd",
    "name": "Grand Ethiopian Renaissance Dam reservoir",
-   "passes": 8,
-   "new": 0.0023,
-   "recent": 0.0195,
-   "long": 0.1106,
-   "pair": 0.1184,
-   "old": 0.0968,
+   "passes": 12,
+   "new": 0.0012,
+   "recent": 0.0166,
+   "long": 0.0718,
+   "pair": 0.137,
+   "old": 0.0835,
    "group": "changing"
   },
   {
    "id": "jakobshavn",
    "name": "Sermeq Kujalleq (Jakobshavn)",
-   "passes": 8,
-   "new": 0.0058,
-   "recent": 0.0147,
-   "long": 0.0237,
-   "pair": 0.0458,
-   "old": 0.1209,
+   "passes": 12,
+   "new": 0.0169,
+   "recent": 0.0268,
+   "long": 0.0399,
+   "pair": 0.08,
+   "old": 0.12,
    "group": "changing"
   },
   {
    "id": "mekong",
    "name": "Mekong Delta",
-   "passes": 8,
+   "passes": 12,
    "new": 0.0,
-   "recent": 0.007,
-   "long": 0.0042,
-   "pair": 0.0907,
-   "old": 0.1096,
+   "recent": 0.0053,
+   "long": 0.0028,
+   "pair": 0.0836,
+   "old": 0.1062,
    "group": "quiet"
   },
   {
    "id": "okavango",
    "name": "Okavango Delta",
-   "passes": 8,
-   "new": 0.0185,
-   "recent": 0.0438,
-   "long": 0.0333,
-   "pair": 0.0655,
-   "old": 0.0856,
+   "passes": 12,
+   "new": 0.0128,
+   "recent": 0.0352,
+   "long": 0.024,
+   "pair": 0.057,
+   "old": 0.1002,
+   "group": "changing"
+  },
+  {
+   "id": "perito-moreno",
+   "name": "Perito Moreno Glacier",
+   "passes": 12,
+   "new": 0.0104,
+   "recent": 0.0232,
+   "long": 0.0173,
+   "pair": 0.0884,
+   "old": 0.1041,
    "group": "changing"
   },
   {
    "id": "rondonia",
    "name": "Rond\u00f4nia",
-   "passes": 6,
-   "new": 0.0021,
-   "recent": 0.0113,
-   "long": 0.0067,
-   "pair": 0.0658,
-   "old": 0.2065,
+   "passes": 8,
+   "new": 0.0016,
+   "recent": 0.0087,
+   "long": 0.005,
+   "pair": 0.0623,
+   "old": 0.1623,
    "group": "quiet"
   },
   {
    "id": "sacramento",
    "name": "Sacramento Valley rice",
-   "passes": 25,
-   "new": 0.0163,
-   "recent": 0.0352,
-   "long": 0.0261,
-   "pair": 0.137,
-   "old": 0.1303,
+   "passes": 30,
+   "new": 0.0042,
+   "recent": 0.0144,
+   "long": 0.0153,
+   "pair": 0.1379,
+   "old": 0.113,
    "group": "changing"
   },
   {
    "id": "west-bengal",
    "name": "Rice fields of Bardhaman",
-   "passes": 9,
-   "new": 0.0141,
-   "recent": 0.11,
-   "long": 0.0196,
-   "pair": 0.0518,
-   "old": 0.068,
-   "group": "changing"
+   "passes": 10,
+   "new": 0.0027,
+   "recent": 0.0536,
+   "long": 0.0059,
+   "pair": 0.0402,
+   "old": 0.049,
+   "group": "quiet"
   }
  ],
  "names": {
@@ -1527,5 +5080,5 @@
   "old": "The rule used before (step against the neighbours' step, HH)"
  },
  "limits": "Only passes before any reported event are used. What is flagged outside the patch counts as a false alarm, though some of it may be real change nobody reported, so precision is a lower bound. Precision also depends on how much of the window the patch fills (a patch of 5 by 5 cells is 0.7 to 4 % of it). A real change is not a square and not the same in both channels. The two groups are told apart by the long baseline's own behaviour on the same passes, after the fact.",
- "generated": "2026-11-15T17:29:15Z"
+ "generated": "2026-12-27T15:39:46Z"
 }

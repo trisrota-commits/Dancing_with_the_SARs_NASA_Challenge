@@ -79,10 +79,10 @@ the cells and "Play the passes" runs them through time.
 </p>
 
 The detector is measured, not asserted: with a change of known size put
-into real passes, a drop of 3 dB over 2.5 km on quiet ground is found 79
-times in 100 and 96 in 100 flagged cells are right; with nothing put in,
-0.06 % of the cells are flagged. Where a place is itself changing (rice
-growing, a reservoir filling) it is far weaker (33 and 27 in 100): one
+into real passes, a drop of 3 dB over 2.5 km on quiet ground is found 80
+times in 100 and 98 in 100 flagged cells are right; with nothing put in,
+0.03 % of the cells are flagged. Where a place is itself changing (rice
+growing, a reservoir filling) it is far weaker (52 and 31 in 100): one
 season of data cannot tell a crop from a change. Of 20 reported events
 measured, five lie in open water and are not judged, the flood in Italy
 stood out, one earthquake site shows 16 % for a cause we cannot name, and
