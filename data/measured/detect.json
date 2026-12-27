@@ -2650,8 +2650,8 @@
  {
   "id": "event-gdacs-wf1034056",
   "name": "Forest fires in Mozambique",
-  "cells": 422,
-  "passes": 5,
+  "cells": 576,
+  "passes": 4,
   "event": {
    "time": 1795132800000.0,
    "date": "2026-11-20",
@@ -2665,10 +2665,10 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-11-11",
-   "time": 1794367670000,
+   "date": "2026-11-23",
+   "time": 1795404471000,
    "stood": 0.0,
-   "recent": 0.0208,
+   "recent": 0.0122,
    "long": 0.0
   },
   "water": 0.0
@@ -7543,14 +7543,14 @@
   "id": "west-bengal",
   "name": "Rice fields of Bardhaman",
   "cells": 1024,
-  "passes": 14,
+  "passes": 13,
   "event": null,
   "most": {
-   "date": "2026-12-10",
-   "time": 1796945360000,
-   "stood": 0.0029,
-   "recent": 0.167,
-   "long": 0.0029
+   "date": "2026-10-11",
+   "time": 1791761357000,
+   "stood": 0.0215,
+   "recent": 0.0605,
+   "long": 0.0234
   },
   "water": 0.0
  }

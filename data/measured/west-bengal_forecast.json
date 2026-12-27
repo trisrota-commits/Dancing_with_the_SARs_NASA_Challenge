@@ -5,7 +5,7 @@
  "track": "170-A-013-DHDH",
  "cellM": 500.0,
  "cells": 1024,
- "passes": 14,
+ "passes": 13,
  "from": "2026-07-07",
  "to": "2026-12-22",
  "channel": "co-polarised backscatter, dB",
@@ -53,413 +53,209 @@
  "peerSurprise": {
   "date": "2026-12-10",
   "time": 1796945360000,
-  "outside": 0.148,
-  "expected": 1.62
+  "outside": 0.199,
+  "expected": 1.44
  },
  "event": null,
  "overall": {
   "last": {
-   "n": 10240,
-   "rmse": 1.51,
-   "mae": 1.13,
-   "within90": 2.58,
-   "r2": 0.673,
-   "spearman": 0.808,
+   "n": 9216,
+   "rmse": 1.44,
+   "mae": 1.07,
+   "within90": 2.48,
+   "r2": 0.693,
+   "spearman": 0.78,
    "skill": 0.0,
    "strong": {
-    "happened": 0.062,
-    "accuracy": 0.938,
+    "happened": 0.05,
+    "accuracy": 0.95,
     "precision": null,
     "recall": 0.0,
     "f1": null,
     "tp": 0,
     "fp": 0,
-    "fn": 636,
-    "tn": 9604
+    "fn": 460,
+    "tn": 8756
    },
    "direction": {
-    "accuracy": 0.575,
-    "precision": 0.192,
+    "accuracy": 0.589,
+    "precision": 0.196,
     "recall": 0.333,
-    "f1": 0.243,
-    "commonest": 0.575,
+    "f1": 0.247,
+    "commonest": 0.589,
     "shares": {
-     "down": 0.204,
-     "stay": 0.575,
-     "up": 0.221
+     "down": 0.222,
+     "stay": 0.589,
+     "up": 0.189
     }
    }
   },
   "line": {
-   "n": 10240,
-   "rmse": 1.65,
-   "mae": 1.26,
-   "within90": 2.68,
-   "r2": 0.613,
-   "spearman": 0.849,
-   "skill": -0.185,
+   "n": 9216,
+   "rmse": 1.66,
+   "mae": 1.28,
+   "within90": 2.69,
+   "r2": 0.59,
+   "spearman": 0.832,
+   "skill": -0.335,
    "strong": {
-    "happened": 0.062,
-    "accuracy": 0.896,
+    "happened": 0.05,
+    "accuracy": 0.905,
     "precision": 0.173,
-    "recall": 0.179,
-    "f1": 0.176,
-    "tp": 114,
-    "fp": 546,
-    "fn": 522,
-    "tn": 9058
+    "recall": 0.239,
+    "f1": 0.201,
+    "tp": 110,
+    "fp": 525,
+    "fn": 350,
+    "tn": 8231
    },
    "direction": {
-    "accuracy": 0.554,
-    "precision": 0.481,
-    "recall": 0.498,
-    "f1": 0.487,
-    "commonest": 0.575,
+    "accuracy": 0.542,
+    "precision": 0.47,
+    "recall": 0.499,
+    "f1": 0.481,
+    "commonest": 0.589,
     "shares": {
-     "down": 0.204,
-     "stay": 0.575,
-     "up": 0.221
+     "down": 0.222,
+     "stay": 0.589,
+     "up": 0.189
     }
    }
   },
   "peers": {
-   "n": 10240,
-   "rmse": 1.02,
-   "mae": 0.75,
-   "within90": 1.59,
-   "r2": 0.852,
-   "spearman": 0.924,
-   "skill": 0.546,
+   "n": 9216,
+   "rmse": 0.93,
+   "mae": 0.69,
+   "within90": 1.47,
+   "r2": 0.871,
+   "spearman": 0.917,
+   "skill": 0.581,
    "strong": {
-    "happened": 0.062,
-    "accuracy": 0.938,
+    "happened": 0.05,
+    "accuracy": 0.95,
     "precision": null,
     "recall": 0.0,
     "f1": null,
     "tp": 0,
     "fp": 0,
-    "fn": 636,
-    "tn": 9604
+    "fn": 460,
+    "tn": 8756
    },
    "direction": {
-    "accuracy": 0.729,
-    "precision": 0.707,
-    "recall": 0.74,
-    "f1": 0.717,
-    "commonest": 0.575,
+    "accuracy": 0.753,
+    "precision": 0.724,
+    "recall": 0.748,
+    "f1": 0.734,
+    "commonest": 0.589,
     "shares": {
-     "down": 0.204,
-     "stay": 0.575,
-     "up": 0.221
+     "down": 0.222,
+     "stay": 0.589,
+     "up": 0.189
     }
    }
   },
   "mean": {
-   "n": 10240,
-   "rmse": 2.32,
-   "mae": 1.88,
-   "within90": 3.83,
-   "r2": 0.23,
-   "spearman": 0.318,
-   "skill": -1.357,
+   "n": 9216,
+   "rmse": 3.05,
+   "mae": 2.34,
+   "within90": 5.42,
+   "r2": -0.39,
+   "spearman": 0.171,
+   "skill": -3.522,
    "strong": {
-    "happened": 0.062,
-    "accuracy": 0.811,
-    "precision": 0.115,
-    "recall": 0.307,
-    "f1": 0.168,
-    "tp": 195,
-    "fp": 1495,
-    "fn": 441,
-    "tn": 8109
+    "happened": 0.05,
+    "accuracy": 0.729,
+    "precision": 0.06,
+    "recall": 0.302,
+    "f1": 0.1,
+    "tp": 139,
+    "fp": 2178,
+    "fn": 321,
+    "tn": 6578
    },
    "direction": {
-    "accuracy": 0.375,
-    "precision": 0.369,
-    "recall": 0.386,
-    "f1": 0.358,
-    "commonest": 0.575,
+    "accuracy": 0.381,
+    "precision": 0.336,
+    "recall": 0.334,
+    "f1": 0.3,
+    "commonest": 0.589,
     "shares": {
-     "down": 0.204,
-     "stay": 0.575,
-     "up": 0.221
+     "down": 0.222,
+     "stay": 0.589,
+     "up": 0.189
     }
    }
   },
   "trend": {
-   "n": 10240,
-   "rmse": 3.14,
-   "mae": 1.95,
-   "within90": 5.04,
-   "r2": -0.405,
-   "spearman": 0.799,
-   "skill": -3.301,
+   "n": 9216,
+   "rmse": 1.74,
+   "mae": 1.28,
+   "within90": 2.77,
+   "r2": 0.551,
+   "spearman": 0.855,
+   "skill": -0.461,
    "strong": {
-    "happened": 0.062,
-    "accuracy": 0.855,
-    "precision": 0.16,
-    "recall": 0.311,
-    "f1": 0.211,
-    "tp": 198,
-    "fp": 1043,
-    "fn": 438,
-    "tn": 8561
+    "happened": 0.05,
+    "accuracy": 0.924,
+    "precision": 0.119,
+    "recall": 0.083,
+    "f1": 0.098,
+    "tp": 38,
+    "fp": 281,
+    "fn": 422,
+    "tn": 8475
    },
    "direction": {
-    "accuracy": 0.495,
-    "precision": 0.403,
-    "recall": 0.403,
-    "f1": 0.403,
-    "commonest": 0.575,
+    "accuracy": 0.537,
+    "precision": 0.484,
+    "recall": 0.444,
+    "f1": 0.447,
+    "commonest": 0.589,
     "shares": {
-     "down": 0.204,
-     "stay": 0.575,
-     "up": 0.221
+     "down": 0.222,
+     "stay": 0.589,
+     "up": 0.189
     }
    }
   },
   "learnt": {
-   "n": 10240,
-   "rmse": 1.31,
-   "mae": 1.03,
-   "within90": 2.13,
-   "r2": 0.754,
-   "spearman": 0.867,
-   "skill": 0.247,
+   "n": 9216,
+   "rmse": 1.38,
+   "mae": 1.1,
+   "within90": 2.25,
+   "r2": 0.714,
+   "spearman": 0.833,
+   "skill": 0.07,
    "strong": {
-    "happened": 0.062,
-    "accuracy": 0.927,
-    "precision": 0.106,
-    "recall": 0.024,
-    "f1": 0.039,
-    "tp": 15,
-    "fp": 126,
-    "fn": 621,
-    "tn": 9478
+    "happened": 0.05,
+    "accuracy": 0.933,
+    "precision": 0.051,
+    "recall": 0.02,
+    "f1": 0.028,
+    "tp": 9,
+    "fp": 166,
+    "fn": 451,
+    "tn": 8590
    },
    "direction": {
-    "accuracy": 0.592,
-    "precision": 0.512,
-    "recall": 0.532,
-    "f1": 0.509,
-    "commonest": 0.575,
+    "accuracy": 0.561,
+    "precision": 0.487,
+    "recall": 0.496,
+    "f1": 0.486,
+    "commonest": 0.589,
     "shares": {
-     "down": 0.204,
-     "stay": 0.575,
-     "up": 0.221
+     "down": 0.222,
+     "stay": 0.589,
+     "up": 0.189
     }
    }
   }
  },
  "best": "learnt",
  "bestBaseline": "last",
- "modelAgainstBestBaseline": 0.247,
+ "modelAgainstBestBaseline": 0.082,
  "directionDb": 1.0,
  "byDate": [
-  {
-   "time": 1788650958000,
-   "date": "2026-09-05",
-   "seenMean": -8.93,
-   "lastMean": -10.27,
-   "last": {
-    "n": 1024,
-    "rmse": 2.08,
-    "mae": 1.58,
-    "within90": 3.62,
-    "r2": 0.338,
-    "spearman": 0.908,
-    "skill": 0.0,
-    "strong": {
-     "happened": 0.172,
-     "accuracy": 0.828,
-     "precision": null,
-     "recall": 0.0,
-     "f1": null,
-     "tp": 0,
-     "fp": 0,
-     "fn": 176,
-     "tn": 848
-    },
-    "direction": {
-     "accuracy": 0.447,
-     "precision": 0.149,
-     "recall": 0.333,
-     "f1": 0.206,
-     "commonest": 0.511,
-     "shares": {
-      "down": 0.042,
-      "stay": 0.447,
-      "up": 0.511
-     }
-    },
-    "predMean": -10.27
-   },
-   "line": {
-    "n": 1024,
-    "rmse": 1.52,
-    "mae": 1.13,
-    "within90": 2.56,
-    "r2": 0.644,
-    "spearman": 0.899,
-    "skill": 0.461,
-    "strong": {
-     "happened": 0.172,
-     "accuracy": 0.812,
-     "precision": 0.16,
-     "recall": 0.023,
-     "f1": 0.04,
-     "tp": 4,
-     "fp": 21,
-     "fn": 172,
-     "tn": 827
-    },
-    "direction": {
-     "accuracy": 0.658,
-     "precision": 0.533,
-     "recall": 0.469,
-     "f1": 0.462,
-     "commonest": 0.511,
-     "shares": {
-      "down": 0.042,
-      "stay": 0.447,
-      "up": 0.511
-     }
-    },
-    "predMean": -9.3
-   },
-   "peers": {
-    "n": 1024,
-    "rmse": 1.61,
-    "mae": 1.22,
-    "within90": 2.74,
-    "r2": 0.601,
-    "spearman": 0.908,
-    "skill": 0.397,
-    "strong": {
-     "happened": 0.172,
-     "accuracy": 0.828,
-     "precision": null,
-     "recall": 0.0,
-     "f1": null,
-     "tp": 0,
-     "fp": 0,
-     "fn": 176,
-     "tn": 848
-    },
-    "direction": {
-     "accuracy": 0.511,
-     "precision": 0.17,
-     "recall": 0.333,
-     "f1": 0.225,
-     "commonest": 0.511,
-     "shares": {
-      "down": 0.042,
-      "stay": 0.447,
-      "up": 0.511
-     }
-    },
-    "predMean": -9.24
-   },
-   "mean": {
-    "n": 1024,
-    "rmse": 2.21,
-    "mae": 1.78,
-    "within90": 3.19,
-    "r2": 0.254,
-    "spearman": 0.802,
-    "skill": -0.128,
-    "strong": {
-     "happened": 0.172,
-     "accuracy": 0.655,
-     "precision": 0.313,
-     "recall": 0.841,
-     "f1": 0.456,
-     "tp": 148,
-     "fp": 325,
-     "fn": 28,
-     "tn": 523
-    },
-    "direction": {
-     "accuracy": 0.535,
-     "precision": 0.385,
-     "recall": 0.355,
-     "f1": 0.299,
-     "commonest": 0.511,
-     "shares": {
-      "down": 0.042,
-      "stay": 0.447,
-      "up": 0.511
-     }
-    },
-    "predMean": -7.47
-   },
-   "trend": {
-    "n": 1024,
-    "rmse": 3.27,
-    "mae": 2.53,
-    "within90": 5.88,
-    "r2": -0.646,
-    "spearman": 0.893,
-    "skill": -1.488,
-    "strong": {
-     "happened": 0.172,
-     "accuracy": 0.854,
-     "precision": 0.886,
-     "recall": 0.176,
-     "f1": 0.294,
-     "tp": 31,
-     "fp": 4,
-     "fn": 145,
-     "tn": 844
-    },
-    "direction": {
-     "accuracy": 0.409,
-     "precision": 0.251,
-     "recall": 0.431,
-     "f1": 0.286,
-     "commonest": 0.511,
-     "shares": {
-      "down": 0.042,
-      "stay": 0.447,
-      "up": 0.511
-     }
-    },
-    "predMean": -11.35
-   },
-   "learnt": {
-    "n": 1024,
-    "rmse": 1.49,
-    "mae": 1.12,
-    "within90": 2.36,
-    "r2": 0.659,
-    "spearman": 0.896,
-    "skill": 0.485,
-    "strong": {
-     "happened": 0.172,
-     "accuracy": 0.806,
-     "precision": 0.103,
-     "recall": 0.017,
-     "f1": 0.029,
-     "tp": 3,
-     "fp": 26,
-     "fn": 173,
-     "tn": 822
-    },
-    "direction": {
-     "accuracy": 0.637,
-     "precision": 0.506,
-     "recall": 0.428,
-     "f1": 0.396,
-     "commonest": 0.511,
-     "shares": {
-      "down": 0.042,
-      "stay": 0.447,
-      "up": 0.511
-     }
-    },
-    "predMean": -8.43
-   }
-  },
   {
    "time": 1789687757000,
    "date": "2026-09-17",
@@ -566,28 +362,28 @@
    },
    "mean": {
     "n": 1024,
-    "rmse": 1.9,
-    "mae": 1.47,
-    "within90": 3.26,
-    "r2": 0.235,
-    "spearman": 0.645,
-    "skill": 0.135,
+    "rmse": 3.62,
+    "mae": 3.03,
+    "within90": 5.83,
+    "r2": -1.768,
+    "spearman": 0.698,
+    "skill": -2.13,
     "strong": {
      "happened": 0.155,
-     "accuracy": 0.809,
-     "precision": 0.175,
-     "recall": 0.063,
-     "f1": 0.093,
-     "tp": 10,
-     "fp": 47,
-     "fn": 149,
-     "tn": 818
+     "accuracy": 0.836,
+     "precision": 0.455,
+     "recall": 0.289,
+     "f1": 0.354,
+     "tp": 46,
+     "fp": 55,
+     "fn": 113,
+     "tn": 810
     },
     "direction": {
-     "accuracy": 0.473,
-     "precision": 0.314,
-     "recall": 0.403,
-     "f1": 0.31,
+     "accuracy": 0.266,
+     "precision": 0.515,
+     "recall": 0.597,
+     "f1": 0.237,
      "commonest": 0.682,
      "shares": {
       "down": 0.003,
@@ -595,32 +391,32 @@
       "up": 0.682
      }
     },
-    "predMean": -7.77
+    "predMean": -10.23
    },
    "trend": {
     "n": 1024,
-    "rmse": 8.35,
-    "mae": 7.81,
-    "within90": 11.71,
-    "r2": -13.726,
-    "spearman": 0.76,
-    "skill": -15.65,
+    "rmse": 3.02,
+    "mae": 2.36,
+    "within90": 5.22,
+    "r2": -0.929,
+    "spearman": 0.782,
+    "skill": -1.182,
     "strong": {
      "happened": 0.155,
-     "accuracy": 0.246,
-     "precision": 0.171,
-     "recall": 1.0,
-     "f1": 0.292,
-     "tp": 159,
-     "fp": 772,
-     "fn": 0,
-     "tn": 93
+     "accuracy": 0.86,
+     "precision": 0.682,
+     "recall": 0.189,
+     "f1": 0.296,
+     "tp": 30,
+     "fp": 14,
+     "fn": 129,
+     "tn": 851
     },
     "direction": {
-     "accuracy": 0.013,
-     "precision": 0.334,
-     "recall": 0.344,
-     "f1": 0.022,
+     "accuracy": 0.306,
+     "precision": 0.342,
+     "recall": 0.538,
+     "f1": 0.206,
      "commonest": 0.682,
      "shares": {
       "down": 0.003,
@@ -628,32 +424,32 @@
       "up": 0.682
      }
     },
-    "predMean": -15.02
+    "predMean": -9.52
    },
    "learnt": {
     "n": 1024,
-    "rmse": 0.9,
-    "mae": 0.7,
-    "within90": 1.38,
-    "r2": 0.828,
-    "spearman": 0.899,
-    "skill": 0.805,
+    "rmse": 1.06,
+    "mae": 0.8,
+    "within90": 1.74,
+    "r2": 0.764,
+    "spearman": 0.888,
+    "skill": 0.733,
     "strong": {
      "happened": 0.155,
-     "accuracy": 0.847,
-     "precision": 0.545,
-     "recall": 0.075,
-     "f1": 0.133,
-     "tp": 12,
-     "fp": 10,
-     "fn": 147,
-     "tn": 855
+     "accuracy": 0.849,
+     "precision": 0.833,
+     "recall": 0.031,
+     "f1": 0.061,
+     "tp": 5,
+     "fp": 1,
+     "fn": 154,
+     "tn": 864
     },
     "direction": {
-     "accuracy": 0.764,
-     "precision": 0.496,
-     "recall": 0.512,
-     "f1": 0.499,
+     "accuracy": 0.708,
+     "precision": 0.468,
+     "recall": 0.487,
+     "f1": 0.465,
      "commonest": 0.682,
      "shares": {
       "down": 0.003,
@@ -661,7 +457,7 @@
       "up": 0.682
      }
     },
-    "predMean": -7.69
+    "predMean": -7.83
    }
   },
   {
@@ -700,9 +496,7 @@
       "up": 0.648
      }
     },
-    "predMean": -7.21,
-    "expected": 3.49,
-    "outside": 0.021
+    "predMean": -7.21
    },
    "line": {
     "n": 1024,
@@ -735,9 +529,7 @@
       "up": 0.648
      }
     },
-    "predMean": -5.48,
-    "expected": 2.39,
-    "outside": 0.035
+    "predMean": -5.48
    },
    "peers": {
     "n": 1024,
@@ -770,34 +562,32 @@
       "up": 0.648
      }
     },
-    "predMean": -5.65,
-    "expected": 2.33,
-    "outside": 0.027
+    "predMean": -5.65
    },
    "mean": {
     "n": 1024,
-    "rmse": 2.98,
-    "mae": 2.44,
-    "within90": 4.91,
-    "r2": -0.569,
-    "spearman": 0.212,
-    "skill": -1.757,
+    "rmse": 4.55,
+    "mae": 3.84,
+    "within90": 7.12,
+    "r2": -2.664,
+    "spearman": 0.254,
+    "skill": -5.435,
     "strong": {
      "happened": 0.065,
-     "accuracy": 0.874,
-     "precision": 0.016,
-     "recall": 0.015,
-     "f1": 0.015,
-     "tp": 1,
-     "fp": 63,
-     "fn": 66,
-     "tn": 894
+     "accuracy": 0.655,
+     "precision": 0.103,
+     "recall": 0.552,
+     "f1": 0.173,
+     "tp": 37,
+     "fp": 323,
+     "fn": 30,
+     "tn": 634
     },
     "direction": {
-     "accuracy": 0.234,
-     "precision": 0.191,
-     "recall": 0.244,
-     "f1": 0.185,
+     "accuracy": 0.2,
+     "precision": 0.305,
+     "recall": 0.444,
+     "f1": 0.239,
      "commonest": 0.648,
      "shares": {
       "down": 0.013,
@@ -805,9 +595,7 @@
       "up": 0.648
      }
     },
-    "predMean": -7.67,
-    "expected": 3.23,
-    "outside": 0.33
+    "predMean": -9.63
    },
    "trend": {
     "n": 1024,
@@ -840,34 +628,32 @@
       "up": 0.648
      }
     },
-    "predMean": -6.05,
-    "expected": 10.52,
-    "outside": 0.0
+    "predMean": -6.05
    },
    "learnt": {
     "n": 1024,
-    "rmse": 1.04,
-    "mae": 0.74,
-    "within90": 1.68,
-    "r2": 0.81,
-    "spearman": 0.823,
-    "skill": 0.666,
+    "rmse": 1.05,
+    "mae": 0.79,
+    "within90": 1.73,
+    "r2": 0.807,
+    "spearman": 0.778,
+    "skill": 0.661,
     "strong": {
      "happened": 0.065,
-     "accuracy": 0.917,
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1": null,
-     "tp": 0,
-     "fp": 18,
-     "fn": 67,
-     "tn": 939
+     "accuracy": 0.935,
+     "precision": 0.5,
+     "recall": 0.06,
+     "f1": 0.107,
+     "tp": 4,
+     "fp": 4,
+     "fn": 63,
+     "tn": 953
     },
     "direction": {
-     "accuracy": 0.783,
-     "precision": 0.592,
-     "recall": 0.547,
-     "f1": 0.553,
+     "accuracy": 0.7,
+     "precision": 0.522,
+     "recall": 0.531,
+     "f1": 0.517,
      "commonest": 0.648,
      "shares": {
       "down": 0.013,
@@ -875,9 +661,7 @@
       "up": 0.648
      }
     },
-    "predMean": -5.96,
-    "expected": 1.88,
-    "outside": 0.077
+    "predMean": -6.14
    }
   },
   {
@@ -917,8 +701,8 @@
      }
     },
     "predMean": -5.8,
-    "expected": 3.23,
-    "outside": 0.002
+    "expected": 3.08,
+    "outside": 0.003
    },
    "line": {
     "n": 1024,
@@ -952,8 +736,8 @@
      }
     },
     "predMean": -4.4,
-    "expected": 2.16,
-    "outside": 0.2
+    "expected": 1.9,
+    "outside": 0.29
    },
    "peers": {
     "n": 1024,
@@ -987,33 +771,33 @@
      }
     },
     "predMean": -5.74,
-    "expected": 2.12,
-    "outside": 0.019
+    "expected": 1.85,
+    "outside": 0.03
    },
    "mean": {
     "n": 1024,
-    "rmse": 2.79,
-    "mae": 2.28,
-    "within90": 4.6,
-    "r2": -0.407,
-    "spearman": 0.07,
-    "skill": -11.877,
+    "rmse": 4.02,
+    "mae": 3.34,
+    "within90": 6.47,
+    "r2": -1.907,
+    "spearman": 0.106,
+    "skill": -25.607,
     "strong": {
      "happened": 0.003,
-     "accuracy": 0.714,
-     "precision": 0.003,
-     "recall": 0.333,
+     "accuracy": 0.476,
+     "precision": 0.004,
+     "recall": 0.667,
      "f1": 0.007,
-     "tp": 1,
-     "fp": 291,
-     "fn": 2,
-     "tn": 730
+     "tp": 2,
+     "fp": 536,
+     "fn": 1,
+     "tn": 485
     },
     "direction": {
-     "accuracy": 0.306,
-     "precision": 0.362,
-     "recall": 0.318,
-     "f1": 0.232,
+     "accuracy": 0.195,
+     "precision": 0.453,
+     "recall": 0.266,
+     "f1": 0.136,
      "commonest": 0.852,
      "shares": {
       "down": 0.059,
@@ -1021,9 +805,9 @@
       "up": 0.09
      }
     },
-    "predMean": -7.41,
-    "expected": 3.99,
-    "outside": 0.176
+    "predMean": -8.99,
+    "expected": 6.66,
+    "outside": 0.073
    },
    "trend": {
     "n": 1024,
@@ -1057,33 +841,33 @@
      }
     },
     "predMean": -4.27,
-    "expected": 9.38,
-    "outside": 0.0
+    "expected": 4.14,
+    "outside": 0.034
    },
    "learnt": {
     "n": 1024,
-    "rmse": 1.17,
-    "mae": 0.95,
-    "within90": 1.83,
-    "r2": 0.755,
-    "spearman": 0.852,
-    "skill": -1.24,
+    "rmse": 1.02,
+    "mae": 0.78,
+    "within90": 1.57,
+    "r2": 0.814,
+    "spearman": 0.802,
+    "skill": -0.704,
     "strong": {
      "happened": 0.003,
-     "accuracy": 0.995,
-     "precision": 0.0,
+     "accuracy": 0.997,
+     "precision": null,
      "recall": 0.0,
      "f1": null,
      "tp": 0,
-     "fp": 2,
+     "fp": 0,
      "fn": 3,
-     "tn": 1019
+     "tn": 1021
     },
     "direction": {
-     "accuracy": 0.586,
-     "precision": 0.367,
-     "recall": 0.508,
-     "f1": 0.342,
+     "accuracy": 0.713,
+     "precision": 0.418,
+     "recall": 0.516,
+     "f1": 0.417,
      "commonest": 0.852,
      "shares": {
       "down": 0.059,
@@ -1091,9 +875,9 @@
       "up": 0.09
      }
     },
-    "predMean": -4.82,
-    "expected": 1.83,
-    "outside": 0.105
+    "predMean": -5.16,
+    "expected": 1.73,
+    "outside": 0.076
    }
   },
   {
@@ -1137,8 +921,8 @@
      }
     },
     "predMean": -5.74,
-    "expected": 2.99,
-    "outside": 0.001
+    "expected": 2.79,
+    "outside": 0.002
    },
    "line": {
     "n": 1024,
@@ -1172,8 +956,8 @@
      }
     },
     "predMean": -5.67,
-    "expected": 2.35,
-    "outside": 0.031
+    "expected": 2.27,
+    "outside": 0.033
    },
    "peers": {
     "n": 1024,
@@ -1207,33 +991,33 @@
      }
     },
     "predMean": -6.05,
-    "expected": 1.96,
-    "outside": 0.012
+    "expected": 1.71,
+    "outside": 0.02
    },
    "mean": {
     "n": 1024,
-    "rmse": 2.47,
-    "mae": 2.01,
-    "within90": 4.04,
-    "r2": -0.111,
-    "spearman": 0.021,
-    "skill": -9.57,
+    "rmse": 3.38,
+    "mae": 2.76,
+    "within90": 5.57,
+    "r2": -1.082,
+    "spearman": 0.032,
+    "skill": -18.808,
     "strong": {
      "happened": 0.001,
-     "accuracy": 0.735,
-     "precision": 0.004,
+     "accuracy": 0.536,
+     "precision": 0.002,
      "recall": 1.0,
-     "f1": 0.007,
+     "f1": 0.004,
      "tp": 1,
-     "fp": 271,
+     "fp": 475,
      "fn": 0,
-     "tn": 752
+     "tn": 548
     },
     "direction": {
-     "accuracy": 0.348,
-     "precision": 0.352,
-     "recall": 0.363,
-     "f1": 0.256,
+     "accuracy": 0.298,
+     "precision": 0.332,
+     "recall": 0.332,
+     "f1": 0.198,
      "commonest": 0.835,
      "shares": {
       "down": 0.127,
@@ -1241,9 +1025,9 @@
       "up": 0.038
      }
     },
-    "predMean": -7.2,
-    "expected": 4.19,
-    "outside": 0.091
+    "predMean": -8.52,
+    "expected": 6.55,
+    "outside": 0.029
    },
    "trend": {
     "n": 1024,
@@ -1277,33 +1061,33 @@
      }
     },
     "predMean": -4.17,
-    "expected": 8.69,
-    "outside": 0.0
+    "expected": 3.74,
+    "outside": 0.025
    },
    "learnt": {
     "n": 1024,
-    "rmse": 0.84,
-    "mae": 0.63,
-    "within90": 1.33,
-    "r2": 0.871,
-    "spearman": 0.875,
-    "skill": -0.232,
+    "rmse": 1.07,
+    "mae": 0.84,
+    "within90": 1.78,
+    "r2": 0.791,
+    "spearman": 0.798,
+    "skill": -0.993,
     "strong": {
      "happened": 0.001,
-     "accuracy": 0.999,
-     "precision": null,
+     "accuracy": 0.99,
+     "precision": 0.0,
      "recall": 0.0,
      "f1": null,
      "tp": 0,
-     "fp": 0,
+     "fp": 9,
      "fn": 1,
-     "tn": 1023
+     "tn": 1014
     },
     "direction": {
-     "accuracy": 0.767,
-     "precision": 0.493,
-     "recall": 0.489,
-     "f1": 0.471,
+     "accuracy": 0.66,
+     "precision": 0.449,
+     "recall": 0.572,
+     "f1": 0.458,
      "commonest": 0.835,
      "shares": {
       "down": 0.127,
@@ -1311,9 +1095,9 @@
       "up": 0.038
      }
     },
-    "predMean": -5.69,
-    "expected": 1.83,
-    "outside": 0.052
+    "predMean": -5.74,
+    "expected": 1.68,
+    "outside": 0.115
    }
   },
   {
@@ -1353,8 +1137,8 @@
      }
     },
     "predMean": -6.02,
-    "expected": 2.79,
-    "outside": 0.005
+    "expected": 2.56,
+    "outside": 0.009
    },
    "line": {
     "n": 1024,
@@ -1388,8 +1172,8 @@
      }
     },
     "predMean": -6.29,
-    "expected": 2.23,
-    "outside": 0.028
+    "expected": 2.13,
+    "outside": 0.034
    },
    "peers": {
     "n": 1024,
@@ -1423,33 +1207,33 @@
      }
     },
     "predMean": -5.99,
-    "expected": 1.82,
-    "outside": 0.035
+    "expected": 1.6,
+    "outside": 0.053
    },
    "mean": {
     "n": 1024,
-    "rmse": 2.48,
-    "mae": 1.99,
-    "within90": 4.26,
-    "r2": -0.011,
-    "spearman": 0.027,
-    "skill": -10.315,
+    "rmse": 3.26,
+    "mae": 2.61,
+    "within90": 5.51,
+    "r2": -0.757,
+    "spearman": 0.011,
+    "skill": -18.656,
     "strong": {
      "happened": 0.003,
-     "accuracy": 0.8,
+     "accuracy": 0.632,
      "precision": 0.0,
      "recall": 0.0,
      "f1": null,
      "tp": 0,
-     "fp": 202,
+     "fp": 374,
      "fn": 3,
-     "tn": 819
+     "tn": 647
     },
     "direction": {
-     "accuracy": 0.324,
-     "precision": 0.329,
-     "recall": 0.346,
-     "f1": 0.204,
+     "accuracy": 0.295,
+     "precision": 0.343,
+     "recall": 0.373,
+     "f1": 0.183,
      "commonest": 0.862,
      "shares": {
       "down": 0.018,
@@ -1457,9 +1241,9 @@
       "up": 0.12
      }
     },
-    "predMean": -7.07,
-    "expected": 4.16,
-    "outside": 0.109
+    "predMean": -8.21,
+    "expected": 6.33,
+    "outside": 0.031
    },
    "trend": {
     "n": 1024,
@@ -1493,17 +1277,17 @@
      }
     },
     "predMean": -5.28,
-    "expected": 7.85,
-    "outside": 0.0
+    "expected": 3.47,
+    "outside": 0.004
    },
    "learnt": {
     "n": 1024,
-    "rmse": 0.94,
-    "mae": 0.67,
-    "within90": 1.62,
-    "r2": 0.853,
-    "spearman": 0.907,
-    "skill": -0.644,
+    "rmse": 0.87,
+    "mae": 0.65,
+    "within90": 1.45,
+    "r2": 0.874,
+    "spearman": 0.924,
+    "skill": -0.407,
     "strong": {
      "happened": 0.003,
      "accuracy": 0.997,
@@ -1516,10 +1300,10 @@
      "tn": 1021
     },
     "direction": {
-     "accuracy": 0.755,
-     "precision": 0.334,
-     "recall": 0.423,
-     "f1": 0.354,
+     "accuracy": 0.688,
+     "precision": 0.371,
+     "recall": 0.458,
+     "f1": 0.364,
      "commonest": 0.862,
      "shares": {
       "down": 0.018,
@@ -1527,9 +1311,9 @@
       "up": 0.12
      }
     },
-    "predMean": -6.19,
-    "expected": 1.77,
-    "outside": 0.083
+    "predMean": -6.08,
+    "expected": 1.71,
+    "outside": 0.062
    }
   },
   {
@@ -1569,8 +1353,8 @@
      }
     },
     "predMean": -5.83,
-    "expected": 2.61,
-    "outside": 0.142
+    "expected": 2.36,
+    "outside": 0.209
    },
    "line": {
     "n": 1024,
@@ -1604,8 +1388,8 @@
      }
     },
     "predMean": -5.64,
-    "expected": 2.13,
-    "outside": 0.366
+    "expected": 2.03,
+    "outside": 0.402
    },
    "peers": {
     "n": 1024,
@@ -1639,33 +1423,33 @@
      }
     },
     "predMean": -7.43,
-    "expected": 1.73,
-    "outside": 0.061
+    "expected": 1.54,
+    "outside": 0.093
    },
    "mean": {
     "n": 1024,
-    "rmse": 1.7,
-    "mae": 1.43,
-    "within90": 2.65,
-    "r2": 0.424,
-    "spearman": 0.339,
-    "skill": 0.186,
+    "rmse": 1.78,
+    "mae": 1.39,
+    "within90": 3.05,
+    "r2": 0.369,
+    "spearman": 0.325,
+    "skill": 0.108,
     "strong": {
      "happened": 0.075,
-     "accuracy": 0.772,
-     "precision": 0.142,
-     "recall": 0.403,
+     "accuracy": 0.662,
+     "precision": 0.127,
+     "recall": 0.597,
      "f1": 0.21,
-     "tp": 31,
-     "fp": 187,
-     "fn": 46,
-     "tn": 760
+     "tp": 46,
+     "fp": 315,
+     "fn": 31,
+     "tn": 632
     },
     "direction": {
-     "accuracy": 0.601,
-     "precision": 0.439,
-     "recall": 0.443,
-     "f1": 0.401,
+     "accuracy": 0.77,
+     "precision": 0.505,
+     "recall": 0.56,
+     "f1": 0.513,
      "commonest": 0.709,
      "shares": {
       "down": 0.709,
@@ -1673,9 +1457,9 @@
       "up": 0.005
      }
     },
-    "predMean": -6.94,
-    "expected": 4.18,
-    "outside": 0.007
+    "predMean": -7.95,
+    "expected": 6.18,
+    "outside": 0.002
    },
    "trend": {
     "n": 1024,
@@ -1709,17 +1493,17 @@
      }
     },
     "predMean": -5.93,
-    "expected": 7.2,
-    "outside": 0.0
+    "expected": 3.17,
+    "outside": 0.064
    },
    "learnt": {
     "n": 1024,
-    "rmse": 1.66,
-    "mae": 1.46,
-    "within90": 2.42,
-    "r2": 0.457,
-    "spearman": 0.867,
-    "skill": 0.232,
+    "rmse": 1.82,
+    "mae": 1.62,
+    "within90": 2.64,
+    "r2": 0.343,
+    "spearman": 0.845,
+    "skill": 0.071,
     "strong": {
      "happened": 0.075,
      "accuracy": 0.925,
@@ -1732,10 +1516,10 @@
      "tn": 947
     },
     "direction": {
-     "accuracy": 0.269,
-     "precision": 0.43,
-     "recall": 0.479,
-     "f1": 0.19,
+     "accuracy": 0.251,
+     "precision": 0.413,
+     "recall": 0.397,
+     "f1": 0.17,
      "commonest": 0.709,
      "shares": {
       "down": 0.709,
@@ -1743,9 +1527,9 @@
       "up": 0.005
      }
     },
-    "predMean": -6.0,
-    "expected": 1.74,
-    "outside": 0.355
+    "predMean": -5.83,
+    "expected": 1.65,
+    "outside": 0.481
    }
   },
   {
@@ -1785,8 +1569,8 @@
      }
     },
     "predMean": -7.41,
-    "expected": 2.67,
-    "outside": 0.006
+    "expected": 2.52,
+    "outside": 0.007
    },
    "line": {
     "n": 1024,
@@ -1820,8 +1604,8 @@
      }
     },
     "predMean": -9.0,
-    "expected": 2.4,
-    "outside": 0.281
+    "expected": 2.37,
+    "outside": 0.289
    },
    "peers": {
     "n": 1024,
@@ -1855,33 +1639,33 @@
      }
     },
     "predMean": -7.21,
-    "expected": 1.69,
-    "outside": 0.013
+    "expected": 1.53,
+    "outside": 0.02
    },
    "mean": {
     "n": 1024,
-    "rmse": 1.12,
-    "mae": 0.92,
-    "within90": 1.75,
-    "r2": 0.681,
-    "spearman": 0.543,
-    "skill": -1.213,
+    "rmse": 1.32,
+    "mae": 0.98,
+    "within90": 2.35,
+    "r2": 0.556,
+    "spearman": 0.537,
+    "skill": -2.083,
     "strong": {
      "happened": 0.004,
-     "accuracy": 0.969,
-     "precision": 0.062,
-     "recall": 0.5,
-     "f1": 0.111,
-     "tp": 2,
-     "fp": 30,
-     "fn": 2,
-     "tn": 990
+     "accuracy": 0.925,
+     "precision": 0.038,
+     "recall": 0.75,
+     "f1": 0.072,
+     "tp": 3,
+     "fp": 76,
+     "fn": 1,
+     "tn": 944
     },
     "direction": {
-     "accuracy": 0.476,
-     "precision": 0.408,
-     "recall": 0.697,
-     "f1": 0.35,
+     "accuracy": 0.523,
+     "precision": 0.426,
+     "recall": 0.619,
+     "f1": 0.38,
      "commonest": 0.886,
      "shares": {
       "down": 0.018,
@@ -1889,8 +1673,8 @@
       "up": 0.097
      }
     },
-    "predMean": -6.98,
-    "expected": 4.01,
+    "predMean": -7.89,
+    "expected": 5.95,
     "outside": 0.001
    },
    "trend": {
@@ -1925,33 +1709,33 @@
      }
     },
     "predMean": -7.46,
-    "expected": 6.66,
-    "outside": 0.002
+    "expected": 3.09,
+    "outside": 0.013
    },
    "learnt": {
     "n": 1024,
-    "rmse": 1.87,
-    "mae": 1.66,
-    "within90": 2.63,
-    "r2": 0.113,
-    "spearman": 0.848,
-    "skill": -5.158,
+    "rmse": 2.04,
+    "mae": 1.8,
+    "within90": 2.96,
+    "r2": -0.064,
+    "spearman": 0.795,
+    "skill": -6.38,
     "strong": {
      "happened": 0.004,
-     "accuracy": 0.93,
+     "accuracy": 0.85,
      "precision": 0.0,
      "recall": 0.0,
      "f1": null,
      "tp": 0,
-     "fp": 68,
+     "fp": 150,
      "fn": 4,
-     "tn": 952
+     "tn": 870
     },
     "direction": {
-     "accuracy": 0.345,
-     "precision": 0.361,
-     "recall": 0.335,
-     "f1": 0.197,
+     "accuracy": 0.336,
+     "precision": 0.381,
+     "recall": 0.353,
+     "f1": 0.2,
      "commonest": 0.886,
      "shares": {
       "down": 0.018,
@@ -1959,9 +1743,9 @@
       "up": 0.097
      }
     },
-    "predMean": -8.76,
-    "expected": 1.95,
-    "outside": 0.365
+    "predMean": -8.9,
+    "expected": 1.99,
+    "outside": 0.418
    }
   },
   {
@@ -2001,8 +1785,8 @@
      }
     },
     "predMean": -7.22,
-    "expected": 2.55,
-    "outside": 0.239
+    "expected": 2.38,
+    "outside": 0.28
    },
    "line": {
     "n": 1024,
@@ -2036,8 +1820,8 @@
      }
     },
     "predMean": -7.02,
-    "expected": 2.6,
-    "outside": 0.262
+    "expected": 2.61,
+    "outside": 0.261
    },
    "peers": {
     "n": 1024,
@@ -2071,33 +1855,33 @@
      }
     },
     "predMean": -8.78,
-    "expected": 1.62,
-    "outside": 0.148
+    "expected": 1.44,
+    "outside": 0.199
    },
    "mean": {
     "n": 1024,
-    "rmse": 2.13,
-    "mae": 1.94,
-    "within90": 3.07,
-    "r2": -0.248,
-    "spearman": 0.767,
-    "skill": -0.078,
+    "rmse": 1.51,
+    "mae": 1.26,
+    "within90": 2.31,
+    "r2": 0.374,
+    "spearman": 0.742,
+    "skill": 0.459,
     "strong": {
      "happened": 0.141,
-     "accuracy": 0.858,
-     "precision": 0.333,
-     "recall": 0.007,
-     "f1": 0.014,
-     "tp": 1,
-     "fp": 2,
-     "fn": 143,
-     "tn": 878
+     "accuracy": 0.854,
+     "precision": 0.308,
+     "recall": 0.028,
+     "f1": 0.051,
+     "tp": 4,
+     "fp": 9,
+     "fn": 140,
+     "tn": 871
     },
     "direction": {
-     "accuracy": 0.339,
-     "precision": 0.424,
-     "recall": 0.311,
-     "f1": 0.252,
+     "accuracy": 0.554,
+     "precision": 0.442,
+     "recall": 0.433,
+     "f1": 0.379,
      "commonest": 0.682,
      "shares": {
       "down": 0.682,
@@ -2105,9 +1889,9 @@
       "up": 0.013
      }
     },
-    "predMean": -7.0,
-    "expected": 3.89,
-    "outside": 0.023
+    "predMean": -7.83,
+    "expected": 5.76,
+    "outside": 0.002
    },
    "trend": {
     "n": 1024,
@@ -2141,17 +1925,17 @@
      }
     },
     "predMean": -7.92,
-    "expected": 6.1,
-    "outside": 0.002
+    "expected": 2.93,
+    "outside": 0.06
    },
    "learnt": {
     "n": 1024,
-    "rmse": 1.53,
-    "mae": 1.32,
-    "within90": 2.22,
-    "r2": 0.353,
-    "spearman": 0.862,
-    "skill": 0.442,
+    "rmse": 1.44,
+    "mae": 1.23,
+    "within90": 2.1,
+    "r2": 0.429,
+    "spearman": 0.876,
+    "skill": 0.507,
     "strong": {
      "happened": 0.141,
      "accuracy": 0.859,
@@ -2164,10 +1948,10 @@
      "tn": 880
     },
     "direction": {
-     "accuracy": 0.471,
-     "precision": 0.473,
-     "recall": 0.554,
-     "f1": 0.379,
+     "accuracy": 0.521,
+     "precision": 0.477,
+     "recall": 0.574,
+     "f1": 0.413,
      "commonest": 0.682,
      "shares": {
       "down": 0.682,
@@ -2175,9 +1959,9 @@
       "up": 0.013
      }
     },
-    "predMean": -7.63,
-    "expected": 2.13,
-    "outside": 0.131
+    "predMean": -7.73,
+    "expected": 2.23,
+    "outside": 0.07
    }
   },
   {
@@ -2217,7 +2001,7 @@
      }
     },
     "predMean": -8.86,
-    "expected": 2.69,
+    "expected": 2.57,
     "outside": 0.005
    },
    "line": {
@@ -2252,8 +2036,8 @@
      }
     },
     "predMean": -10.51,
-    "expected": 2.73,
-    "outside": 0.039
+    "expected": 2.74,
+    "outside": 0.036
    },
    "peers": {
     "n": 1024,
@@ -2287,33 +2071,33 @@
      }
     },
     "predMean": -9.58,
-    "expected": 1.65,
-    "outside": 0.015
+    "expected": 1.52,
+    "outside": 0.032
    },
    "mean": {
     "n": 1024,
-    "rmse": 2.79,
-    "mae": 2.54,
-    "within90": 4.07,
-    "r2": -0.761,
-    "spearman": 0.779,
-    "skill": -6.188,
+    "rmse": 2.15,
+    "mae": 1.87,
+    "within90": 3.34,
+    "r2": -0.052,
+    "spearman": 0.767,
+    "skill": -3.292,
     "strong": {
      "happened": 0.002,
-     "accuracy": 0.923,
+     "accuracy": 0.983,
      "precision": 0.0,
      "recall": 0.0,
      "f1": null,
      "tp": 0,
-     "fp": 77,
+     "fp": 15,
      "fn": 2,
-     "tn": 945
+     "tn": 1007
     },
     "direction": {
-     "accuracy": 0.118,
-     "precision": 0.293,
-     "recall": 0.229,
-     "f1": 0.101,
+     "accuracy": 0.327,
+     "precision": 0.311,
+     "recall": 0.233,
+     "f1": 0.21,
      "commonest": 0.624,
      "shares": {
       "down": 0.37,
@@ -2321,9 +2105,9 @@
       "up": 0.006
      }
     },
-    "predMean": -7.15,
-    "expected": 3.76,
-    "outside": 0.146
+    "predMean": -7.92,
+    "expected": 5.6,
+    "outside": 0.002
    },
    "trend": {
     "n": 1024,
@@ -2357,17 +2141,17 @@
      }
     },
     "predMean": -9.56,
-    "expected": 5.53,
+    "expected": 2.89,
     "outside": 0.0
    },
    "learnt": {
     "n": 1024,
-    "rmse": 1.25,
-    "mae": 1.04,
-    "within90": 1.95,
-    "r2": 0.645,
-    "spearman": 0.933,
-    "skill": -0.448,
+    "rmse": 1.59,
+    "mae": 1.36,
+    "within90": 2.46,
+    "r2": 0.426,
+    "spearman": 0.914,
+    "skill": -1.343,
     "strong": {
      "happened": 0.002,
      "accuracy": 0.996,
@@ -2380,10 +2164,10 @@
      "tn": 1020
     },
     "direction": {
-     "accuracy": 0.547,
-     "precision": 0.34,
-     "recall": 0.403,
-     "f1": 0.254,
+     "accuracy": 0.467,
+     "precision": 0.291,
+     "recall": 0.47,
+     "f1": 0.235,
      "commonest": 0.624,
      "shares": {
       "down": 0.37,
@@ -2391,20 +2175,20 @@
       "up": 0.006
      }
     },
-    "predMean": -8.64,
-    "expected": 2.15,
-    "outside": 0.057
+    "predMean": -8.31,
+    "expected": 2.21,
+    "outside": 0.172
    }
   }
  ],
- "summary": "Predicting the next pass one step ahead, 10 times over 10,240 cell readings: the best way here is \"model learnt from the cells' past\", off by 1.03 dB on average, and within 2.13 dB for nine cells in ten. It was furthest off for the pass of 2026-11-28 (1.87 dB). The model beats the best simple rule (\"same as last time\", RMSE 1.51 dB) with RMSE 1.31 dB.",
+ "summary": "Predicting the next pass one step ahead, 9 times over 9,216 cell readings: the best way here is \"model learnt from the cells' past\", off by 1.1 dB on average, and within 2.25 dB for nine cells in ten. It was furthest off for the pass of 2026-11-28 (2.04 dB). The model beats the best simple rule (\"same as last time\", RMSE 1.44 dB) with RMSE 1.38 dB.",
  "surprise": {
-  "date": "2026-11-28",
-  "time": 1795908559000,
-  "outside": 0.365,
-  "expected": 1.95
+  "date": "2026-11-16",
+  "time": 1794871758000,
+  "outside": 0.481,
+  "expected": 1.65
  },
  "method": "Calibrated NISAR backscatter (GCOV, gamma-naught) in cells of 500 m on track 170-A-013-DHDH. Each pass from the 5th on is predicted from the passes before it only, and compared with what was measured. RMSE and MAE in dB; '9 in 10' is the error nine cells in ten stay under. 'Up or down' asks whether a cell's echo goes down or up by 1 dB or more by the next pass, or stays; precision, recall and F1 are averaged over the three answers. The yes/no question is whether a cell changes by 3 dB or more by the next pass. 'Outside the expected range' is the share of cells whose miss was larger than nine in ten misses on the passes predicted before; about 10 % is ordinary.",
  "limits": "One season of data: no way of predicting has seen a harvest, a flood or a thaw here before it happened. Neighbouring cells change together, so they are fewer independent samples than their number. A pass made with a new version of NASA's processing can shift by itself; such passes are marked.",
- "generated": "2026-12-27T10:37:48Z"
+ "generated": "2026-12-27T15:30:39Z"
 }
