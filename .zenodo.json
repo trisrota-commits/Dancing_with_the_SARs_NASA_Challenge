@@ -9,5 +9,5 @@
   ],
   "license": "MIT",
   "keywords": ["NISAR", "synthetic aperture radar", "L-band", "change detection", "backscatter", "natural hazards", "Earth observation"],
-  "version": "v1.0-paper"
+  "version": "v1.0"
 }
