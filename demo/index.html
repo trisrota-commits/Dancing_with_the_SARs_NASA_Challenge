@@ -516,7 +516,7 @@
           </figure>
         </div>
         <div class="foot">
-          <span>576 cells, seven passes, NISAR L2 GCOV (calibrated backscatter, HH and HV). With nothing put in, the same rules flag 0.06 % on quiet ground.</span>
+          <span>576 cells, seven passes, NISAR L2 GCOV (calibrated backscatter, HH and HV). With nothing put in, the same rules flag 0.03 % on quiet ground.</span>
           <span class="ai">Slides and animations assembled with an AI assistant. Pictures: our app and our data.</span>
           <span class="n">4 / 7</span>
         </div>
@@ -564,16 +564,16 @@
             <p><b>The test:</b> changes of known size put into real passes. “Right”: the share of flagged cells that lay in the change.</p>
             <table style="font-size: 24px">
               <tr><th>Change put in (2.5 km)</th><th class="r">Found</th><th class="r">Right</th></tr>
-              <tr><td>−6 dB, quiet ground</td><td class="num">98 %</td><td class="num">96 %</td></tr>
-              <tr><td>−3 dB, quiet ground</td><td class="num">79 %</td><td class="num">96 %</td></tr>
-              <tr><td>−3 dB, changing ground</td><td class="num">33 %</td><td class="num">27 %</td></tr>
-              <tr><td>Nothing put in, quiet</td><td class="num dim">flagged:</td><td class="num">0.06 %</td></tr>
+              <tr><td>−6 dB, quiet ground</td><td class="num">95 %</td><td class="num">98 %</td></tr>
+              <tr><td>−3 dB, quiet ground</td><td class="num">80 %</td><td class="num">98 %</td></tr>
+              <tr><td>−3 dB, changing ground</td><td class="num">52 %</td><td class="num">31 %</td></tr>
+              <tr><td>Nothing put in, quiet</td><td class="num dim">flagged:</td><td class="num">0.03 %</td></tr>
             </table>
-            <p class="note"><b>Limits.</b> One season of data: where a crop grows or a reservoir fills, it cannot yet tell that from an event. Of 20 reported events measured, 5 lie in open water (not judged), the flood stood out, one earthquake site shows 16 % for a cause unknown, the rest under 1 %.</p>
+            <p class="note"><b>Limits.</b> One season of data: where a crop grows or a reservoir fills, it cannot yet tell that from an event. Of 291 reported events measured, 12 lie in open water (not judged); 38 show at least 2 % on the first pass after, the flood among them; one earthquake site shows 16 % for a cause unknown.</p>
           </div>
         </div>
         <div class="foot">
-          <span>16 places, 88 passes, 12 patches a pass (tools/detect.py --sensitivity). 49 automated tests for the app, 18 for the detector.</span>
+          <span>176 places, 299 passes, 12 patches a pass (tools/detect.py --sensitivity). 49 automated tests for the app, 18 for the detector.</span>
           <span class="ai">Slides and animations assembled with an AI assistant. Pictures: our app and our data.</span>
           <span class="n">6 / 7</span>
         </div>
