@@ -1,0 +1,483 @@
+{
+ "stood": null,
+ "id": "event-gdacs-wf1034740",
+ "name": "Forest fires in Senegal",
+ "track": "030-A-008-DHDH",
+ "cellM": 500.0,
+ "cells": 576,
+ "passes": 5,
+ "from": "2026-11-07",
+ "to": "2026-12-25",
+ "channel": "co-polarised backscatter, dB",
+ "strongDb": 3.0,
+ "ways": [
+  {
+   "key": "last",
+   "name": "Same as last time",
+   "baseline": true,
+   "how": "Persistence, the naive forecast: the next pass is predicted to read what the last one read."
+  },
+  {
+   "key": "line",
+   "name": "Line through the last two",
+   "baseline": true,
+   "how": "The last value plus the last step."
+  },
+  {
+   "key": "peers",
+   "name": "Last pass plus what the neighbours did",
+   "baseline": false,
+   "needsNewPass": true,
+   "how": "The last value plus the median step of all the place's cells in the same pass. It uses the new pass itself, so it is no forecast: it removes what rain, season or the whole scene did to every cell alike, and shows which cells did something else."
+  }
+ ],
+ "short": true,
+ "peerSurprise": {
+  "date": "2026-12-25",
+  "time": 1798179764000,
+  "outside": 0.019,
+  "expected": 0.34
+ },
+ "event": {
+  "time": 1797724800000.0,
+  "date": "2026-12-20",
+  "firstPassAfter": "2026-12-25",
+  "outside": 0.019,
+  "newVersion": null
+ },
+ "overall": {
+  "last": {
+   "n": 1728,
+   "rmse": 0.35,
+   "mae": 0.26,
+   "within90": 0.61,
+   "r2": 0.811,
+   "spearman": 0.863,
+   "skill": 0.0,
+   "strong": {
+    "happened": 0.0,
+    "accuracy": 1.0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1728
+   },
+   "direction": {
+    "accuracy": 0.994,
+    "precision": 0.497,
+    "recall": 0.5,
+    "f1": 0.499,
+    "commonest": 0.994,
+    "shares": {
+     "down": 0.006,
+     "stay": 0.994,
+     "up": 0.0
+    }
+   }
+  },
+  "line": {
+   "n": 1728,
+   "rmse": 0.67,
+   "mae": 0.59,
+   "within90": 0.99,
+   "r2": 0.312,
+   "spearman": 0.646,
+   "skill": -2.65,
+   "strong": {
+    "happened": 0.0,
+    "accuracy": 1.0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1728
+   },
+   "direction": {
+    "accuracy": 0.983,
+    "precision": 0.497,
+    "recall": 0.494,
+    "f1": 0.496,
+    "commonest": 0.994,
+    "shares": {
+     "down": 0.006,
+     "stay": 0.994,
+     "up": 0.0
+    }
+   }
+  },
+  "peers": {
+   "n": 1728,
+   "rmse": 0.19,
+   "mae": 0.14,
+   "within90": 0.3,
+   "r2": 0.946,
+   "spearman": 0.957,
+   "skill": 0.715,
+   "strong": {
+    "happened": 0.0,
+    "accuracy": 1.0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1728
+   },
+   "direction": {
+    "accuracy": 0.994,
+    "precision": 0.497,
+    "recall": 0.5,
+    "f1": 0.499,
+    "commonest": 0.994,
+    "shares": {
+     "down": 0.006,
+     "stay": 0.994,
+     "up": 0.0
+    }
+   }
+  }
+ },
+ "best": "last",
+ "bestBaseline": "last",
+ "modelAgainstBestBaseline": null,
+ "directionDb": 1.0,
+ "byDate": [
+  {
+   "time": 1796106163000,
+   "date": "2026-12-01",
+   "seenMean": -6.58,
+   "lastMean": -6.68,
+   "last": {
+    "n": 576,
+    "rmse": 0.22,
+    "mae": 0.16,
+    "within90": 0.39,
+    "r2": 0.908,
+    "spearman": 0.939,
+    "skill": 0.0,
+    "strong": {
+     "happened": 0.0,
+     "accuracy": 1.0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 576
+    },
+    "direction": {
+     "accuracy": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "commonest": 1.0,
+     "shares": {
+      "down": 0.0,
+      "stay": 1.0,
+      "up": 0.0
+     }
+    },
+    "predMean": -6.68
+   },
+   "line": {
+    "n": 576,
+    "rmse": 0.7,
+    "mae": 0.62,
+    "within90": 1.02,
+    "r2": 0.114,
+    "spearman": 0.872,
+    "skill": -8.629,
+    "strong": {
+     "happened": 0.0,
+     "accuracy": 1.0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 576
+    },
+    "direction": {
+     "accuracy": 0.984,
+     "precision": 1.0,
+     "recall": 0.984,
+     "f1": 0.992,
+     "commonest": 1.0,
+     "shares": {
+      "down": 0.0,
+      "stay": 1.0,
+      "up": 0.0
+     }
+    },
+    "predMean": -7.19
+   },
+   "peers": {
+    "n": 576,
+    "rmse": 0.2,
+    "mae": 0.15,
+    "within90": 0.35,
+    "r2": 0.925,
+    "spearman": 0.939,
+    "skill": 0.181,
+    "strong": {
+     "happened": 0.0,
+     "accuracy": 1.0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 576
+    },
+    "direction": {
+     "accuracy": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "commonest": 1.0,
+     "shares": {
+      "down": 0.0,
+      "stay": 1.0,
+      "up": 0.0
+     }
+    },
+    "predMean": -6.61
+   }
+  },
+  {
+   "time": 1797142964000,
+   "date": "2026-12-13",
+   "seenMean": -7.08,
+   "lastMean": -6.58,
+   "last": {
+    "n": 576,
+    "rmse": 0.55,
+    "mae": 0.5,
+    "within90": 0.77,
+    "r2": 0.516,
+    "spearman": 0.94,
+    "skill": 0.0,
+    "strong": {
+     "happened": 0.0,
+     "accuracy": 1.0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 576
+    },
+    "direction": {
+     "accuracy": 0.983,
+     "precision": 0.491,
+     "recall": 0.5,
+     "f1": 0.496,
+     "commonest": 0.983,
+     "shares": {
+      "down": 0.017,
+      "stay": 0.983,
+      "up": 0.0
+     }
+    },
+    "predMean": -6.58
+   },
+   "line": {
+    "n": 576,
+    "rmse": 0.71,
+    "mae": 0.6,
+    "within90": 1.14,
+    "r2": 0.185,
+    "spearman": 0.828,
+    "skill": -0.684,
+    "strong": {
+     "happened": 0.0,
+     "accuracy": 1.0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 576
+    },
+    "direction": {
+     "accuracy": 0.983,
+     "precision": 0.491,
+     "recall": 0.5,
+     "f1": 0.496,
+     "commonest": 0.983,
+     "shares": {
+      "down": 0.017,
+      "stay": 0.983,
+      "up": 0.0
+     }
+    },
+    "predMean": -6.48
+   },
+   "peers": {
+    "n": 576,
+    "rmse": 0.21,
+    "mae": 0.17,
+    "within90": 0.33,
+    "r2": 0.928,
+    "spearman": 0.94,
+    "skill": 0.851,
+    "strong": {
+     "happened": 0.0,
+     "accuracy": 1.0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 576
+    },
+    "direction": {
+     "accuracy": 0.983,
+     "precision": 0.491,
+     "recall": 0.5,
+     "f1": 0.496,
+     "commonest": 0.983,
+     "shares": {
+      "down": 0.017,
+      "stay": 0.983,
+      "up": 0.0
+     }
+    },
+    "predMean": -7.07
+   }
+  },
+  {
+   "time": 1798179764000,
+   "date": "2026-12-25",
+   "seenMean": -7.04,
+   "lastMean": -7.08,
+   "last": {
+    "n": 576,
+    "rmse": 0.15,
+    "mae": 0.11,
+    "within90": 0.24,
+    "r2": 0.966,
+    "spearman": 0.972,
+    "skill": 0.0,
+    "strong": {
+     "happened": 0.0,
+     "accuracy": 1.0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 576
+    },
+    "direction": {
+     "accuracy": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "commonest": 1.0,
+     "shares": {
+      "down": 0.0,
+      "stay": 1.0,
+      "up": 0.0
+     }
+    },
+    "predMean": -7.08,
+    "expected": 0.68,
+    "outside": 0.0
+   },
+   "line": {
+    "n": 576,
+    "rmse": 0.61,
+    "mae": 0.55,
+    "within90": 0.87,
+    "r2": 0.434,
+    "spearman": 0.943,
+    "skill": -15.52,
+    "strong": {
+     "happened": 0.0,
+     "accuracy": 1.0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 576
+    },
+    "direction": {
+     "accuracy": 0.983,
+     "precision": 1.0,
+     "recall": 0.983,
+     "f1": 0.991,
+     "commonest": 1.0,
+     "shares": {
+      "down": 0.0,
+      "stay": 1.0,
+      "up": 0.0
+     }
+    },
+    "predMean": -7.59,
+    "expected": 1.07,
+    "outside": 0.023
+   },
+   "peers": {
+    "n": 576,
+    "rmse": 0.14,
+    "mae": 0.11,
+    "within90": 0.23,
+    "r2": 0.969,
+    "spearman": 0.972,
+    "skill": 0.096,
+    "strong": {
+     "happened": 0.0,
+     "accuracy": 1.0,
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 576
+    },
+    "direction": {
+     "accuracy": 1.0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "commonest": 1.0,
+     "shares": {
+      "down": 0.0,
+      "stay": 1.0,
+      "up": 0.0
+     }
+    },
+    "predMean": -7.04,
+    "expected": 0.34,
+    "outside": 0.019
+   }
+  }
+ ],
+ "summary": "Predicting the next pass one step ahead, 3 times over 1,728 cell readings: the best way here is \"same as last time\", off by 0.26 dB on average, and within 0.61 dB for nine cells in ten. It was furthest off for the pass of 2026-12-13 (0.55 dB).",
+ "surprise": {
+  "date": "2026-12-25",
+  "time": 1798179764000,
+  "outside": 0.0,
+  "expected": 0.68
+ },
+ "method": "Calibrated NISAR backscatter (GCOV, gamma-naught) in cells of 500 m on track 030-A-008-DHDH. Each pass from the 5th on is predicted from the passes before it only, and compared with what was measured. RMSE and MAE in dB; '9 in 10' is the error nine cells in ten stay under. 'Up or down' asks whether a cell's echo goes down or up by 1 dB or more by the next pass, or stays; precision, recall and F1 are averaged over the three answers. The yes/no question is whether a cell changes by 3 dB or more by the next pass. 'Outside the expected range' is the share of cells whose miss was larger than nine in ten misses on the passes predicted before; about 10 % is ordinary.",
+ "limits": "One season of data: no way of predicting has seen a harvest, a flood or a thaw here before it happened. Neighbouring cells change together, so they are fewer independent samples than their number. A pass made with a new version of NASA's processing can shift by itself; such passes are marked.",
+ "generated": "2026-12-27T10:37:46Z"
+}

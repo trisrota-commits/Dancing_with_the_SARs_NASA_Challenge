@@ -1514,6 +1514,50 @@
   }
  },
  {
+  "id": "event-eonet-eonet-27375",
+  "name": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797638400000.0,
+   "date": "2026-12-19",
+   "firstPassAfter": "2026-12-25",
+   "outside": 0.255,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-25",
+   "time": 1798198045000,
+   "outside": 0.255,
+   "expected": 0.65
+  },
+  "last": {
+   "rmse": 1.3,
+   "mae": 1.18,
+   "within90": 1.93,
+   "r2": -0.642,
+   "spearman": -0.017,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 2.27,
+   "mae": 2.01,
+   "within90": 3.4,
+   "r2": -4.009,
+   "spearman": -0.28,
+   "skill": -2.051
+  },
+  "peers": {
+   "rmse": 0.47,
+   "mae": 0.35,
+   "within90": 0.77,
+   "r2": 0.783,
+   "spearman": 0.88,
+   "skill": 0.868
+  }
+ },
+ {
   "id": "event-eonet-eonet-27421",
   "name": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
   "cells": 576,
@@ -2218,6 +2262,50 @@
    "r2": 0.983,
    "spearman": 0.977,
    "skill": 0.502
+  }
+ },
+ {
+  "id": "event-gdacs-fl1104329",
+  "name": "Flood in Democratic Republic of Congo",
+  "cells": 568,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797724800000.0,
+   "date": "2026-12-20",
+   "firstPassAfter": "2026-12-25",
+   "outside": 0.032,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-25",
+   "time": 1798173470000,
+   "outside": 0.032,
+   "expected": 0.8
+  },
+  "last": {
+   "rmse": 0.67,
+   "mae": 0.49,
+   "within90": 0.99,
+   "r2": 0.982,
+   "spearman": 0.989,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.36,
+   "mae": 0.99,
+   "within90": 2.21,
+   "r2": 0.927,
+   "spearman": 0.947,
+   "skill": -3.079
+  },
+  "peers": {
+   "rmse": 0.56,
+   "mae": 0.35,
+   "within90": 0.74,
+   "r2": 0.987,
+   "spearman": 0.994,
+   "skill": 0.303
   }
  },
  {
@@ -6365,6 +6453,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034626",
+  "name": "Forest fires in Senegal",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797465600000.0,
+   "date": "2026-12-17",
+   "firstPassAfter": "2026-12-25",
+   "outside": 0.019,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-25",
+   "time": 1798179764000,
+   "outside": 0.019,
+   "expected": 0.27
+  },
+  "last": {
+   "rmse": 0.43,
+   "mae": 0.35,
+   "within90": 0.71,
+   "r2": 0.86,
+   "spearman": 0.927,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.76,
+   "mae": 0.69,
+   "within90": 1.12,
+   "r2": 0.567,
+   "spearman": 0.805,
+   "skill": -2.1
+  },
+  "peers": {
+   "rmse": 0.15,
+   "mae": 0.12,
+   "within90": 0.24,
+   "r2": 0.983,
+   "spearman": 0.991,
+   "skill": 0.881
+  }
+ },
+ {
   "id": "event-gdacs-wf1034627",
   "name": "Forest fires in Benin",
   "cells": 576,
@@ -7201,6 +7333,50 @@
   }
  },
  {
+  "id": "event-gdacs-wf1034740",
+  "name": "Forest fires in Senegal",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797724800000.0,
+   "date": "2026-12-20",
+   "firstPassAfter": "2026-12-25",
+   "outside": 0.019,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-25",
+   "time": 1798179764000,
+   "outside": 0.019,
+   "expected": 0.34
+  },
+  "last": {
+   "rmse": 0.35,
+   "mae": 0.26,
+   "within90": 0.61,
+   "r2": 0.811,
+   "spearman": 0.863,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 0.67,
+   "mae": 0.59,
+   "within90": 0.99,
+   "r2": 0.312,
+   "spearman": 0.646,
+   "skill": -2.65
+  },
+  "peers": {
+   "rmse": 0.19,
+   "mae": 0.14,
+   "within90": 0.3,
+   "r2": 0.946,
+   "spearman": 0.957,
+   "skill": 0.715
+  }
+ },
+ {
   "id": "event-gdacs-wf1034741",
   "name": "Forest fires in Chad",
   "cells": 576,
@@ -7242,6 +7418,50 @@
    "r2": 0.726,
    "spearman": 0.844,
    "skill": 0.553
+  }
+ },
+ {
+  "id": "event-gdacs-wf1034760",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "best": "last",
+  "event": {
+   "time": 1797897600000.0,
+   "date": "2026-12-22",
+   "firstPassAfter": "2026-12-25",
+   "outside": 0.101,
+   "newVersion": null
+  },
+  "peerSurprise": {
+   "date": "2026-12-25",
+   "time": 1798188817000,
+   "outside": 0.101,
+   "expected": 0.43
+  },
+  "last": {
+   "rmse": 0.41,
+   "mae": 0.33,
+   "within90": 0.69,
+   "r2": 0.869,
+   "spearman": 0.93,
+   "skill": 0.0
+  },
+  "line": {
+   "rmse": 1.48,
+   "mae": 1.2,
+   "within90": 2.49,
+   "r2": -0.691,
+   "spearman": 0.602,
+   "skill": -11.901
+  },
+  "peers": {
+   "rmse": 0.26,
+   "mae": 0.2,
+   "within90": 0.43,
+   "r2": 0.948,
+   "spearman": 0.974,
+   "skill": 0.602
   }
  },
  {
@@ -8171,7 +8391,7 @@
   "id": "perito-moreno",
   "name": "Perito Moreno Glacier",
   "cells": 1014,
-  "passes": 14,
+  "passes": 15,
   "best": "learnt",
   "event": null,
   "peerSurprise": {
@@ -8182,51 +8402,51 @@
   },
   "last": {
    "rmse": 0.87,
-   "mae": 0.56,
-   "within90": 1.33,
+   "mae": 0.57,
+   "within90": 1.32,
    "r2": 0.946,
    "spearman": 0.957,
    "skill": 0.0
   },
   "line": {
-   "rmse": 1.33,
-   "mae": 0.86,
+   "rmse": 1.34,
+   "mae": 0.87,
    "within90": 2.04,
-   "r2": 0.871,
-   "spearman": 0.925,
-   "skill": -1.367
+   "r2": 0.869,
+   "spearman": 0.92,
+   "skill": -1.391
   },
   "peers": {
    "rmse": 0.84,
    "mae": 0.54,
-   "within90": 1.28,
-   "r2": 0.949,
-   "spearman": 0.961,
-   "skill": 0.058
-  },
-  "mean": {
-   "rmse": 1.29,
-   "mae": 0.9,
-   "within90": 1.91,
-   "r2": 0.879,
-   "spearman": 0.887,
-   "skill": -1.235
-  },
-  "trend": {
-   "rmse": 1.04,
-   "mae": 0.73,
-   "within90": 1.64,
-   "r2": 0.921,
-   "spearman": 0.941,
-   "skill": -0.438
-  },
-  "learnt": {
-   "rmse": 0.84,
-   "mae": 0.57,
    "within90": 1.27,
    "r2": 0.949,
    "spearman": 0.961,
-   "skill": 0.065
+   "skill": 0.068
+  },
+  "mean": {
+   "rmse": 1.31,
+   "mae": 0.91,
+   "within90": 1.95,
+   "r2": 0.876,
+   "spearman": 0.885,
+   "skill": -1.28
+  },
+  "trend": {
+   "rmse": 1.03,
+   "mae": 0.73,
+   "within90": 1.62,
+   "r2": 0.922,
+   "spearman": 0.941,
+   "skill": -0.411
+  },
+  "learnt": {
+   "rmse": 0.84,
+   "mae": 0.58,
+   "within90": 1.27,
+   "r2": 0.949,
+   "spearman": 0.959,
+   "skill": 0.063
   }
  },
  {

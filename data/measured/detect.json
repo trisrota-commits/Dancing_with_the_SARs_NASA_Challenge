@@ -1006,25 +1006,25 @@
   "id": "event-eonet-eonet-27375",
   "name": "Prescribed Fire Rx Newton 0510, Newton, Texas",
   "cells": 576,
-  "passes": 4,
+  "passes": 5,
   "event": {
    "time": 1797638400000.0,
    "date": "2026-12-19",
-   "firstPassAfter": "2026-12-20",
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0,
+   "firstPassAfter": "2026-12-25",
+   "stood": 0.0122,
+   "recent": 0.0243,
+   "long": 0.0573,
    "stillNext": null,
    "newVersion": null,
    "baseline": 2,
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-20",
-   "time": 1797766544000,
-   "stood": 0.0,
-   "recent": 0.0,
-   "long": 0.0
+   "date": "2026-12-25",
+   "time": 1798198045000,
+   "stood": 0.0122,
+   "recent": 0.0243,
+   "long": 0.0573
   },
   "water": 0.0
  },
@@ -1558,14 +1558,14 @@
  {
   "id": "event-gdacs-fl1104329",
   "name": "Flood in Democratic Republic of Congo",
-  "cells": 576,
-  "passes": 4,
+  "cells": 545,
+  "passes": 5,
   "event": {
    "time": 1797724800000.0,
    "date": "2026-12-20",
-   "firstPassAfter": "2026-12-20",
+   "firstPassAfter": "2026-12-25",
    "stood": 0.0,
-   "recent": 0.0,
+   "recent": 0.0018,
    "long": 0.0,
    "stillNext": null,
    "newVersion": null,
@@ -1573,13 +1573,13 @@
    "grade": "both"
   },
   "most": {
-   "date": "2026-12-20",
-   "time": 1797741969000,
+   "date": "2026-12-13",
+   "time": 1797136670000,
    "stood": 0.0,
    "recent": 0.0,
    "long": 0.0
   },
-  "water": 0.0
+  "water": 0.04
  },
  {
   "id": "event-gdacs-vo1000151",
@@ -5878,28 +5878,28 @@
  {
   "id": "event-gdacs-wf1034626",
   "name": "Forest fires in Senegal",
-  "cells": 537,
-  "passes": 2,
+  "cells": 576,
+  "passes": 5,
   "event": {
    "time": 1797465600000.0,
    "date": "2026-12-17",
-   "firstPassAfter": "2026-12-17",
-   "stood": 0.0187,
-   "recent": 0.0187,
-   "long": null,
+   "firstPassAfter": "2026-12-25",
+   "stood": 0.0,
+   "recent": 0.0052,
+   "long": 0.0,
    "stillNext": null,
    "newVersion": null,
-   "baseline": 1,
-   "grade": "pair"
+   "baseline": 2,
+   "grade": "both"
   },
   "most": {
-   "date": "2026-12-17",
-   "time": 1797535037000,
-   "stood": 0.0187,
-   "recent": 0.0187,
-   "long": null
+   "date": "2026-12-13",
+   "time": 1797142964000,
+   "stood": 0.0,
+   "recent": 0.0017,
+   "long": 0.0
   },
-  "water": 0.058
+  "water": 0.0
  },
  {
   "id": "event-gdacs-wf1034627",
@@ -6775,6 +6775,32 @@
   "water": 0.0
  },
  {
+  "id": "event-gdacs-wf1034740",
+  "name": "Forest fires in Senegal",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797724800000.0,
+   "date": "2026-12-20",
+   "firstPassAfter": "2026-12-25",
+   "stood": 0.0,
+   "recent": 0.0017,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-13",
+   "time": 1797142964000,
+   "stood": 0.0,
+   "recent": 0.0052,
+   "long": 0.0
+  },
+  "water": 0.0
+ },
+ {
   "id": "event-gdacs-wf1034741",
   "name": "Forest fires in Chad",
   "cells": 576,
@@ -6927,6 +6953,84 @@
    "stood": 0.0087,
    "recent": 0.0764,
    "long": 0.0087
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034754",
+  "name": "Forest fires in Australia",
+  "cells": 341,
+  "passes": 3,
+  "event": {
+   "time": 1798070400000.0,
+   "date": "2026-12-24",
+   "firstPassAfter": "2026-12-24",
+   "stood": 0.0689,
+   "recent": 0.0689,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "two"
+  },
+  "most": {
+   "date": "2026-12-24",
+   "time": 1798143270000,
+   "stood": 0.0689,
+   "recent": 0.0689,
+   "long": null
+  },
+  "water": 0.113
+ },
+ {
+  "id": "event-gdacs-wf1034757",
+  "name": "Forest fires in Central African Republic",
+  "cells": 576,
+  "passes": 2,
+  "event": {
+   "time": 1797984000000.0,
+   "date": "2026-12-23",
+   "firstPassAfter": "2026-12-23",
+   "stood": 0.0017,
+   "recent": 0.0017,
+   "long": null,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 1,
+   "grade": "pair"
+  },
+  "most": {
+   "date": "2026-12-23",
+   "time": 1798044548000,
+   "stood": 0.0017,
+   "recent": 0.0017,
+   "long": null
+  },
+  "water": 0.0
+ },
+ {
+  "id": "event-gdacs-wf1034760",
+  "name": "Forest fires in Australia",
+  "cells": 576,
+  "passes": 5,
+  "event": {
+   "time": 1797897600000.0,
+   "date": "2026-12-22",
+   "firstPassAfter": "2026-12-25",
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0,
+   "stillNext": null,
+   "newVersion": null,
+   "baseline": 2,
+   "grade": "both"
+  },
+  "most": {
+   "date": "2026-12-13",
+   "time": 1797152016000,
+   "stood": 0.0,
+   "recent": 0.0,
+   "long": 0.0
   },
   "water": 0.0
  },
@@ -7394,7 +7498,7 @@
   "id": "perito-moreno",
   "name": "Perito Moreno Glacier",
   "cells": 1014,
-  "passes": 14,
+  "passes": 15,
   "event": null,
   "most": {
    "date": "2026-10-14",
