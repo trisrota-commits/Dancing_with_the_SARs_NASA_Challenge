@@ -240,7 +240,7 @@ export function sensitivity() {
 export function detectHtml(f, sens) {
   const e = f.event;
   const at = e ? f.byDate.find((r) => r.date === e.firstPassAfter) : f.byDate.find((r) => r.time === f.most?.time);
-  // What the detector flags when nothing has happened, from the test.
+  // Unlabeled background flags without injected changes, not verified false positives.
   const idle = sens?.groups?.all?.flaggedWithNothingPutIn?.new;
   let head = '';
   // Nothing judged (a window of open water, say): the detector's own words.
@@ -251,7 +251,7 @@ export function detectHtml(f, sens) {
     head =
       `${lead}, ${share(at.stood)} of the ground stood out` +
       (at.grade === 'both' ? ': it read differently both from the two passes just before and from its own longer history.' : at.baseline === 1 ? ' against the pass before it.' : ' against the two passes before it.') +
-      (stoodOut(at.stood) ? '' : ` That is no more than these rules flag when nothing has happened${idle != null ? ` (${share(idle)} in our test)` : ''}: nothing stood out.`) +
+      (stoodOut(at.stood) ? '' : ` This is below the 2 % reporting threshold${idle != null ? `; the unlabeled background flag rate with no injected change was ${share(idle)} in our test, not a verified false positive rate` : ''}.`) +
       (f.rough?.[at.grade] ? ` ${esc(f.rough[at.grade])}` : '') +
       (at.stillNext != null && at.stood > 0 ? ` A pass later, ${share(at.stillNext)} of those cells still stood out.` : '') +
       (at.newVersion ? ` This pass is also the first made with a newer version of NASA's processing (${esc(at.newVersion.to)} after ${esc(at.newVersion.from)}): a step that is the same everywhere drops out of this comparison, an uneven one would not.` : '');
@@ -280,15 +280,15 @@ export function detectHtml(f, sens) {
     const wide = Math.max(...group.rows.map((r) => r.cells));
     const other = sens.groups[mine?.group === 'changing' ? 'quiet' : 'changing'];
     const three = (g) => g?.rows?.find((r) => r.cells === wide && r.db === -3);
-    const line = (r) => `<tr><th scope="row">${r.db > 0 ? '+' : '−'}${Math.abs(r.db)} dB</th><td>${num(r.new.recall)}</td><td>${num(r.new.precision)}</td><td>${num(r.new.f1)}</td><td>${num(r.long.f1)}</td><td>${num(r.old.f1)}</td></tr>`;
-    trust = `<details class="fold inner"><summary>How far can this be trusted? A test with changes put in</summary>
-    <p class="hint">Not a measurement: a patch of ${wide} by ${wide} cells in a real pass before any event was raised or lowered by a set amount, ${sens.trialsEach} times a pass, and the detector run on it. ${mine ? `This place counts as ${mine.group === 'quiet' ? 'quiet' : 'changing by itself'}.` : ''}</p>
+    const line = (r) => `<tr><th scope="row">${r.db > 0 ? '+' : '−'}${Math.abs(r.db)} dB</th><td>${num(r.new.recall)}</td><td>${num(r.new.precision)}</td><td>${num(r.new.f1)}</td><td>${num(r.new.fpr)}</td><td>${num(r.new.iou)}</td><td>${num(r.long.f1)}</td><td>${num(r.old.f1)}</td></tr>`;
+    trust = `<details class="fold inner"><summary>Synthetic detector evaluation: a test with changes put in</summary>
+    <p class="hint">These metrics measure synthetic injected-mask overlap, not independently validated disaster accuracy. A patch of ${wide} by ${wide} cells in a real pass before any event was raised or lowered by a set amount, ${sens.trialsEach} times a pass, and the detector run on it. ${mine ? `This place counts as ${mine.group === 'quiet' ? 'quiet' : 'changing by itself'}.` : ''}</p>
     <table class="forecast-table">
-      <caption>${esc(group.what)}: ${group.places.length} places, ${group.passes} passes. Recall: how much of the patch was found. Precision: how much of what was flagged lay in the patch</caption>
-      <tr><th scope="col">Change put in</th><th scope="col">Recall</th><th scope="col">Precision</th><th scope="col">F1</th><th scope="col" title="${esc(sens.names.long)}">F1, one check</th><th scope="col" title="${esc(sens.names.old)}">F1, our first rule</th></tr>
+      <caption>${esc(group.what)}: ${group.places.length} places, ${group.passes} passes. Recall: how much of the patch was found. Precision: how much of what was flagged lay in the patch. FPR: the fraction of evaluated cells outside the injected patch that were flagged, treating them as assumed-negative background. IoU: intersection of flagged cells and the injected patch divided by their union. A dash means a missing metric or an undefined denominator, not zero</caption>
+      <tr><th scope="col">Change put in</th><th scope="col">Recall</th><th scope="col">Precision</th><th scope="col">F1</th><th scope="col">FPR</th><th scope="col">IoU</th><th scope="col" title="${esc(sens.names.long)}">F1, one check</th><th scope="col" title="${esc(sens.names.old)}">F1, our first rule</th></tr>
       ${group.rows.filter((r) => r.cells === wide).map(line).join('')}
     </table>
-    <p class="hint">F1 joins recall and precision in one figure (1 is perfect). With nothing put in, the detector flags ${share(group.flaggedWithNothingPutIn.new)} of the cells in this group; the history check alone ${share(group.flaggedWithNothingPutIn.long)}, the rule we used first ${share(group.flaggedWithNothingPutIn.old)}.${three(other) ? ` In the other group (${esc(other.what.toLowerCase())}) a drop of 3 dB is found with recall ${num(three(other).new.recall)} at precision ${num(three(other).new.precision)}.` : ''} With few passes before an event it is rougher: for a drop of 3 dB in this group, recall ${num(three(group).recent.recall)} at precision ${num(three(group).recent.precision)} with two passes before, ${num(three(group).pair.recall)} at ${num(three(group).pair.precision)} with one. ${esc(sens.limits)}</p>
+    <p class="hint">F1 joins recall and precision in one figure (1 is perfect overlap). With nothing put in, the detector flags ${share(group.flaggedWithNothingPutIn.new)} of the cells in this group; the history check alone ${share(group.flaggedWithNothingPutIn.long)}, the rule we used first ${share(group.flaggedWithNothingPutIn.old)}. This is an unlabeled background flag rate, not a verified false positive rate.${three(other) ? ` In the other group (${esc(other.what.toLowerCase())}) a drop of 3 dB is found with recall ${num(three(other).new.recall)} at precision ${num(three(other).new.precision)}.` : ''} With few passes before an event it is rougher: for a drop of 3 dB in this group, recall ${num(three(group).recent.recall)} at precision ${num(three(group).recent.precision)} with two passes before, ${num(three(group).pair.recall)} at ${num(three(group).pair.precision)} with one. ${esc(sens.limits)}</p>
     </details>`;
   }
   return `<div class="card measured forecast">

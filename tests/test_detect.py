@@ -240,6 +240,13 @@ def test_the_sensitivity_test_counts_what_was_put_in():
     assert small["new"]["recall"] < row["new"]["recall"]
     assert g["flaggedWithNothingPutIn"]["new"] < 0.01
     assert r["sites"][0]["group"] == "quiet"
+    assert r["evaluationKind"] == "synthetic_injection"
+    for method in D.WHO:
+        metrics = row[method]
+        assert all(k in metrics for k in ("tp", "fp", "fn", "tn", "evaluated", "fpr", "iou"))
+        assert metrics["evaluated"] == sum(metrics[k] for k in ("tp", "fp", "fn", "tn"))
+        assert metrics["fpr"] == round(metrics["fp"] / (metrics["fp"] + metrics["tn"]), 3)
+        assert metrics["iou"] == round(metrics["tp"] / (metrics["tp"] + metrics["fp"] + metrics["fn"]), 3)
 
 
 if __name__ == "__main__":
