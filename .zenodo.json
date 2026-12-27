@@ -1,0 +1,13 @@
+{
+  "title": "Cloud Piercer: an event-centred workflow for exploring and evaluating NISAR surface change",
+  "upload_type": "software",
+  "description": "<p>Cloud Piercer links reported natural events to NISAR L2 GCOV radar acquisitions, measures calibrated backscatter around each event, flags changed cells and predicts the next acquisition. This archive is the frozen revision used for every table and figure in the accompanying paper: the code, the stored measurements of 300 sites (1,494 acquisitions), the detector and prediction evaluations, and the tools that regenerate them.</p>",
+  "creators": [
+    {"name": "Cicek, Lucas"},
+    {"name": "Saha, Madhura"},
+    {"name": "Bose, Trisrota", "orcid": "0009-0002-0615-6009"}
+  ],
+  "license": "MIT",
+  "keywords": ["NISAR", "synthetic aperture radar", "L-band", "change detection", "backscatter", "natural hazards", "Earth observation"],
+  "version": "v1.0"
+}
