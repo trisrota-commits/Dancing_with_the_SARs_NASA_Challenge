@@ -96,13 +96,21 @@ thirteen show under 1 %. See "What it cannot claim" in `docs/SUBMISSION.md`.
 
 Over the rice fields of Bardhaman in West Bengal, NISAR's calibrated HH echo
 fell to about **−10.9 dB** in July, when the paddies were flooded (calm water
-sends the pulse away), then rose to **−3.7 dB** by October as the rice grew
-(stems standing in water bounce it back twice). HV, which rises with
-vegetation, climbed with the crop. That is one whole monsoon crop cycle in
-12 passes, every pass on the same track and on one fixed colour scale.
+sends the pulse away), then rose to **−3.7 dB** by October as the rice grew.
+L-band echo is known to rise with the height of rice
+([Segami et al. 2026](https://doi.org/10.3390/rs18020370)). Which path the
+pulse takes is less certain: an echo bouncing between water and stems is one
+possible explanation, but that study did not find it consistently stronger
+in flooded fields. HV, which rises with vegetation, climbed with the crop.
+That is one whole monsoon crop cycle in 12 passes, every pass on the same
+track and on one fixed colour scale.
 The captions inside the animation give the usual explanation of each
 phase; they are not measured. Its last pass, 11 November, is the harvest:
 the echo fell again (−6.3 dB).
+
+The animation and these figures are a snapshot of 15 November 2026, on track
+098. The app has since moved to track 170, which has more passes, so its
+current dates and values for this place differ.
 
 <details>
 <summary><b>Six more measured places</b></summary>
