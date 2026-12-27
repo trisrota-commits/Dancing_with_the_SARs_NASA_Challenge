@@ -24,7 +24,7 @@ radar sees it and follows the radar echo of a place through time: what
 it normally reads, and where it did something else. At a flood in Italy
 in October 2026, NISAR's calibrated data show nothing standing out on
 the pass before it and 3.5 % of the ground three days after it, where
-our test finds 0.06 % flagged when nothing has happened. Over the rice fields of Bardhaman in West
+our test finds 0.03 % flagged when nothing has happened. Over the rice fields of Bardhaman in West
 Bengal the same measurements follow one crop from flooded paddies in
 July to standing rice in October and the harvest in November. The globe
 carries the earthquakes, fires, floods and storms the world's agencies
@@ -139,12 +139,12 @@ https://trisrota-commits.github.io/Dancing_with_the_SARs_NASA_Challenge/demo/dan
   branches), marked as a hypothesis. At the flood in Italy 70 % of the
   cells show both channels risen and 25 % both fallen.
 - **The detector is measured, not asserted.** We put a change of a known
-  size into real passes before any event and ran the detector on it (16
-  places, 88 passes, 12 patches a pass). Where the ground is otherwise
-  quiet, a drop of 6 dB over 2.5 km is found 98 times in 100 and 96 in
-  100 flagged cells are right; for 3 dB it is 79 and 96. With nothing
-  put in, 0.06 % of the cells are flagged. Each check alone is right less
-  often (81 and 73 in 100 at 3 dB), and the rule we used first 16 in
+  size into real passes before any event and ran the detector on it (176
+  places, 299 passes, 12 patches a pass). Where the ground is otherwise
+  quiet, a drop of 6 dB over 2.5 km is found 95 times in 100 and 98 in
+  100 flagged cells are right; for 3 dB it is 80 and 98. With nothing
+  put in, 0.03 % of the cells are flagged. Each check alone is right less
+  often (93 and 65 in 100 at 3 dB), and the rule we used first 28 in
   100. These are test results with changes we put in, kept apart from
   the measurements (`data/detection/`).
 - **Can the next pass be predicted?** Also scored, against four
@@ -153,22 +153,24 @@ https://trisrota-commits.github.io/Dancing_with_the_SARs_NASA_Challenge/demo/dan
   margin, R² and Spearman, and with accuracy, precision, recall and F1
   for "will the echo go down, stay or go up". Over the rice fields of
   Bardhaman a small model that has learnt how the fields moved beats
-  the best baseline (RMSE 1.62 against 1.79 dB). Where little changes,
+  the best baseline (RMSE 1.38 against 1.44 dB, all methods scored on the
+  same cells). Where little changes,
   nothing beats "the same as last time". So the app does not claim to
   foretell.
 - **What it cannot claim.** NISAR's data began in mid-2026: no place has
   been seen through the same season twice. Where a place is itself
   changing from pass to pass (rice growing, a reservoir filling, a
-  glacier moving), the same test finds a drop of 3 dB only 33 times in
-  100, and 27 in 100 flagged cells are right: with one season of data
-  the detector cannot tell a crop from a change. Of the 20 reported
-  events measured, five have their reported point in open water and are
-  not judged; the flood in Italy stood out; around one earthquake in
+  glacier moving), the same test finds a drop of 3 dB only 52 times in
+  100, and 31 in 100 flagged cells are right: with one season of data
+  the detector cannot tell a crop from a change. Of the 291 reported
+  events measured, 12 have their reported point in open water and are
+  not judged, and 38 show at least 2 % of the cells standing out on the
+  first pass after the event, the flood in Italy among them; around one earthquake in
   Kamchatka 16 % of the cells stood out for one pass, which we cannot
   put down to the quake (it is also the first pass of a new version of
-  NASA's processing, and late October there brings snow); the other
-  thirteen show under 1 %, and we cannot say whether nothing changed
-  there or the reported point lies off the affected ground. An event
+  NASA's processing, and late October there brings snow). Where little
+  stands out, we cannot say whether nothing changed there or the
+  reported point lies off the affected ground. An event
   with fewer than three passes before it is judged more roughly, and
   the app says how roughly. It says that something changed and where,
   not what caused it.

@@ -41,11 +41,12 @@ where NISAR so far has months):
      rose: wetter or rougher ground). Rules of thumb from the radar
      literature, shown as hypotheses, never as findings.
 
-Why two keys: it was measured (15 November 2026, --sensitivity). The
+Why two keys: it was measured (--sensitivity; figures from the run of
+27 December 2026). The
 long key alone works where the ground is otherwise quiet, but where a
 place is changing by itself (rice growing, a reservoir filling) what it
-read months ago is not what is ordinary now, and one flagged cell in
-eight is right. The recent key alone does not know a cell's own habits.
+read months ago is not what is ordinary now, and about one flagged cell
+in six is right. The recent key alone does not know a cell's own habits.
 Together they are right far more often than either. Tried and not kept:
 a recent key that takes its spread from the pass judged (a change that
 covers much of the window then hides itself: the flood in Italy fell
@@ -56,9 +57,10 @@ An event is judged whenever NISAR passed before and after it. With a
 single pass before, there is no past to learn what is ordinary from: the
 step between the two passes is set against its own spread over the
 window, and the threshold is the one theory gives. This is the classic
-two-date test; it is much rougher (about one flagged cell in four is
-right), and the result says so. With two passes before, the recent key
-stands alone (about three in four right on quiet ground).
+two-date test; it is much rougher (fewer than half of the flagged cells
+are right even on quiet ground), and the result says so. With two passes
+before, the recent key stands alone (about two in three right on quiet
+ground).
 
 How well it finds a change of a known size is measured, not asserted
 (--sensitivity): a patch of cells in a real, quiet pass is raised or
@@ -298,11 +300,12 @@ def judge(hh: np.ndarray, hv: np.ndarray | None, base: list[int], t: int, n: int
                read just now?
       long     the whole baseline, cell by cell with its own spread: has
                it left what is usual for this cell?
-    Measured with changes put in (15 November 2026): on quiet ground 95
-    in 100 cells flagged by both are right, against 80 for the long key
-    alone and 73 for the recent one; where a place is changing by itself
-    it is 29 against 12 and 20. With nothing put in, both keys together
-    flag 0.9 % of all cells, the long key alone 2.4 %.
+    Measured with changes put in (27 December 2026, a 3 dB drop over
+    2.5 km): on quiet ground 98 in 100 cells flagged by both are right,
+    against 93 for the long key alone and 65 for the recent one; where a
+    place is changing by itself it is 31 against 17 and 21. With nothing
+    put in, both keys together flag 1.6 % of all cells, the long key
+    alone 2.6 %.
 
     With fewer than MIN_BASE passes before (only possible after an
     event) there is no long key: the result is the recent key alone
@@ -392,8 +395,8 @@ def share(v) -> float | None:
 
 
 ROUGH = {
-    "two": "Only two passes lie before the event, so the second key, the cell's own longer history, is missing. In our test about three in four cells flagged this way on quiet ground are right.",
-    "pair": "Only one pass lies before the event: there is no past to learn what is ordinary from. The step between the two passes is set against its own spread over the area, and the threshold is the one theory gives. In our test about one cell in four flagged this way is right.",
+    "two": "Only two passes lie before the event, so the second key, the cell's own longer history, is missing. In our test about two in three cells flagged this way on quiet ground are right.",
+    "pair": "Only one pass lies before the event: there is no past to learn what is ordinary from. The step between the two passes is set against its own spread over the area, and the threshold is the one theory gives. In our test fewer than half of the cells flagged this way are right, even on quiet ground.",
 }
 
 
