@@ -397,11 +397,13 @@ ROUGH = {
 }
 
 
-def detect(grid: dict, event: int | None = None) -> dict | None:
+def detect(grid: dict, event: int | None = None, *, include_masks: bool = False) -> dict | None:
     """Every pass that has a baseline, judged. At an event the baseline
     is the passes before it, for every pass after it, however few they
     are; elsewhere it is the passes before the pass judged (the latest
-    MAX_BASE, at least MIN_BASE)."""
+    MAX_BASE, at least MIN_BASE). `include_masks` exposes the actual boolean
+    decisions and evaluation domain as private in-memory arrays per row;
+    ordinary persisted outputs are unchanged."""
     times, n = grid["times"], grid.get("n")
     hh, hv = read(grid)
     if not n or n * n != hh.shape[1]:
@@ -442,6 +444,8 @@ def detect(grid: dict, event: int | None = None) -> dict | None:
             "rose": share((r["kept"] & (r["lead"] > 0))[valid].mean()),
             "fell": share((r["kept"] & (r["lead"] < 0))[valid].mean()),
         }
+        if include_masks:
+            row["_mask"], row["_valid"] = r["kept"].copy(), valid.copy()
         how = kinds(r["kept"], r["each"])
         if how:
             row["kinds"] = how
@@ -519,6 +523,40 @@ def detect(grid: dict, event: int | None = None) -> dict | None:
     }
 
 
+def metrics_from_counts(tp: int, fp: int, fn: int, tn: int) -> dict:
+    """Cell-level metrics. Undefined denominators are None, not success.
+
+    F1 and IoU are zero for a complete miss or false-alarm-only prediction;
+    both are undefined when neither mask has any positive evaluated cells.
+    """
+    counts = {"tp": tp, "fp": fp, "fn": fn, "tn": tn}
+    if any(isinstance(v, (bool, np.bool_)) or not isinstance(v, (int, np.integer)) or v < 0 for v in counts.values()):
+        raise ValueError("Confusion counts must be non-negative integers")
+    counts = {k: int(v) for k, v in counts.items()}
+    ratio = lambda a, b: a / b if b else None
+    return {
+        **counts, "evaluated": int(tp + fp + fn + tn),
+        "precision": ratio(tp, tp + fp), "recall": ratio(tp, tp + fn),
+        "f1": ratio(2 * tp, 2 * tp + fp + fn),
+        "fpr": ratio(fp, fp + tn), "iou": ratio(tp, tp + fp + fn),
+    }
+
+
+def evaluate_mask(predicted: np.ndarray, reference: np.ndarray, valid: np.ndarray) -> dict:
+    """Compare aligned boolean cell masks on an explicit evaluation domain."""
+    predicted, reference, valid = (np.asarray(x) for x in (predicted, reference, valid))
+    if predicted.shape != reference.shape or predicted.shape != valid.shape:
+        raise ValueError("Prediction, reference and valid masks must have identical shapes")
+    if any(x.dtype != np.dtype(bool) for x in (predicted, reference, valid)):
+        raise ValueError("Masks must be boolean; convert labels and exclude unknowns explicitly")
+    return metrics_from_counts(
+        int((predicted & reference & valid).sum()),
+        int((predicted & ~reference & valid).sum()),
+        int((~predicted & reference & valid).sum()),
+        int((~predicted & ~reference & valid).sum()),
+    )
+
+
 # ---- how well a change of a known size is found ----
 
 CHANGES_DB = (-6.0, -3.0, -2.0, -1.0, 1.0, 2.0, 3.0)
@@ -573,7 +611,7 @@ def sensitivity(grids: list[tuple[dict, int | None]], seed: int = 2026) -> dict:
         # As in detect(): open water is left out, a window of water not used.
         if 1 - leave_out_water(hh, hv, [i for i, t in enumerate(times) if event is None or t < event]) < LAND_NEEDED:
             continue
-        tally = {k: np.zeros(3) for k in keys}  # found in the patch, flagged outside it, put in
+        tally = {k: np.zeros(4, dtype=np.int64) for k in keys}  # TP, FP, FN, TN on valid cells
         still = {who: [] for who in WHO}
         for t in range(MIN_BASE, len(times)):
             if event is not None and times[t] >= event:
@@ -605,21 +643,18 @@ def sensitivity(grids: list[tuple[dict, int | None]], seed: int = 2026) -> dict:
                         with np.errstate(invalid="ignore"):
                             got["old"] = np.abs(step - np.nanmedian(step)) > limit
                         for who in WHO:
-                            tally[(db, size, who)] += (int((got[who] & patch).sum()), int((got[who] & ~patch & valid).sum()), int(patch.sum()))
+                            metrics = evaluate_mask(got[who], patch, valid)
+                            tally[(db, size, who)] += [metrics[k] for k in ("tp", "fp", "fn", "tn")]
         if still["new"]:
             rates = {who: float(np.mean(still[who])) for who in WHO}
             sites.append({"id": grid["id"], "name": grid["name"], "passes": len(still["new"]), **rates, "group": "quiet" if rates["long"] <= FALSE_ALARM else "changing", "tally": tally})
 
     def figures(v: np.ndarray) -> dict:
-        tp, fp, injected = v
-        recall = tp / injected if injected else None
-        precision = tp / (tp + fp) if tp + fp else None
-        f1 = 2 * precision * recall / (precision + recall) if precision and recall else None
-        r = lambda x: None if x is None else round(float(x), 3)  # noqa: E731
-        return {"recall": r(recall), "precision": r(precision), "f1": r(f1)}
+        metrics = metrics_from_counts(*v)
+        return {k: round(v, 3) if isinstance(v, float) else v for k, v in metrics.items()}
 
     def group(members: list[dict]) -> dict:
-        total = {k: sum((m["tally"][k] for m in members), np.zeros(3)) for k in keys}
+        total = {k: sum((m["tally"][k] for m in members), np.zeros(4, dtype=np.int64)) for k in keys}
         weight = sum(m["passes"] for m in members) or 1
         return {
             "places": [m["name"] for m in members],
@@ -630,6 +665,9 @@ def sensitivity(grids: list[tuple[dict, int | None]], seed: int = 2026) -> dict:
 
     return {
         "what": "A test with changes put in by tools/detect.py, not a measurement: a square patch of cells in a real NISAR pass is raised or lowered by a set amount in both channels, and the detector is run on it.",
+        "evaluationKind": "synthetic_injection",
+        "aggregation": "Micro: confusion counts pooled over valid cells and injection trials within each group, patch size and amplitude; repeated cells are not independent samples.",
+        "metricNotes": "FPR is FP/(FP+TN) on assumed-negative cells outside the injected patch; IoU is TP/(TP+FP+FN) against the injected mask. Neither is independently validated disaster accuracy. flaggedWithNothingPutIn is an unlabeled background flag rate, not a ground-truth false-positive rate. Undefined denominators are null; a complete miss has F1 and IoU zero.",
         "trialsEach": TRIALS,
         "falseAlarm": FALSE_ALARM,
         "groups": {

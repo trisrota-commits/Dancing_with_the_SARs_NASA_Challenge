@@ -454,6 +454,10 @@ app in headless Chromium against the live services.
 - `docs/DATA_RULES_AND_DEMO_PLAN.md` – which data the challenge allows besides
   NISAR, and how to solve the remaining gaps
 
+For detector precision, recall, F1, false-positive rate and IoU, see
+[Detector evaluation](docs/DETECTION_EVALUATION.md). It distinguishes synthetic
+injection tests from evaluation against independently prepared reference masks.
+
 ## Team
 
 Three people built this during the NASA Space Apps Challenge 2026, on 14

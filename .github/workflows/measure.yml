@@ -131,6 +131,7 @@ jobs:
         if: always() && steps.login.outputs.ready == 'true'
         run: |
           python tests/test_detect.py
+          python tests/test_detection_evaluation.py
           python tools/detect.py
           python tests/test_forecast.py
           python tools/forecast.py
